@@ -1,0 +1,9 @@
+<map id="Storage::guardarDireccion" name="Storage::guardarDireccion">
+<area shape="rect" id="Node000001" title="Guarda solo la direccion de lectura del gatillo." alt="" coords="457,45,648,70"/>
+<area shape="rect" id="Node000002" href="$classGatillo.html#aadfa3a9894a5dc4e3e86c2d0e9d97e9c" title="Cambia el sentido de lectura del gatillo." alt="" coords="255,45,409,70"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="444,60,409,60,409,55,444,55"/>
+<area shape="rect" id="Node000003" href="$classWebInterface.html#a7e36985dd2f3081dd1855b07a8343506" title=" " alt="" coords="12,5,200,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="241,47,200,41,201,36,242,42"/>
+<area shape="rect" id="Node000005" href="$classMandoController.html#a725c609e24bb96d04806fc6bb23f56c9" title="Procesa comandos de consola serie." alt="" coords="5,69,207,109"/>
+<area shape="poly" id="edge3_Node000002_Node000005" title=" " alt="" coords="241,73,207,78,207,72,241,68"/>
+</map>

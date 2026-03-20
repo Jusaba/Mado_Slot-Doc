@@ -1,0 +1,14 @@
+<map id="WebInterface::_handleSetDirection" name="WebInterface::_handleSetDirection">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,47,193,87"/>
+<area shape="rect" id="Node000002" href="$classWebInterface.html#a88c0f8a8eafb7412a927044dcb233316" title="Envia respuesta de error estandar." alt="" coords="252,5,437,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="193,46,267,31,268,36,194,51"/>
+<area shape="rect" id="Node000004" href="$classWebInterface.html#a306e76035a3301b4d0d77a16786b1d6f" title="Envia respuesta de exito estandar." alt="" coords="241,55,448,80"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="193,65,228,65,228,70,193,70"/>
+<area shape="rect" id="Node000005" href="$classGatillo.html#aadfa3a9894a5dc4e3e86c2d0e9d97e9c" title="Cambia el sentido de lectura del gatillo." alt="" coords="267,104,422,129"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="194,84,268,99,267,104,193,89"/>
+<area shape="rect" id="Node000003" href="$classWebInterface.html#a8e95fc54acad78fb662047e3d58dd465" title="Envia una respuesta JSON generica." alt="" coords="501,31,682,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="438,25,487,30,486,35,437,30"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="448,55,487,51,487,56,448,60"/>
+<area shape="rect" id="Node000006" href="$classStorage.html#a6e8fa96a4d4e75881a3e10d81cfd3383" title="Guarda solo la direccion de lectura del gatillo." alt="" coords="496,104,687,129"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="422,114,482,114,482,119,422,119"/>
+</map>

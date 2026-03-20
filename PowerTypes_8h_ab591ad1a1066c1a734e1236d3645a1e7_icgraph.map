@@ -1,0 +1,11 @@
+<map id="cargarConfigPorDefecto" name="cargarConfigPorDefecto">
+<area shape="rect" id="Node000001" title="Carga valores por defecto en una configuracion runtime." alt="" coords="511,55,687,80"/>
+<area shape="rect" id="Node000002" href="$classPowerStorage.html#a01e5f4f6c89823e71b5a4557c86f748a" title="Carga configuracion persistida en runtime." alt="" coords="269,5,417,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="519,55,409,33,410,28,520,49"/>
+<area shape="rect" id="Node000004" href="$classPowerController.html#ac0a1946c56eb18c56bd8b129f6ad8c83" title="Construye el controlador principal." alt="" coords="224,55,463,80"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="497,70,463,70,463,65,497,65"/>
+<area shape="rect" id="Node000005" href="$classPowerStorage.html#ab1474d41c166cad03a8a198a82fc4c0f" title="Construye el contenedor de almacenamiento." alt="" coords="238,104,449,129"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="520,85,410,107,409,101,519,80"/>
+<area shape="rect" id="Node000003" href="$classPowerController.html#a0cf956f8c1eee47abd324d647e2fee0a" title="Inicializa serial, NVS, RS&#45;485 y modulo de motor." alt="" coords="5,5,176,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="255,21,176,21,176,15,255,15"/>
+</map>

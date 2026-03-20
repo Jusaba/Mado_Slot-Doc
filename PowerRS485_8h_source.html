@@ -1,0 +1,187 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>MandoSlot: Archivo de código fuente PowerRS485.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">MandoSlot<span id="projectnumber">&#160;0.1.0</span>
+   </div>
+   <div id="projectbrief">Firmware mando y caja de potencia para slot</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Buscar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('PowerRS485_8h_source.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">PowerRS485.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="PowerRS485_8h.html">Ir a la documentación de este archivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#ifndef POWER_RS485_H</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#define POWER_RS485_H</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;Arduino.h&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;HardwareSerial.h&gt;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &quot;<a class="code" href="PowerConfig_8h.html">PowerConfig.h</a>&quot;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &quot;<a class="code" href="PowerTypes_8h.html">PowerTypes.h</a>&quot;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
+<div class="foldopen" id="foldopen00020" data-start="{" data-end="};">
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="classPowerRS485.html">   20</a></span><span class="keyword">class </span><a class="code hl_class" href="classPowerRS485.html">PowerRS485</a> {</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <a class="code hl_function" href="classPowerRS485.html#aaccc2d16d3448348ebc41a92e30efd62">PowerRS485</a>();</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classPowerRS485.html#aceb72f633e7079c1fffd266526a52e69">begin</a>();</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classPowerRS485.html#abce412b827e215107d9692a6322853ba">update</a>(<a class="code hl_struct" href="PowerTypes_8h.html#structRuntimeConfig">RuntimeConfig</a>&amp; runtimeCfg, <span class="keywordtype">bool</span>&amp; cfgChanged);</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    uint8_t <a class="code hl_function" href="classPowerRS485.html#ac6ff31258136e6757062076d4b8d38ac">getThrottle</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <a class="code hl_function" href="classPowerRS485.html#ab33554d26df61a33f7702b033ff69a6e">getLastFrameMs</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classPowerRS485.html#af9a7e0c7f4dad66f3242feb4395e82ee">printStatsIfDue</a>(uint8_t pwmA, uint8_t pwmF, <span class="keywordtype">bool</span> relayOn, <span class="keywordtype">bool</span> linkAlive);</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span> </div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classPowerRS485.html#ab9542ae9096dde0add7ad76c22f4265f">_frameSizeForHeader</a>(uint8_t hdr) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span> </div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classPowerRS485.html#adb1a7ec8d8c91560b7b811b027a0859e">_checksumOk</a>(<span class="keyword">const</span> uint8_t* frame, <span class="keywordtype">int</span> size) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span> </div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classPowerRS485.html#adb322a23dab9d7dc7ff88a026fa54011">_processValidFrame</a>(<span class="keyword">const</span> uint8_t* frame, <span class="keywordtype">int</span> size, <a class="code hl_struct" href="PowerTypes_8h.html#structRuntimeConfig">RuntimeConfig</a>&amp; runtimeCfg, <span class="keywordtype">bool</span>&amp; cfgChanged);</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span> </div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno"><a class="line" href="classPowerRS485.html#a59cc8e1bcebd7f0b638f88d243aa8a08">   85</a></span>    HardwareSerial <a class="code hl_variable" href="classPowerRS485.html#a59cc8e1bcebd7f0b638f88d243aa8a08">_serial</a>;</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span> </div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno"><a class="line" href="classPowerRS485.html#a3a7454b51377ab70fe12548e1d478b7f">   87</a></span>    uint8_t <a class="code hl_variable" href="classPowerRS485.html#a3a7454b51377ab70fe12548e1d478b7f">_throttle</a>;</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno"><a class="line" href="classPowerRS485.html#a2bc5c144ef571f990b6f910f829b957b">   88</a></span>    <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <a class="code hl_variable" href="classPowerRS485.html#a2bc5c144ef571f990b6f910f829b957b">_lastFrameMs</a>;</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span> </div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno"><a class="line" href="classPowerRS485.html#a8eb4ead8d64dbb145fbe6e37f2e43cc4">   90</a></span>    uint8_t <a class="code hl_variable" href="classPowerRS485.html#a8eb4ead8d64dbb145fbe6e37f2e43cc4">_rxBuf</a>[<a class="code hl_variable" href="namespacePowerCfg.html#aca56f44fbbd35200e2be5778fa164eaf">PowerCfg::FRAME_MAX_SIZE</a>];</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno"><a class="line" href="classPowerRS485.html#a9ea9f918724c69e1aa42860c43d41326">   91</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classPowerRS485.html#a9ea9f918724c69e1aa42860c43d41326">_rxIdx</a>;</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno"><a class="line" href="classPowerRS485.html#adfdc2fde8ff9b8887694e68cdbdb8aee">   92</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classPowerRS485.html#adfdc2fde8ff9b8887694e68cdbdb8aee">_expectedSize</a>;</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno"><a class="line" href="classPowerRS485.html#a00a3d96fbfd49ea3f0670ce5edb69780">   93</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="classPowerRS485.html#a00a3d96fbfd49ea3f0670ce5edb69780">_synced</a>;</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span> </div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno"><a class="line" href="classPowerRS485.html#aced022b3e3a5303a6247947d6a61df09">   95</a></span>    <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <a class="code hl_variable" href="classPowerRS485.html#aced022b3e3a5303a6247947d6a61df09">_framesOK</a>;</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno"><a class="line" href="classPowerRS485.html#add89d2940b8e0aa5e7315cabf16b43a1">   96</a></span>    <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <a class="code hl_variable" href="classPowerRS485.html#add89d2940b8e0aa5e7315cabf16b43a1">_framesERR</a>;</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno"><a class="line" href="classPowerRS485.html#a9a54b44c339dbeca1c1fd5eea67e5b07">   97</a></span>    <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <a class="code hl_variable" href="classPowerRS485.html#a9a54b44c339dbeca1c1fd5eea67e5b07">_framesThrottle</a>;</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno"><a class="line" href="classPowerRS485.html#a74e91d731f032e4f3740d68e7e249927">   98</a></span>    <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <a class="code hl_variable" href="classPowerRS485.html#a74e91d731f032e4f3740d68e7e249927">_rxBytes</a>;</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno"><a class="line" href="classPowerRS485.html#a32ef4f50827db1f3b8c60134172b398e">   99</a></span>    <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <a class="code hl_variable" href="classPowerRS485.html#a32ef4f50827db1f3b8c60134172b398e">_lastStatsMs</a>;</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>};</div>
+</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span> </div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span><span class="preprocessor">#endif  </span><span class="comment">// POWER_RS485_H</span></div>
+<div class="ttc" id="aPowerConfig_8h_html"><div class="ttname"><a href="PowerConfig_8h.html">PowerConfig.h</a></div><div class="ttdoc">Constantes de pines, protocolo y control para la caja de potencia.</div></div>
+<div class="ttc" id="aPowerTypes_8h_html"><div class="ttname"><a href="PowerTypes_8h.html">PowerTypes.h</a></div><div class="ttdoc">Tipos y utilidades compartidas del firmware de potencia.</div></div>
+<div class="ttc" id="aPowerTypes_8h_html_structRuntimeConfig"><div class="ttname"><a href="PowerTypes_8h.html#structRuntimeConfig">RuntimeConfig</a></div><div class="ttdoc">Configuracion runtime aplicada por la caja de potencia.</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00031">PowerTypes.h:31</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html"><div class="ttname"><a href="classPowerRS485.html">PowerRS485</a></div><div class="ttdoc">Implementa parser A1/A2/A4, estado de enlace y estadisticas RX.</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8h_source.html#l00020">PowerRS485.h:20</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_a00a3d96fbfd49ea3f0670ce5edb69780"><div class="ttname"><a href="classPowerRS485.html#a00a3d96fbfd49ea3f0670ce5edb69780">PowerRS485::_synced</a></div><div class="ttdeci">bool _synced</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8h_source.html#l00093">PowerRS485.h:93</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_a2bc5c144ef571f990b6f910f829b957b"><div class="ttname"><a href="classPowerRS485.html#a2bc5c144ef571f990b6f910f829b957b">PowerRS485::_lastFrameMs</a></div><div class="ttdeci">unsigned long _lastFrameMs</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8h_source.html#l00088">PowerRS485.h:88</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_a32ef4f50827db1f3b8c60134172b398e"><div class="ttname"><a href="classPowerRS485.html#a32ef4f50827db1f3b8c60134172b398e">PowerRS485::_lastStatsMs</a></div><div class="ttdeci">unsigned long _lastStatsMs</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8h_source.html#l00099">PowerRS485.h:99</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_a3a7454b51377ab70fe12548e1d478b7f"><div class="ttname"><a href="classPowerRS485.html#a3a7454b51377ab70fe12548e1d478b7f">PowerRS485::_throttle</a></div><div class="ttdeci">uint8_t _throttle</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8h_source.html#l00087">PowerRS485.h:87</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_a59cc8e1bcebd7f0b638f88d243aa8a08"><div class="ttname"><a href="classPowerRS485.html#a59cc8e1bcebd7f0b638f88d243aa8a08">PowerRS485::_serial</a></div><div class="ttdeci">HardwareSerial _serial</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8h_source.html#l00085">PowerRS485.h:85</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_a74e91d731f032e4f3740d68e7e249927"><div class="ttname"><a href="classPowerRS485.html#a74e91d731f032e4f3740d68e7e249927">PowerRS485::_rxBytes</a></div><div class="ttdeci">unsigned long _rxBytes</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8h_source.html#l00098">PowerRS485.h:98</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_a8eb4ead8d64dbb145fbe6e37f2e43cc4"><div class="ttname"><a href="classPowerRS485.html#a8eb4ead8d64dbb145fbe6e37f2e43cc4">PowerRS485::_rxBuf</a></div><div class="ttdeci">uint8_t _rxBuf[PowerCfg::FRAME_MAX_SIZE]</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8h_source.html#l00090">PowerRS485.h:90</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_a9a54b44c339dbeca1c1fd5eea67e5b07"><div class="ttname"><a href="classPowerRS485.html#a9a54b44c339dbeca1c1fd5eea67e5b07">PowerRS485::_framesThrottle</a></div><div class="ttdeci">unsigned long _framesThrottle</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8h_source.html#l00097">PowerRS485.h:97</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_a9ea9f918724c69e1aa42860c43d41326"><div class="ttname"><a href="classPowerRS485.html#a9ea9f918724c69e1aa42860c43d41326">PowerRS485::_rxIdx</a></div><div class="ttdeci">int _rxIdx</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8h_source.html#l00091">PowerRS485.h:91</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_aaccc2d16d3448348ebc41a92e30efd62"><div class="ttname"><a href="classPowerRS485.html#aaccc2d16d3448348ebc41a92e30efd62">PowerRS485::PowerRS485</a></div><div class="ttdeci">PowerRS485()</div><div class="ttdoc">Construye el receptor RS-485.</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8cpp_source.html#l00013">PowerRS485.cpp:13</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_ab33554d26df61a33f7702b033ff69a6e"><div class="ttname"><a href="classPowerRS485.html#ab33554d26df61a33f7702b033ff69a6e">PowerRS485::getLastFrameMs</a></div><div class="ttdeci">unsigned long getLastFrameMs() const</div><div class="ttdoc">Devuelve timestamp del ultimo frame valido.</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8cpp_source.html#l00164">PowerRS485.cpp:164</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_ab9542ae9096dde0add7ad76c22f4265f"><div class="ttname"><a href="classPowerRS485.html#ab9542ae9096dde0add7ad76c22f4265f">PowerRS485::_frameSizeForHeader</a></div><div class="ttdeci">int _frameSizeForHeader(uint8_t hdr) const</div><div class="ttdoc">Devuelve el tamano esperado para un header de frame.</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8cpp_source.html#l00039">PowerRS485.cpp:39</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_abce412b827e215107d9692a6322853ba"><div class="ttname"><a href="classPowerRS485.html#abce412b827e215107d9692a6322853ba">PowerRS485::update</a></div><div class="ttdeci">void update(RuntimeConfig &amp;runtimeCfg, bool &amp;cfgChanged)</div><div class="ttdoc">Consume bytes del puerto serie y aplica cambios de runtime.</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8cpp_source.html#l00128">PowerRS485.cpp:128</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_ac6ff31258136e6757062076d4b8d38ac"><div class="ttname"><a href="classPowerRS485.html#ac6ff31258136e6757062076d4b8d38ac">PowerRS485::getThrottle</a></div><div class="ttdeci">uint8_t getThrottle() const</div><div class="ttdoc">Obtiene ultimo valor de gatillo recibido.</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8cpp_source.html#l00160">PowerRS485.cpp:160</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_aceb72f633e7079c1fffd266526a52e69"><div class="ttname"><a href="classPowerRS485.html#aceb72f633e7079c1fffd266526a52e69">PowerRS485::begin</a></div><div class="ttdeci">void begin()</div><div class="ttdoc">Inicializa UART para enlace RS-485.</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8cpp_source.html#l00027">PowerRS485.cpp:27</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_aced022b3e3a5303a6247947d6a61df09"><div class="ttname"><a href="classPowerRS485.html#aced022b3e3a5303a6247947d6a61df09">PowerRS485::_framesOK</a></div><div class="ttdeci">unsigned long _framesOK</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8h_source.html#l00095">PowerRS485.h:95</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_adb1a7ec8d8c91560b7b811b027a0859e"><div class="ttname"><a href="classPowerRS485.html#adb1a7ec8d8c91560b7b811b027a0859e">PowerRS485::_checksumOk</a></div><div class="ttdeci">bool _checksumOk(const uint8_t *frame, int size) const</div><div class="ttdoc">Valida checksum XOR del frame completo.</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8cpp_source.html#l00046">PowerRS485.cpp:46</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_adb322a23dab9d7dc7ff88a026fa54011"><div class="ttname"><a href="classPowerRS485.html#adb322a23dab9d7dc7ff88a026fa54011">PowerRS485::_processValidFrame</a></div><div class="ttdeci">void _processValidFrame(const uint8_t *frame, int size, RuntimeConfig &amp;runtimeCfg, bool &amp;cfgChanged)</div><div class="ttdoc">Procesa un frame ya validado y actualiza runtime.</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8cpp_source.html#l00054">PowerRS485.cpp:54</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_add89d2940b8e0aa5e7315cabf16b43a1"><div class="ttname"><a href="classPowerRS485.html#add89d2940b8e0aa5e7315cabf16b43a1">PowerRS485::_framesERR</a></div><div class="ttdeci">unsigned long _framesERR</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8h_source.html#l00096">PowerRS485.h:96</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_adfdc2fde8ff9b8887694e68cdbdb8aee"><div class="ttname"><a href="classPowerRS485.html#adfdc2fde8ff9b8887694e68cdbdb8aee">PowerRS485::_expectedSize</a></div><div class="ttdeci">int _expectedSize</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8h_source.html#l00092">PowerRS485.h:92</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_af9a7e0c7f4dad66f3242feb4395e82ee"><div class="ttname"><a href="classPowerRS485.html#af9a7e0c7f4dad66f3242feb4395e82ee">PowerRS485::printStatsIfDue</a></div><div class="ttdeci">void printStatsIfDue(uint8_t pwmA, uint8_t pwmF, bool relayOn, bool linkAlive)</div><div class="ttdoc">Emite telemetria periodica por serie.</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8cpp_source.html#l00168">PowerRS485.cpp:168</a></div></div>
+<div class="ttc" id="anamespacePowerCfg_html_aca56f44fbbd35200e2be5778fa164eaf"><div class="ttname"><a href="namespacePowerCfg.html#aca56f44fbbd35200e2be5778fa164eaf">PowerCfg::FRAME_MAX_SIZE</a></div><div class="ttdeci">constexpr int FRAME_MAX_SIZE</div><div class="ttdef"><b>Definition</b> <a href="PowerConfig_8h_source.html#l00070">PowerConfig.h:70</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="dir_1a7221172842e608fb9ea3ccaa9af247.html">Power</a></li><li class="navelem"><a class="el" href="PowerRS485_8h.html">PowerRS485.h</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

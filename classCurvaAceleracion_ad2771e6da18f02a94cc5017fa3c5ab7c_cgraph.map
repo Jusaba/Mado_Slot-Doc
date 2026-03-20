@@ -1,0 +1,17 @@
+<map id="CurvaAceleracion::generarCustomDesdeTipo" name="CurvaAceleracion::generarCustomDesdeTipo">
+<area shape="rect" id="Node000001" title="Genera una curva custom a partir de un tipo de curva base." alt="" coords="5,163,200,203"/>
+<area shape="rect" id="Node000002" href="$classCurvaAceleracion.html#a3033ac0e1058481d9557df0ecb2c2b49" title="Aplica la curva activa a una entrada normalizada." alt="" coords="261,141,449,166"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="200,169,247,163,248,168,201,174"/>
+<area shape="rect" id="Node000009" href="$classCurvaAceleracion.html#ad740f8a810a388e10d6973b1882e2512" title="Devuelve el slot custom asociado al tipo de curva activo." alt="" coords="248,191,463,231"/>
+<area shape="poly" id="edge7_Node000001_Node000009" title=" " alt="" coords="201,191,235,195,234,200,200,196"/>
+<area shape="rect" id="Node000003" href="$classCurvaAceleracion.html#a0406a813b267c9b29775528899fe8072" title="Aplica interpolacion sobre un banco custom." alt="" coords="515,5,659,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="374,138,433,99,509,55,522,49,524,53,512,60,436,104,377,143"/>
+<area shape="rect" id="Node000005" href="$classCurvaAceleracion.html#afebc2dff10c717f507a13f328da95bbc" title="Aplica mapeo exponencial." alt="" coords="511,69,663,109"/>
+<area shape="poly" id="edge3_Node000002_Node000005" title=" " alt="" coords="402,138,500,110,501,116,403,143"/>
+<area shape="rect" id="Node000006" href="$classCurvaAceleracion.html#aa82850b8bcd368e7f7958e5ef71ef6c5" title="Aplica mapeo lineal." alt="" coords="515,133,659,173"/>
+<area shape="poly" id="edge4_Node000002_Node000006" title=" " alt="" coords="450,151,501,151,501,156,450,156"/>
+<area shape="rect" id="Node000007" href="$classCurvaAceleracion.html#a32d7c8828d7b4bb88b25ee7a252f1b92" title="Aplica mapeo logaritmico." alt="" coords="511,197,662,237"/>
+<area shape="poly" id="edge5_Node000002_Node000007" title=" " alt="" coords="414,163,463,176,512,191,511,196,462,181,412,169"/>
+<area shape="rect" id="Node000008" href="$classCurvaAceleracion.html#acf3c774c4b4ba6eccf29ef8e083a8b21" title="Aplica mapeo sigmoide tipo S." alt="" coords="515,261,659,301"/>
+<area shape="poly" id="edge6_Node000002_Node000008" title=" " alt="" coords="439,164,464,177,481,194,490,212,497,230,512,247,519,252,515,256,509,251,493,233,485,214,477,197,461,181,437,168"/>
+</map>

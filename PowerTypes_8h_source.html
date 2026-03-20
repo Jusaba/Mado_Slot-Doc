@@ -1,0 +1,188 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>MandoSlot: Archivo de código fuente PowerTypes.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">MandoSlot<span id="projectnumber">&#160;0.1.0</span>
+   </div>
+   <div id="projectbrief">Firmware mando y caja de potencia para slot</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Buscar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('PowerTypes_8h_source.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">PowerTypes.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="PowerTypes_8h.html">Ir a la documentación de este archivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#ifndef POWER_TYPES_H</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#define POWER_TYPES_H</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;Arduino.h&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="foldopen" id="foldopen00017" data-start="{" data-end="};">
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="PowerTypes_8h.html">   17</a></span><span class="keyword">struct </span><a class="code hl_struct" href="PowerTypes_8h.html#structStartupConfig">StartupConfig</a> {</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="PowerTypes_8h.html#aab9a4814d568a9d8fa78663f6dd4661a">   18</a></span>    uint8_t <a class="code hl_variable" href="PowerTypes_8h.html#aab9a4814d568a9d8fa78663f6dd4661a">profileId</a>;</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="PowerTypes_8h.html#a7154282e0175bc339fec843237ea3859">   19</a></span>    uint8_t <a class="code hl_variable" href="PowerTypes_8h.html#a7154282e0175bc339fec843237ea3859">kickDutyPct</a>;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="PowerTypes_8h.html#a2d37bfe8b3d85519fe87a3b4a1c26d63">   20</a></span>    uint8_t <a class="code hl_variable" href="PowerTypes_8h.html#a2d37bfe8b3d85519fe87a3b4a1c26d63">kickMs</a>;</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="PowerTypes_8h.html#aaee48bcd297e148808f62a446d632068">   21</a></span>    uint8_t <a class="code hl_variable" href="PowerTypes_8h.html#aaee48bcd297e148808f62a446d632068">holdDutyPct</a>;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="PowerTypes_8h.html#ac7fa1af1a18b5aa2082ad8cd3cd3ecfe">   22</a></span>    uint8_t <a class="code hl_variable" href="PowerTypes_8h.html#ac7fa1af1a18b5aa2082ad8cd3cd3ecfe">holdMs</a>;</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="PowerTypes_8h.html#a3049ad1c944b2c1193cb72f37b668929">   23</a></span>    uint8_t <a class="code hl_variable" href="PowerTypes_8h.html#a3049ad1c944b2c1193cb72f37b668929">rampStepPct</a>;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="PowerTypes_8h.html#afa29691ba6915059170e7a2485e3d437">   24</a></span>    uint8_t <a class="code hl_variable" href="PowerTypes_8h.html#afa29691ba6915059170e7a2485e3d437">rampStepMs</a>;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>};</div>
+</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
+<div class="foldopen" id="foldopen00031" data-start="{" data-end="};">
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="PowerTypes_8h.html">   31</a></span><span class="keyword">struct </span><a class="code hl_struct" href="PowerTypes_8h.html#structRuntimeConfig">RuntimeConfig</a> {</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="PowerTypes_8h.html#a1bbaf9e30173701da01ee5bb15c13a89">   32</a></span>    uint8_t <a class="code hl_variable" href="PowerTypes_8h.html#a1bbaf9e30173701da01ee5bb15c13a89">brakeIntensity</a>;</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="PowerTypes_8h.html#ad1471b1dad10925012b2a4597becf7de">   33</a></span>    uint8_t <a class="code hl_variable" href="PowerTypes_8h.html#ad1471b1dad10925012b2a4597becf7de">brakeAuto</a>;</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="PowerTypes_8h.html#a98b0f3ce44c961dc5285eff177fe1867">   34</a></span>    <a class="code hl_struct" href="PowerTypes_8h.html#structStartupConfig">StartupConfig</a> <a class="code hl_variable" href="PowerTypes_8h.html#a98b0f3ce44c961dc5285eff177fe1867">startup</a>;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>};</div>
+</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
+<div class="foldopen" id="foldopen00041" data-start="{" data-end="}">
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="PowerTypes_8h.html#ab591ad1a1066c1a734e1236d3645a1e7">   41</a></span><span class="keyword">inline</span> <span class="keywordtype">void</span> <a class="code hl_function" href="PowerTypes_8h.html#ab591ad1a1066c1a734e1236d3645a1e7">cargarConfigPorDefecto</a>(<a class="code hl_struct" href="PowerTypes_8h.html#structRuntimeConfig">RuntimeConfig</a>&amp; cfg) {</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    cfg.<a class="code hl_variable" href="PowerTypes_8h.html#a1bbaf9e30173701da01ee5bb15c13a89">brakeIntensity</a> = 128;</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    cfg.<a class="code hl_variable" href="PowerTypes_8h.html#ad1471b1dad10925012b2a4597becf7de">brakeAuto</a> = 0;</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    cfg.<a class="code hl_variable" href="PowerTypes_8h.html#a98b0f3ce44c961dc5285eff177fe1867">startup</a>.<a class="code hl_variable" href="PowerTypes_8h.html#aab9a4814d568a9d8fa78663f6dd4661a">profileId</a> = 1;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    cfg.<a class="code hl_variable" href="PowerTypes_8h.html#a98b0f3ce44c961dc5285eff177fe1867">startup</a>.<a class="code hl_variable" href="PowerTypes_8h.html#a7154282e0175bc339fec843237ea3859">kickDutyPct</a> = 45;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    cfg.<a class="code hl_variable" href="PowerTypes_8h.html#a98b0f3ce44c961dc5285eff177fe1867">startup</a>.<a class="code hl_variable" href="PowerTypes_8h.html#a2d37bfe8b3d85519fe87a3b4a1c26d63">kickMs</a> = 40;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    cfg.<a class="code hl_variable" href="PowerTypes_8h.html#a98b0f3ce44c961dc5285eff177fe1867">startup</a>.<a class="code hl_variable" href="PowerTypes_8h.html#aaee48bcd297e148808f62a446d632068">holdDutyPct</a> = 22;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    cfg.<a class="code hl_variable" href="PowerTypes_8h.html#a98b0f3ce44c961dc5285eff177fe1867">startup</a>.<a class="code hl_variable" href="PowerTypes_8h.html#ac7fa1af1a18b5aa2082ad8cd3cd3ecfe">holdMs</a> = 80;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    cfg.<a class="code hl_variable" href="PowerTypes_8h.html#a98b0f3ce44c961dc5285eff177fe1867">startup</a>.<a class="code hl_variable" href="PowerTypes_8h.html#a3049ad1c944b2c1193cb72f37b668929">rampStepPct</a> = 3;</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    cfg.<a class="code hl_variable" href="PowerTypes_8h.html#a98b0f3ce44c961dc5285eff177fe1867">startup</a>.<a class="code hl_variable" href="PowerTypes_8h.html#afa29691ba6915059170e7a2485e3d437">rampStepMs</a> = 8;</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>}</div>
+</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
+<div class="foldopen" id="foldopen00060" data-start="{" data-end="}">
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="PowerTypes_8h.html#a8fd791120372e594e297b41bacafb046">   60</a></span><span class="keyword">inline</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="PowerTypes_8h.html#a8fd791120372e594e297b41bacafb046">sameStartup</a>(<span class="keyword">const</span> <a class="code hl_struct" href="PowerTypes_8h.html#structStartupConfig">StartupConfig</a>&amp; a, <span class="keyword">const</span> <a class="code hl_struct" href="PowerTypes_8h.html#structStartupConfig">StartupConfig</a>&amp; b) {</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keywordflow">return</span> a.<a class="code hl_variable" href="PowerTypes_8h.html#aab9a4814d568a9d8fa78663f6dd4661a">profileId</a> == b.<a class="code hl_variable" href="PowerTypes_8h.html#aab9a4814d568a9d8fa78663f6dd4661a">profileId</a> &amp;&amp;</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>           a.<a class="code hl_variable" href="PowerTypes_8h.html#a7154282e0175bc339fec843237ea3859">kickDutyPct</a> == b.<a class="code hl_variable" href="PowerTypes_8h.html#a7154282e0175bc339fec843237ea3859">kickDutyPct</a> &amp;&amp;</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>           a.<a class="code hl_variable" href="PowerTypes_8h.html#a2d37bfe8b3d85519fe87a3b4a1c26d63">kickMs</a> == b.<a class="code hl_variable" href="PowerTypes_8h.html#a2d37bfe8b3d85519fe87a3b4a1c26d63">kickMs</a> &amp;&amp;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>           a.<a class="code hl_variable" href="PowerTypes_8h.html#aaee48bcd297e148808f62a446d632068">holdDutyPct</a> == b.<a class="code hl_variable" href="PowerTypes_8h.html#aaee48bcd297e148808f62a446d632068">holdDutyPct</a> &amp;&amp;</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>           a.<a class="code hl_variable" href="PowerTypes_8h.html#ac7fa1af1a18b5aa2082ad8cd3cd3ecfe">holdMs</a> == b.<a class="code hl_variable" href="PowerTypes_8h.html#ac7fa1af1a18b5aa2082ad8cd3cd3ecfe">holdMs</a> &amp;&amp;</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>           a.<a class="code hl_variable" href="PowerTypes_8h.html#a3049ad1c944b2c1193cb72f37b668929">rampStepPct</a> == b.<a class="code hl_variable" href="PowerTypes_8h.html#a3049ad1c944b2c1193cb72f37b668929">rampStepPct</a> &amp;&amp;</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>           a.<a class="code hl_variable" href="PowerTypes_8h.html#afa29691ba6915059170e7a2485e3d437">rampStepMs</a> == b.<a class="code hl_variable" href="PowerTypes_8h.html#afa29691ba6915059170e7a2485e3d437">rampStepMs</a>;</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>}</div>
+</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span> </div>
+<div class="foldopen" id="foldopen00076" data-start="{" data-end="}">
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno"><a class="line" href="PowerTypes_8h.html#ab5fc5c42ba5acaae2a0e7de3a53ec42c">   76</a></span><span class="keyword">inline</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="PowerTypes_8h.html#ab5fc5c42ba5acaae2a0e7de3a53ec42c">sameRuntimeConfig</a>(<span class="keyword">const</span> <a class="code hl_struct" href="PowerTypes_8h.html#structRuntimeConfig">RuntimeConfig</a>&amp; a, <span class="keyword">const</span> <a class="code hl_struct" href="PowerTypes_8h.html#structRuntimeConfig">RuntimeConfig</a>&amp; b) {</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    <span class="keywordflow">return</span> a.<a class="code hl_variable" href="PowerTypes_8h.html#a1bbaf9e30173701da01ee5bb15c13a89">brakeIntensity</a> == b.<a class="code hl_variable" href="PowerTypes_8h.html#a1bbaf9e30173701da01ee5bb15c13a89">brakeIntensity</a> &amp;&amp;</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>           a.<a class="code hl_variable" href="PowerTypes_8h.html#ad1471b1dad10925012b2a4597becf7de">brakeAuto</a> == b.<a class="code hl_variable" href="PowerTypes_8h.html#ad1471b1dad10925012b2a4597becf7de">brakeAuto</a> &amp;&amp;</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>           <a class="code hl_function" href="PowerTypes_8h.html#a8fd791120372e594e297b41bacafb046">sameStartup</a>(a.<a class="code hl_variable" href="PowerTypes_8h.html#a98b0f3ce44c961dc5285eff177fe1867">startup</a>, b.<a class="code hl_variable" href="PowerTypes_8h.html#a98b0f3ce44c961dc5285eff177fe1867">startup</a>);</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>}</div>
+</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span> </div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span><span class="preprocessor">#endif  </span><span class="comment">// POWER_TYPES_H</span></div>
+<div class="ttc" id="aPowerTypes_8h_html_a1bbaf9e30173701da01ee5bb15c13a89"><div class="ttname"><a href="PowerTypes_8h.html#a1bbaf9e30173701da01ee5bb15c13a89">RuntimeConfig::brakeIntensity</a></div><div class="ttdeci">uint8_t brakeIntensity</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00032">PowerTypes.h:32</a></div></div>
+<div class="ttc" id="aPowerTypes_8h_html_a2d37bfe8b3d85519fe87a3b4a1c26d63"><div class="ttname"><a href="PowerTypes_8h.html#a2d37bfe8b3d85519fe87a3b4a1c26d63">StartupConfig::kickMs</a></div><div class="ttdeci">uint8_t kickMs</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00020">PowerTypes.h:20</a></div></div>
+<div class="ttc" id="aPowerTypes_8h_html_a3049ad1c944b2c1193cb72f37b668929"><div class="ttname"><a href="PowerTypes_8h.html#a3049ad1c944b2c1193cb72f37b668929">StartupConfig::rampStepPct</a></div><div class="ttdeci">uint8_t rampStepPct</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00023">PowerTypes.h:23</a></div></div>
+<div class="ttc" id="aPowerTypes_8h_html_a7154282e0175bc339fec843237ea3859"><div class="ttname"><a href="PowerTypes_8h.html#a7154282e0175bc339fec843237ea3859">StartupConfig::kickDutyPct</a></div><div class="ttdeci">uint8_t kickDutyPct</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00019">PowerTypes.h:19</a></div></div>
+<div class="ttc" id="aPowerTypes_8h_html_a8fd791120372e594e297b41bacafb046"><div class="ttname"><a href="PowerTypes_8h.html#a8fd791120372e594e297b41bacafb046">sameStartup</a></div><div class="ttdeci">bool sameStartup(const StartupConfig &amp;a, const StartupConfig &amp;b)</div><div class="ttdoc">Compara dos estructuras de arranque.</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00060">PowerTypes.h:60</a></div></div>
+<div class="ttc" id="aPowerTypes_8h_html_a98b0f3ce44c961dc5285eff177fe1867"><div class="ttname"><a href="PowerTypes_8h.html#a98b0f3ce44c961dc5285eff177fe1867">RuntimeConfig::startup</a></div><div class="ttdeci">StartupConfig startup</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00034">PowerTypes.h:34</a></div></div>
+<div class="ttc" id="aPowerTypes_8h_html_aab9a4814d568a9d8fa78663f6dd4661a"><div class="ttname"><a href="PowerTypes_8h.html#aab9a4814d568a9d8fa78663f6dd4661a">StartupConfig::profileId</a></div><div class="ttdeci">uint8_t profileId</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00018">PowerTypes.h:18</a></div></div>
+<div class="ttc" id="aPowerTypes_8h_html_aaee48bcd297e148808f62a446d632068"><div class="ttname"><a href="PowerTypes_8h.html#aaee48bcd297e148808f62a446d632068">StartupConfig::holdDutyPct</a></div><div class="ttdeci">uint8_t holdDutyPct</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00021">PowerTypes.h:21</a></div></div>
+<div class="ttc" id="aPowerTypes_8h_html_ab591ad1a1066c1a734e1236d3645a1e7"><div class="ttname"><a href="PowerTypes_8h.html#ab591ad1a1066c1a734e1236d3645a1e7">cargarConfigPorDefecto</a></div><div class="ttdeci">void cargarConfigPorDefecto(RuntimeConfig &amp;cfg)</div><div class="ttdoc">Carga valores por defecto en una configuracion runtime.</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00041">PowerTypes.h:41</a></div></div>
+<div class="ttc" id="aPowerTypes_8h_html_ab5fc5c42ba5acaae2a0e7de3a53ec42c"><div class="ttname"><a href="PowerTypes_8h.html#ab5fc5c42ba5acaae2a0e7de3a53ec42c">sameRuntimeConfig</a></div><div class="ttdeci">bool sameRuntimeConfig(const RuntimeConfig &amp;a, const RuntimeConfig &amp;b)</div><div class="ttdoc">Compara dos configuraciones runtime completas.</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00076">PowerTypes.h:76</a></div></div>
+<div class="ttc" id="aPowerTypes_8h_html_ac7fa1af1a18b5aa2082ad8cd3cd3ecfe"><div class="ttname"><a href="PowerTypes_8h.html#ac7fa1af1a18b5aa2082ad8cd3cd3ecfe">StartupConfig::holdMs</a></div><div class="ttdeci">uint8_t holdMs</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00022">PowerTypes.h:22</a></div></div>
+<div class="ttc" id="aPowerTypes_8h_html_ad1471b1dad10925012b2a4597becf7de"><div class="ttname"><a href="PowerTypes_8h.html#ad1471b1dad10925012b2a4597becf7de">RuntimeConfig::brakeAuto</a></div><div class="ttdeci">uint8_t brakeAuto</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00033">PowerTypes.h:33</a></div></div>
+<div class="ttc" id="aPowerTypes_8h_html_afa29691ba6915059170e7a2485e3d437"><div class="ttname"><a href="PowerTypes_8h.html#afa29691ba6915059170e7a2485e3d437">StartupConfig::rampStepMs</a></div><div class="ttdeci">uint8_t rampStepMs</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00024">PowerTypes.h:24</a></div></div>
+<div class="ttc" id="aPowerTypes_8h_html_structRuntimeConfig"><div class="ttname"><a href="PowerTypes_8h.html#structRuntimeConfig">RuntimeConfig</a></div><div class="ttdoc">Configuracion runtime aplicada por la caja de potencia.</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00031">PowerTypes.h:31</a></div></div>
+<div class="ttc" id="aPowerTypes_8h_html_structStartupConfig"><div class="ttname"><a href="PowerTypes_8h.html#structStartupConfig">StartupConfig</a></div><div class="ttdoc">Parametros de arranque recibidos por trama A4.</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00017">PowerTypes.h:17</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="dir_1a7221172842e608fb9ea3ccaa9af247.html">Power</a></li><li class="navelem"><a class="el" href="PowerTypes_8h.html">PowerTypes.h</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

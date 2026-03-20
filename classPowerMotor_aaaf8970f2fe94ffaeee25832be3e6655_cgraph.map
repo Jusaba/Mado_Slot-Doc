@@ -1,0 +1,7 @@
+<map id="PowerMotor::begin" name="PowerMotor::begin">
+<area shape="rect" id="Node000001" title="Inicializa canales PWM y pines de salida." alt="" coords="5,31,149,56"/>
+<area shape="rect" id="Node000002" href="$namespacePowerLedc.html#a989e7ea53bcc7088f12f065ad411379f" title="Vincula un pin a un canal PWM segun la version del core." alt="" coords="197,5,339,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="149,31,183,27,184,32,150,36"/>
+<area shape="rect" id="Node000003" href="$namespacePowerLedc.html#ae889e93b529bfbc08ae7342525bbfa2b" title="Escribe duty PWM con saturacion al maximo configurado." alt="" coords="201,55,335,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="150,50,188,55,187,60,149,55"/>
+</map>

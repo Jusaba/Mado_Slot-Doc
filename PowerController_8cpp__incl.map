@@ -1,0 +1,29 @@
+<map id="PowerController.cpp" name="PowerController.cpp">
+<area shape="rect" id="Node000001" title="Implementacion del orquestador principal de potencia." alt="" coords="437,5,589,31"/>
+<area shape="rect" id="Node000002" href="$PowerController_8h.html" title="Orquestador principal del firmware de la caja de potencia." alt="" coords="208,79,346,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="476,33,329,77,328,72,474,28"/>
+<area shape="rect" id="Node000008" href="$PowerConfig_8h.html" title="Constantes de pines, protocolo y control para la caja de potencia." alt="" coords="437,225,552,251"/>
+<area shape="poly" id="edge16_Node000001_Node000008" title=" " alt="" coords="515,31,499,211,494,211,509,31"/>
+<area shape="rect" id="Node000011" href="$Power_2Debug_8h.html" title=" " alt="" coords="551,79,627,104"/>
+<area shape="poly" id="edge17_Node000001_Node000011" title=" " alt="" coords="527,29,568,67,565,71,523,33"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="264,299,348,324"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="208,94,133,98,60,110,32,121,14,135,8,153,17,176,39,204,65,227,95,247,128,263,193,287,252,300,251,305,192,292,125,268,93,252,62,232,35,207,12,179,3,153,10,132,30,116,58,105,132,92,208,89"/>
+<area shape="rect" id="Node000004" href="$PowerMotor_8h.html" title="Logica de control de PWM, freno, arranque y rele de potencia." alt="" coords="175,152,286,177"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="272,106,248,142,243,139,267,103"/>
+<area shape="rect" id="Node000005" href="$PowerTypes_8h.html" title="Tipos y utilidades compartidas del firmware de potencia." alt="" coords="251,225,362,251"/>
+<area shape="poly" id="edge15_Node000002_Node000005" title=" " alt="" coords="284,103,300,151,308,211,302,212,294,153,279,105"/>
+<area shape="rect" id="Node000006" href="$PowerRS485_8h.html" title="Recepcion y parseo de tramas RS&#45;485 en la caja de potencia." alt="" coords="361,152,476,177"/>
+<area shape="poly" id="edge7_Node000002_Node000006" title=" " alt="" coords="301,102,384,143,382,148,299,106"/>
+<area shape="rect" id="Node000009" href="$PowerStorage_8h.html" title="Persistencia de configuracion runtime de la caja de potencia." alt="" coords="27,152,151,177"/>
+<area shape="poly" id="edge12_Node000002_Node000009" title=" " alt="" coords="248,107,133,149,132,144,246,102"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="232,178,231,212,234,231,241,249,257,271,277,289,274,293,253,275,236,252,229,232,226,212,226,178"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="244,175,286,214,282,218,241,179"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="309,251,309,285,304,285,304,251"/>
+<area shape="poly" id="edge8_Node000006_Node000003" title=" " alt="" coords="416,179,400,213,375,252,335,292,331,288,371,249,395,210,411,177"/>
+<area shape="poly" id="edge11_Node000006_Node000005" title=" " alt="" coords="402,180,338,220,335,215,399,175"/>
+<area shape="poly" id="edge9_Node000006_Node000008" title=" " alt="" coords="432,175,474,214,470,218,429,179"/>
+<area shape="poly" id="edge10_Node000008_Node000003" title=" " alt="" coords="465,253,351,296,349,291,463,248"/>
+<area shape="poly" id="edge13_Node000009_Node000003" title=" " alt="" coords="108,175,279,289,276,293,105,180"/>
+<area shape="poly" id="edge14_Node000009_Node000005" title=" " alt="" coords="125,175,259,218,257,224,123,180"/>
+<area shape="poly" id="edge18_Node000011_Node000003" title=" " alt="" coords="594,104,597,133,596,173,588,215,579,235,566,253,551,263,531,273,478,288,362,307,361,302,477,283,529,268,549,259,562,249,574,232,582,213,591,172,591,133,588,104"/>
+</map>

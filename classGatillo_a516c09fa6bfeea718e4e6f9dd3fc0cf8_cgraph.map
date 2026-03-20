@@ -1,0 +1,9 @@
+<map id="Gatillo::begin" name="Gatillo::begin">
+<area shape="rect" id="Node000001" title="Inicializa I2C, sensor y carga calibracion desde almacenamiento." alt="" coords="5,55,115,80"/>
+<area shape="rect" id="Node000002" href="$classGatillo.html#a3da7b53e3f0f996579b63099a004a3ec" title="Inicializa el bus I2C con los pines configurados." alt="" coords="178,5,342,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="112,52,194,31,195,37,113,57"/>
+<area shape="rect" id="Node000003" href="$classStorage.html#afda192e7d4148051f905ab2ed0e0a63c" title="Carga calibracion de gatillo." alt="" coords="163,55,357,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="115,65,149,65,149,70,115,70"/>
+<area shape="rect" id="Node000004" href="$classStorage.html#a00f4f097ebfd1f21adb99b5ce09d03a8" title="Carga zona muerta." alt="" coords="166,104,354,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="113,77,195,98,194,103,112,83"/>
+</map>

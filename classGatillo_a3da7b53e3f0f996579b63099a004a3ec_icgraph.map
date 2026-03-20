@@ -1,0 +1,7 @@
+<map id="Gatillo::_inicializarI2C" name="Gatillo::_inicializarI2C">
+<area shape="rect" id="Node000001" title="Inicializa el bus I2C con los pines configurados." alt="" coords="385,5,549,31"/>
+<area shape="rect" id="Node000002" href="$classGatillo.html#a516c09fa6bfeea718e4e6f9dd3fc0cf8" title="Inicializa I2C, sensor y carga calibracion desde almacenamiento." alt="" coords="228,5,337,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="371,21,337,21,337,15,371,15"/>
+<area shape="rect" id="Node000003" href="$classMandoController.html#aa041f5accb6f5de8eb190976b1cff43c" title="Inicializa todos los modulos y deja el sistema listo para operar." alt="" coords="5,5,180,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="214,21,180,21,180,15,214,15"/>
+</map>

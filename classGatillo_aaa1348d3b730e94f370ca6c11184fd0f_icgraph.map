@@ -1,0 +1,13 @@
+<map id="Gatillo::update" name="Gatillo::update">
+<area shape="rect" id="Node000001" title="Actualiza lectura y valor de gatillo normalizado." alt="" coords="736,77,855,102"/>
+<area shape="rect" id="Node000002" href="$classDiagnostico.html#a9a82e8440a5b4af6385b6593756eab94" title="Muestra lecturas detalladas del gatillo." alt="" coords="499,5,674,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="739,75,652,48,653,43,741,70"/>
+<area shape="rect" id="Node000004" href="$classMandoController.html#a1e51330a10f8f6bb7767149da13b98f0" title="Ejecuta un ciclo de control del sistema." alt="" coords="5,106,188,131"/>
+<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="749,109,688,124,562,137,463,136,363,129,236,124,188,123,188,118,236,119,364,124,463,130,562,131,688,119,747,104"/>
+<area shape="rect" id="Node000005" href="$classDiagnostico.html#aa853845f92b66d20a27016903f74e58d" title="Muestra estado actual de calibracion." alt="" coords="485,69,688,109"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="722,92,688,92,688,87,722,87"/>
+<area shape="rect" id="Node000003" href="$classMandoController.html#a725c609e24bb96d04806fc6bb23f56c9" title="Procesa comandos de consola serie." alt="" coords="236,69,437,109"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="495,51,416,72,415,67,494,46"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="223,106,189,110,188,105,222,101"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="471,92,438,92,438,87,471,87"/>
+</map>

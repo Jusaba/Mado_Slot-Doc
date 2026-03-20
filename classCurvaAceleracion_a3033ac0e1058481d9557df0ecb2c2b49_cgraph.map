@@ -1,0 +1,15 @@
+<map id="CurvaAceleracion::aplicar" name="CurvaAceleracion::aplicar">
+<area shape="rect" id="Node000001" title="Aplica la curva activa a una entrada normalizada." alt="" coords="5,141,193,166"/>
+<area shape="rect" id="Node000002" href="$classCurvaAceleracion.html#a0406a813b267c9b29775528899fe8072" title="Aplica interpolacion sobre un banco custom." alt="" coords="245,5,389,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,138,170,99,240,55,252,49,254,54,243,60,173,103,119,143"/>
+<area shape="rect" id="Node000004" href="$classCurvaAceleracion.html#afebc2dff10c717f507a13f328da95bbc" title="Aplica mapeo exponencial." alt="" coords="241,69,393,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="143,138,235,111,236,116,144,143"/>
+<area shape="rect" id="Node000005" href="$classCurvaAceleracion.html#aa82850b8bcd368e7f7958e5ef71ef6c5" title="Aplica mapeo lineal." alt="" coords="245,133,389,173"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="194,151,231,151,231,156,194,156"/>
+<area shape="rect" id="Node000006" href="$classCurvaAceleracion.html#a32d7c8828d7b4bb88b25ee7a252f1b92" title="Aplica mapeo logaritmico." alt="" coords="242,197,393,237"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="144,164,236,191,235,196,143,169"/>
+<area shape="rect" id="Node000007" href="$classCurvaAceleracion.html#acf3c774c4b4ba6eccf29ef8e083a8b21" title="Aplica mapeo sigmoide tipo S." alt="" coords="245,261,389,301"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="119,164,173,203,243,247,254,253,252,258,240,252,170,208,116,168"/>
+<area shape="rect" id="Node000003" href="$classCurvaAceleracion.html#ad7a8bf08bc79ed89d0038b6dab186279" title="Interpolacion lineal escalar." alt="" coords="441,13,617,38"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="390,23,428,23,428,28,390,28"/>
+</map>

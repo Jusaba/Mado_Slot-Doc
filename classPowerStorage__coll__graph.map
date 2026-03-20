@@ -1,0 +1,14 @@
+<map id="PowerStorage" name="PowerStorage">
+<area shape="rect" id="Node000001" title="Gestiona carga y guardado selectivo en NVS (power&#45;slot)." alt="" coords="132,361,244,387"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,273,104,299"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="86,304,171,359,168,363,83,308"/>
+<area shape="rect" id="Node000003" href="$PowerTypes_8h.html#structRuntimeConfig" title="Configuracion runtime aplicada por la caja de potencia." alt="" coords="129,273,247,299"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="191,313,191,361,185,361,185,313"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="121,5,188,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="152,44,142,119,142,165,149,210,164,244,181,271,177,274,159,247,144,211,137,165,137,119,146,44"/>
+<area shape="rect" id="Node000005" href="$PowerTypes_8h.html#structStartupConfig" title="Parametros de arranque recibidos por trama A4." alt="" coords="251,183,362,209"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="176,39,298,181,294,185,172,43"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="281,219,205,275,202,271,278,215"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="272,273,323,299"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="279,311,248,339,211,363,209,359,245,335,276,307"/>
+</map>

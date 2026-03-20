@@ -1,0 +1,8 @@
+<map id="PowerLedcCompat.h" name="PowerLedcCompat.h">
+<area shape="rect" id="Node000001" title="Capa de compatibilidad LEDC para cores ESP32 2.x y 3.x." alt="" coords="5,5,160,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="41,152,125,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="80,32,64,79,65,110,74,139,69,140,60,111,59,78,75,30"/>
+<area shape="rect" id="Node000003" href="$PowerConfig_8h.html" title="Constantes de pines, protocolo y control para la caja de potencia." alt="" coords="73,79,188,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="93,30,118,66,113,69,88,33"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="125,106,100,142,96,139,121,103"/>
+</map>

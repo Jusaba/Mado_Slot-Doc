@@ -1,0 +1,7 @@
+<map id="Storage::guardarStartupProfile" name="Storage::guardarStartupProfile">
+<area shape="rect" id="Node000001" title="Guarda perfil de arranque seleccionado." alt="" coords="452,5,671,31"/>
+<area shape="rect" id="Node000002" href="$classWebInterface.html#a6ab224aaf53403eb543b1612d39b4195" title=" " alt="" coords="205,5,404,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="439,21,404,21,404,15,439,15"/>
+<area shape="rect" id="Node000003" href="$classWebInterface.html#aadc1271f6e4446e4aba1466b0b345632" title="Inicia AP y servidor web con dependencias de negocio." alt="" coords="5,5,157,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="192,21,158,21,158,15,192,15"/>
+</map>

@@ -1,0 +1,18 @@
+<map id="CurvaAceleracion::setTipo" name="CurvaAceleracion::setTipo">
+<area shape="rect" id="Node000001" title="Selecciona el tipo de curva activa." alt="" coords="715,79,907,105"/>
+<area shape="rect" id="Node000002" href="$classMandoController.html#a89afa3e9cf4e72644cae89f632b76766" title="Carga curva, freno y perfil de arranque desde NVS." alt="" coords="228,5,415,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="770,76,721,56,666,40,601,30,535,24,415,23,415,18,536,19,602,25,667,35,723,51,772,71"/>
+<area shape="rect" id="Node000004" href="$classWebInterface.html#a948c70b95ba38459394598c62e371660" title=" " alt="" coords="463,50,667,75"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="701,82,667,77,667,72,702,76"/>
+<area shape="rect" id="Node000008" href="$classWebInterface.html#a0e9ba7933d9fe288df7201c6cedc0cbf" title=" " alt="" coords="471,100,659,140"/>
+<area shape="poly" id="edge6_Node000001_Node000008" title=" " alt="" coords="701,107,659,112,659,107,701,102"/>
+<area shape="rect" id="Node000009" href="$classWebInterface.html#a637ae0ebf9987d9d634ffb53f071e8e0" title=" " alt="" coords="471,164,659,204"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="770,113,668,154,633,166,631,161,666,150,768,108"/>
+<area shape="rect" id="Node000003" href="$classMandoController.html#aa041f5accb6f5de8eb190976b1cff43c" title="Inicializa todos los modulos y deja el sistema listo para operar." alt="" coords="5,54,180,79"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="214,47,164,57,163,51,213,42"/>
+<area shape="rect" id="Node000005" href="$classWebInterface.html#aadc1271f6e4446e4aba1466b0b345632" title="Inicia AP y servidor web con dependencias de negocio." alt="" coords="245,82,397,107"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="455,80,398,87,397,82,454,74"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="231,86,180,80,181,75,232,81"/>
+<area shape="poly" id="edge7_Node000008_Node000005" title=" " alt="" coords="457,111,397,105,398,100,457,106"/>
+<area shape="poly" id="edge9_Node000009_Node000005" title=" " alt="" coords="484,162,462,154,351,110,353,105,464,150,486,157"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="WebInterface::_handleCaptureMax" name="WebInterface::_handleCaptureMax">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,252,56"/>
+<area shape="rect" id="Node000002" href="$classWebInterface.html#a8e95fc54acad78fb662047e3d58dd465" title="Envia una respuesta JSON generica." alt="" coords="300,5,481,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="252,29,286,25,286,31,252,34"/>
+<area shape="rect" id="Node000003" href="$classGatillo.html#aeae700ca6861c9cb7206114f695cf93e" title="Captura el maximo actual para calibracion web." alt="" coords="313,55,468,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="252,52,299,56,299,62,252,57"/>
+<area shape="rect" id="Node000004" href="$classGatillo.html#afa22ac0516d376593a7a64e25cc57e49" title="Lee dos bytes de un registro del AS5600." alt="" coords="529,55,672,80"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="468,65,516,65,516,70,468,70"/>
+</map>

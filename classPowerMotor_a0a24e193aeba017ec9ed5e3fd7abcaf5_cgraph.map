@@ -1,0 +1,24 @@
+<map id="PowerMotor::update" name="PowerMotor::update">
+<area shape="rect" id="Node000001" title="Actualiza salidas de potencia segun gatillo, config y enlace." alt="" coords="5,196,159,221"/>
+<area shape="rect" id="Node000002" href="$classPowerMotor.html#a36f56fcf4401111592172e8f74cfddb6" title="Aplica salidas PWM con anti shoot&#45;through y dead&#45;time." alt="" coords="215,5,417,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,195,103,163,128,121,163,78,205,41,219,34,221,38,208,46,166,82,133,124,107,166,91,197"/>
+<area shape="rect" id="Node000004" href="$classPowerMotor.html#ab60f04df9aa181fc0900d46396347301" title="Calcula duty de aceleracion durante startup." alt="" coords="207,55,425,95"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="95,194,142,154,205,112,234,98,237,103,208,116,145,158,99,198"/>
+<area shape="rect" id="Node000006" href="$classPowerMotor.html#a843fd961bf6f09e5e8b20a1500146cc1" title="Cancela secuencia de arranque activa." alt="" coords="473,116,664,141"/>
+<area shape="poly" id="edge10_Node000001_Node000006" title=" " alt="" coords="108,194,153,174,206,157,271,144,337,135,459,127,460,132,337,141,272,149,207,162,155,179,110,198"/>
+<area shape="rect" id="Node000007" href="$classPowerMotor.html#ab04f2458498d7208390ccdc36351f2c2" title="Detecta si el perfil de arranque es plano (sin estrategia)." alt="" coords="217,171,415,196"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="159,198,203,193,203,198,159,203"/>
+<area shape="rect" id="Node000008" href="$classPowerMotor.html#a982aac0886d42230646e26bf1b6f4d21" title="Conmuta salida digital de rele principal." alt="" coords="230,220,402,245"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="159,214,216,220,216,225,159,219"/>
+<area shape="rect" id="Node000009" href="$classPowerMotor.html#a603323cac65b3393daeb77659d8d07d7" title="Lanza pulso de freno automatico proporcional a delta." alt="" coords="210,269,422,295"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="112,219,207,255,237,264,235,269,206,261,110,224"/>
+<area shape="rect" id="Node000010" href="$classPowerMotor.html#a68f8b70aba51a18b7a1f4f7d9fc7dc99" title="Activa secuencia de arranque K/H/R." alt="" coords="220,319,412,344"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="97,220,143,262,174,285,208,305,225,312,223,317,205,310,171,290,140,266,93,223"/>
+<area shape="rect" id="Node000011" href="$classPowerMotor.html#a95ba8b0aec165dd50211f80d8083c0b6" title="Actualiza solicitud de rele con histeresis." alt="" coords="217,369,415,409"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="93,220,136,284,169,322,208,354,218,360,215,365,205,359,165,326,132,288,88,223"/>
+<area shape="rect" id="Node000003" href="$namespacePowerLedc.html#ae889e93b529bfbc08ae7342525bbfa2b" title="Escribe duty PWM con saturacion al maximo configurado." alt="" coords="502,5,635,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="418,15,488,15,488,21,418,21"/>
+<area shape="rect" id="Node000005" href="$classPowerMotor.html#a4333b4c408640bdba84740f344ade5df" title="Convierte porcentaje 0..100 a duty PWM 0..255." alt="" coords="478,63,659,88"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="426,73,464,73,464,78,426,78"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="412,93,495,111,494,116,411,98"/>
+</map>

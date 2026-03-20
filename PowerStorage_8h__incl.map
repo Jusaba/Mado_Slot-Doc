@@ -1,0 +1,10 @@
+<map id="PowerStorage.h" name="PowerStorage.h">
+<area shape="rect" id="Node000001" title="Persistencia de configuracion runtime de la caja de potencia." alt="" coords="15,5,139,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="55,152,139,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="58,33,38,47,19,64,9,83,8,93,12,103,31,126,56,143,53,148,27,130,7,105,3,93,4,82,15,61,34,43,54,29"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="22,79,133,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="80,31,80,65,75,65,75,31"/>
+<area shape="rect" id="Node000004" href="$PowerTypes_8h.html" title="Tipos y utilidades compartidas del firmware de potencia." alt="" coords="157,79,267,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="100,28,179,70,176,74,98,33"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="195,106,129,147,126,142,192,102"/>
+</map>

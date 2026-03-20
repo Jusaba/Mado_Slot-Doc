@@ -1,0 +1,5 @@
+<map id="CurvaAceleracion::_aplicarCustom" name="CurvaAceleracion::_aplicarCustom">
+<area shape="rect" id="Node000001" title="Aplica interpolacion sobre un banco custom." alt="" coords="5,5,149,45"/>
+<area shape="rect" id="Node000002" href="$classCurvaAceleracion.html#ad7a8bf08bc79ed89d0038b6dab186279" title="Interpolacion lineal escalar." alt="" coords="197,13,373,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="150,23,184,23,184,28,150,28"/>
+</map>

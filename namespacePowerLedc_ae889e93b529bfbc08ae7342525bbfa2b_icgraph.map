@@ -1,0 +1,11 @@
+<map id="PowerLedc::write" name="PowerLedc::write">
+<area shape="rect" id="Node000001" title="Escribe duty PWM con saturacion al maximo configurado." alt="" coords="475,31,608,56"/>
+<area shape="rect" id="Node000002" href="$classPowerMotor.html#a36f56fcf4401111592172e8f74cfddb6" title="Aplica salidas PWM con anti shoot&#45;through y dead&#45;time." alt="" coords="224,5,427,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="461,37,426,33,427,27,461,31"/>
+<area shape="rect" id="Node000005" href="$classPowerMotor.html#aaaf8970f2fe94ffaeee25832be3e6655" title="Inicializa canales PWM y pines de salida." alt="" coords="253,55,397,80"/>
+<area shape="poly" id="edge3_Node000001_Node000005" title=" " alt="" coords="461,55,398,62,397,57,461,50"/>
+<area shape="rect" id="Node000003" href="$classPowerMotor.html#a0a24e193aeba017ec9ed5e3fd7abcaf5" title="Actualiza salidas de potencia segun gatillo, config y enlace." alt="" coords="14,5,167,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="211,21,168,21,168,15,211,15"/>
+<area shape="rect" id="Node000006" href="$classPowerController.html#a0cf956f8c1eee47abd324d647e2fee0a" title="Inicializa serial, NVS, RS&#45;485 y modulo de motor." alt="" coords="5,55,176,80"/>
+<area shape="poly" id="edge4_Node000005_Node000006" title=" " alt="" coords="240,70,176,70,176,65,240,65"/>
+</map>

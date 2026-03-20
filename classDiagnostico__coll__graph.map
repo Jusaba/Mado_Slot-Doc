@@ -1,0 +1,15 @@
+<map id="Diagnostico" name="Diagnostico">
+<area shape="rect" id="Node000001" title="Agrupa pruebas de estabilidad, I2C y estado de calibracion." alt="" coords="217,225,316,251"/>
+<area shape="rect" id="Node000002" href="$classGatillo.html" title="Encapsula lectura, calibracion y procesamiento del gatillo." alt="" coords="234,137,299,163"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="269,177,269,225,264,225,264,177"/>
+<area shape="rect" id="Node000003" href="$classStorage.html" title="Encapsula operaciones de lectura/escritura en Preferences." alt="" coords="5,5,77,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="45,45,52,80,59,97,71,111,99,125,142,134,234,144,234,150,141,139,97,130,68,115,55,100,47,82,39,46"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="114,5,153,31"/>
+<area shape="poly" id="edge3_Node000002_Node000005" title=" " alt="" coords="136,44,143,79,150,96,161,112,177,124,196,134,235,144,233,149,194,139,174,129,157,115,145,99,138,81,131,45"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="241,5,292,31"/>
+<area shape="poly" id="edge4_Node000002_Node000006" title=" " alt="" coords="269,44,269,137,264,137,264,44"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="317,5,368,31"/>
+<area shape="poly" id="edge5_Node000002_Node000007" title=" " alt="" coords="342,45,333,79,315,115,289,139,285,135,311,112,328,78,337,44"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="453,5,520,31"/>
+<area shape="poly" id="edge6_Node000002_Node000008" title=" " alt="" coords="487,46,479,82,470,100,456,115,428,129,387,138,300,149,299,144,386,133,427,124,453,111,465,97,474,80,482,44"/>
+</map>

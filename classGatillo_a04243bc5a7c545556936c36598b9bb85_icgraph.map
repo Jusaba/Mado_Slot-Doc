@@ -1,0 +1,21 @@
+<map id="Gatillo::getValor" name="Gatillo::getValor">
+<area shape="rect" id="Node000001" title=" " alt="" coords="976,103,1103,129"/>
+<area shape="rect" id="Node000002" href="$classWebInterface.html#a8285a7e90e5bf121f22125117e5bec26" title=" " alt="" coords="720,103,928,129"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="962,119,928,119,928,113,962,113"/>
+<area shape="rect" id="Node000005" href="$classMandoController.html#a1e51330a10f8f6bb7767149da13b98f0" title="Ejecuta un ciclo de control del sistema." alt="" coords="5,46,188,71"/>
+<area shape="poly" id="edge11_Node000001_Node000005" title=" " alt="" coords="1005,99,968,80,927,64,826,36,738,18,660,10,587,9,512,13,432,21,236,43,184,49,183,43,236,37,432,16,512,8,587,3,661,5,739,13,827,31,929,59,970,75,1007,94"/>
+<area shape="rect" id="Node000007" href="$classMandoController.html#a122969971fef162f8335d24d4658254e" title="Emite telemetria de depuracion por serie." alt="" coords="485,39,672,79"/>
+<area shape="poly" id="edge5_Node000001_Node000007" title=" " alt="" coords="975,103,928,93,794,76,672,66,672,61,794,71,928,88,976,97"/>
+<area shape="rect" id="Node000008" href="$classDiagnostico.html#a9a82e8440a5b4af6385b6593756eab94" title="Muestra lecturas detalladas del gatillo." alt="" coords="491,153,666,193"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="973,134,928,143,791,160,666,171,666,165,790,155,928,137,972,129"/>
+<area shape="rect" id="Node000009" href="$classDiagnostico.html#aa853845f92b66d20a27016903f74e58d" title="Muestra estado actual de calibracion." alt="" coords="723,208,925,248"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="1011,139,929,189,882,210,879,206,927,184,1008,134"/>
+<area shape="rect" id="Node000003" href="$classWebInterface.html#aadc1271f6e4446e4aba1466b0b345632" title="Inicia AP y servidor web con dependencias de negocio." alt="" coords="503,103,655,129"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="706,119,655,119,655,113,706,113"/>
+<area shape="rect" id="Node000004" href="$classMandoController.html#a725c609e24bb96d04806fc6bb23f56c9" title="Procesa comandos de consola serie." alt="" coords="236,124,437,164"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="489,129,438,135,437,130,489,124"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="266,122,133,74,134,69,268,117"/>
+<area shape="poly" id="edge6_Node000007_Node000005" title=" " alt="" coords="472,61,188,61,188,56,472,56"/>
+<area shape="poly" id="edge8_Node000008_Node000004" title=" " alt="" coords="478,164,437,159,438,154,478,158"/>
+<area shape="poly" id="edge10_Node000009_Node000004" title=" " alt="" coords="709,232,600,226,541,219,485,208,426,189,375,166,377,162,428,184,486,203,542,213,600,221,709,227"/>
+</map>

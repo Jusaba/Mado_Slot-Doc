@@ -1,0 +1,9 @@
+<map id="PowerMotor" name="PowerMotor">
+<area shape="rect" id="Node000001" title="Ejecuta la estrategia de salida en tiempo real." alt="" coords="129,137,229,163"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,72,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="42,44,48,79,55,96,66,111,95,131,129,142,128,147,93,136,62,115,51,99,43,81,36,45"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="153,5,204,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="181,44,181,137,176,137,176,44"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="271,5,385,31"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="329,45,321,81,313,99,301,115,285,128,267,137,230,147,228,142,265,132,282,123,297,111,308,97,316,79,324,44"/>
+</map>

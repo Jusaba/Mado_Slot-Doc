@@ -1,0 +1,223 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>MandoSlot: Archivo de código fuente CurvaAceleracion.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">MandoSlot<span id="projectnumber">&#160;0.1.0</span>
+   </div>
+   <div id="projectbrief">Firmware mando y caja de potencia para slot</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Buscar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('CurvaAceleracion_8h_source.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">CurvaAceleracion.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="CurvaAceleracion_8h.html">Ir a la documentación de este archivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#ifndef CURVAACELERACION_H</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#define CURVAACELERACION_H</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;Arduino.h&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &quot;<a class="code" href="Configuracion_8h.html">Configuracion.h</a>&quot;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
+<div class="foldopen" id="foldopen00018" data-start="{" data-end="};">
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="CurvaAceleracion_8h.html#afffb161533e5e74e0fcae841622a26b7">   18</a></span><span class="keyword">enum class</span> <a class="code hl_enumeration" href="CurvaAceleracion_8h.html#afffb161533e5e74e0fcae841622a26b7">TipoCurva</a> : uint8_t {</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    <a class="code hl_enumvalue" href="CurvaAceleracion_8h.html#afffb161533e5e74e0fcae841622a26b7a9b9ff7f1774e06092c715225f3c8a59e">LINEAL</a>       = 0,</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <a class="code hl_enumvalue" href="CurvaAceleracion_8h.html#afffb161533e5e74e0fcae841622a26b7a4344a80408fcfc22bac257e45ba07e81">EXPONENCIAL</a>  = 1,</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <a class="code hl_enumvalue" href="CurvaAceleracion_8h.html#afffb161533e5e74e0fcae841622a26b7a1e232e2aa19b806b3cc9e924c77ad186">LOGARITMICA</a>  = 2,</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <a class="code hl_enumvalue" href="CurvaAceleracion_8h.html#afffb161533e5e74e0fcae841622a26b7a7f46ffa7d5d8f98bce2050f6c8f3bdd7">S_CURVE</a>      = 3,</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <a class="code hl_enumvalue" href="CurvaAceleracion_8h.html#afffb161533e5e74e0fcae841622a26b7a96b4626bc47f80957508b5ec42ee5f27">CUSTOM_1</a>     = 4,</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <a class="code hl_enumvalue" href="CurvaAceleracion_8h.html#afffb161533e5e74e0fcae841622a26b7ab7654b1a285c20934afe66059eb48cc0">CUSTOM_2</a>     = 5,</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <a class="code hl_enumvalue" href="CurvaAceleracion_8h.html#afffb161533e5e74e0fcae841622a26b7ac9f3eaef1239d112ade7c3ef8959bbab">CUSTOM_3</a>     = 6,</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <a class="code hl_enumvalue" href="CurvaAceleracion_8h.html#afffb161533e5e74e0fcae841622a26b7a3db435e35e627e40e88ab9fd3107cbf1">CUSTOM_4</a>     = 7</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>};</div>
+</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span> </div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="CurvaAceleracion_8h.html#a6226f10a16f9d0aec160ac933fc73d24">   32</a></span><span class="keyword">const</span> uint8_t <a class="code hl_variable" href="CurvaAceleracion_8h.html#a6226f10a16f9d0aec160ac933fc73d24">CUSTOM_CURVE_POINTS</a> = 16;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="CurvaAceleracion_8h.html#af6aaf1e4231c0d8bb28b13d06340c171">   36</a></span><span class="keyword">const</span> uint8_t <a class="code hl_variable" href="CurvaAceleracion_8h.html#af6aaf1e4231c0d8bb28b13d06340c171">CUSTOM_CURVE_SLOTS</a> = 4;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
+<div class="foldopen" id="foldopen00042" data-start="{" data-end="};">
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="classCurvaAceleracion.html">   42</a></span><span class="keyword">class </span><a class="code hl_class" href="classCurvaAceleracion.html">CurvaAceleracion</a> {</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <a class="code hl_function" href="classCurvaAceleracion.html#a4167566cc24ef79b9bc97e83db1b1003">CurvaAceleracion</a>();</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <span class="keywordtype">float</span> <a class="code hl_function" href="classCurvaAceleracion.html#a3033ac0e1058481d9557df0ecb2c2b49">aplicar</a>(<span class="keywordtype">float</span> input) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span> </div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCurvaAceleracion.html#a0d854abe24929caf415075c14c8d2d45">preview</a>(<span class="keywordtype">float</span>* samples, uint8_t numSamples) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span> </div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <span class="comment">// Setters</span></div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCurvaAceleracion.html#a4f6761aedfd7adbd1cf731ba79e2b3e7">setTipo</a>(<a class="code hl_enumeration" href="CurvaAceleracion_8h.html#afffb161533e5e74e0fcae841622a26b7">TipoCurva</a> tipo);</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span> </div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCurvaAceleracion.html#af706ef699ee4f68957d5f77d73221a88">setExponente</a>(<span class="keywordtype">float</span> exp);</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span> </div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCurvaAceleracion.html#accffeec5e2190936b1aadc193a8897f7">setPendiente</a>(<span class="keywordtype">float</span> steep);</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span> </div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCurvaAceleracion.html#a209dce236467c5600d9ff65e27d74df0">setCustomPoints</a>(<span class="keyword">const</span> uint8_t* points, uint8_t slot);</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span> </div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCurvaAceleracion.html#acb9af4719772de9b30adfb7f54fb104b">setCustomPointsTodas</a>(<span class="keyword">const</span> uint8_t* points64);</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span> </div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCurvaAceleracion.html#ad2771e6da18f02a94cc5017fa3c5ab7c">generarCustomDesdeTipo</a>(<a class="code hl_enumeration" href="CurvaAceleracion_8h.html#afffb161533e5e74e0fcae841622a26b7">TipoCurva</a> tipo);</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span> </div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>    <span class="comment">// Getters</span></div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno"><a class="line" href="classCurvaAceleracion.html#a8af4966afca781109c2d519bfe99fc31">  102</a></span>    <a class="code hl_enumeration" href="CurvaAceleracion_8h.html#afffb161533e5e74e0fcae841622a26b7">TipoCurva</a> <a class="code hl_function" href="classCurvaAceleracion.html#a8af4966afca781109c2d519bfe99fc31">getTipo</a>()<span class="keyword"> const       </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classCurvaAceleracion.html#a33722c64a2125538e2fbfeeed2ec5cbc">_tipo</a>; }</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno"><a class="line" href="classCurvaAceleracion.html#a25349c2be4c23a8e19a5d8860bd26cfe">  103</a></span>    <span class="keywordtype">float</span> <a class="code hl_function" href="classCurvaAceleracion.html#a25349c2be4c23a8e19a5d8860bd26cfe">getExponente</a>()<span class="keyword"> const      </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classCurvaAceleracion.html#a3aaa2f35717f4eec1c84f2e08ebb8bd8">_exponente</a>; }</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno"><a class="line" href="classCurvaAceleracion.html#adb7481a2946e0533de7cfb1d452f083d">  104</a></span>    <span class="keywordtype">float</span> <a class="code hl_function" href="classCurvaAceleracion.html#adb7481a2946e0533de7cfb1d452f083d">getPendiente</a>()<span class="keyword"> const      </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classCurvaAceleracion.html#ab56df64a60d09caac6b936bb5c8d4388">_pendiente</a>; }</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCurvaAceleracion.html#ac63da34f18b1c9b7b4cc5d7af07e78c8">getCustomPoints</a>(uint8_t* points, uint8_t slot) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span> </div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCurvaAceleracion.html#aa59b9d28169acfb4e03a7f7d57d1930d">getCustomPointsActiva</a>(uint8_t* points) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span> </div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCurvaAceleracion.html#a3d737bcb6ddee7078c94826b4d38babd">getCustomPointsTodas</a>(uint8_t* points64) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span> </div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>    uint8_t <a class="code hl_function" href="classCurvaAceleracion.html#ad740f8a810a388e10d6973b1882e2512">getCustomSlotActivo</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span> </div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno"><a class="line" href="classCurvaAceleracion.html#a33722c64a2125538e2fbfeeed2ec5cbc">  131</a></span>    <a class="code hl_enumeration" href="CurvaAceleracion_8h.html#afffb161533e5e74e0fcae841622a26b7">TipoCurva</a> <a class="code hl_variable" href="classCurvaAceleracion.html#a33722c64a2125538e2fbfeeed2ec5cbc">_tipo</a>;</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno"><a class="line" href="classCurvaAceleracion.html#a3aaa2f35717f4eec1c84f2e08ebb8bd8">  132</a></span>    <span class="keywordtype">float</span> <a class="code hl_variable" href="classCurvaAceleracion.html#a3aaa2f35717f4eec1c84f2e08ebb8bd8">_exponente</a>;</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno"><a class="line" href="classCurvaAceleracion.html#ab56df64a60d09caac6b936bb5c8d4388">  133</a></span>    <span class="keywordtype">float</span> <a class="code hl_variable" href="classCurvaAceleracion.html#ab56df64a60d09caac6b936bb5c8d4388">_pendiente</a>;</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno"><a class="line" href="classCurvaAceleracion.html#a3920fe16effbb180330d9c00fe24f293">  134</a></span>    uint8_t <a class="code hl_variable" href="classCurvaAceleracion.html#a3920fe16effbb180330d9c00fe24f293">_customPoints</a>[<a class="code hl_variable" href="CurvaAceleracion_8h.html#af6aaf1e4231c0d8bb28b13d06340c171">CUSTOM_CURVE_SLOTS</a>][<a class="code hl_variable" href="CurvaAceleracion_8h.html#a6226f10a16f9d0aec160ac933fc73d24">CUSTOM_CURVE_POINTS</a>];</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span> </div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>    <span class="keywordtype">float</span> <a class="code hl_function" href="classCurvaAceleracion.html#aa82850b8bcd368e7f7958e5ef71ef6c5">_aplicarLineal</a>(<span class="keywordtype">float</span> in) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>    <span class="keywordtype">float</span> <a class="code hl_function" href="classCurvaAceleracion.html#afebc2dff10c717f507a13f328da95bbc">_aplicarExponencial</a>(<span class="keywordtype">float</span> in) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>    <span class="keywordtype">float</span> <a class="code hl_function" href="classCurvaAceleracion.html#a32d7c8828d7b4bb88b25ee7a252f1b92">_aplicarLogaritmica</a>(<span class="keywordtype">float</span> in) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>    <span class="keywordtype">float</span> <a class="code hl_function" href="classCurvaAceleracion.html#acf3c774c4b4ba6eccf29ef8e083a8b21">_aplicarSCurve</a>(<span class="keywordtype">float</span> in) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>    <span class="keywordtype">float</span> <a class="code hl_function" href="classCurvaAceleracion.html#a0406a813b267c9b29775528899fe8072">_aplicarCustom</a>(<span class="keywordtype">float</span> in, uint8_t slot) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>    <span class="keyword">static</span> <span class="keywordtype">float</span> <a class="code hl_function" href="classCurvaAceleracion.html#ad7a8bf08bc79ed89d0038b6dab186279">_lerp</a>(<span class="keywordtype">float</span> a, <span class="keywordtype">float</span> b, <span class="keywordtype">float</span> t);</div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>};</div>
+</div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span> </div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span><span class="preprocessor">#endif </span><span class="comment">// CURVAACELERACION_H</span></div>
+<div class="ttc" id="aConfiguracion_8h_html"><div class="ttname"><a href="Configuracion_8h.html">Configuracion.h</a></div><div class="ttdoc">Constantes globales de hardware, protocolo y defaults del mando.</div></div>
+<div class="ttc" id="aCurvaAceleracion_8h_html_a6226f10a16f9d0aec160ac933fc73d24"><div class="ttname"><a href="CurvaAceleracion_8h.html#a6226f10a16f9d0aec160ac933fc73d24">CUSTOM_CURVE_POINTS</a></div><div class="ttdeci">const uint8_t CUSTOM_CURVE_POINTS</div><div class="ttdoc">Numero de puntos por curva custom.</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8h_source.html#l00032">CurvaAceleracion.h:32</a></div></div>
+<div class="ttc" id="aCurvaAceleracion_8h_html_af6aaf1e4231c0d8bb28b13d06340c171"><div class="ttname"><a href="CurvaAceleracion_8h.html#af6aaf1e4231c0d8bb28b13d06340c171">CUSTOM_CURVE_SLOTS</a></div><div class="ttdeci">const uint8_t CUSTOM_CURVE_SLOTS</div><div class="ttdoc">Numero de bancos de curva custom almacenados.</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8h_source.html#l00036">CurvaAceleracion.h:36</a></div></div>
+<div class="ttc" id="aCurvaAceleracion_8h_html_afffb161533e5e74e0fcae841622a26b7"><div class="ttname"><a href="CurvaAceleracion_8h.html#afffb161533e5e74e0fcae841622a26b7">TipoCurva</a></div><div class="ttdeci">TipoCurva</div><div class="ttdoc">Tipos de curva disponibles para transformar el gatillo.</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8h_source.html#l00018">CurvaAceleracion.h:18</a></div></div>
+<div class="ttc" id="aCurvaAceleracion_8h_html_afffb161533e5e74e0fcae841622a26b7a1e232e2aa19b806b3cc9e924c77ad186"><div class="ttname"><a href="CurvaAceleracion_8h.html#afffb161533e5e74e0fcae841622a26b7a1e232e2aa19b806b3cc9e924c77ad186">TipoCurva::LOGARITMICA</a></div><div class="ttdeci">@ LOGARITMICA</div></div>
+<div class="ttc" id="aCurvaAceleracion_8h_html_afffb161533e5e74e0fcae841622a26b7a3db435e35e627e40e88ab9fd3107cbf1"><div class="ttname"><a href="CurvaAceleracion_8h.html#afffb161533e5e74e0fcae841622a26b7a3db435e35e627e40e88ab9fd3107cbf1">TipoCurva::CUSTOM_4</a></div><div class="ttdeci">@ CUSTOM_4</div></div>
+<div class="ttc" id="aCurvaAceleracion_8h_html_afffb161533e5e74e0fcae841622a26b7a4344a80408fcfc22bac257e45ba07e81"><div class="ttname"><a href="CurvaAceleracion_8h.html#afffb161533e5e74e0fcae841622a26b7a4344a80408fcfc22bac257e45ba07e81">TipoCurva::EXPONENCIAL</a></div><div class="ttdeci">@ EXPONENCIAL</div></div>
+<div class="ttc" id="aCurvaAceleracion_8h_html_afffb161533e5e74e0fcae841622a26b7a7f46ffa7d5d8f98bce2050f6c8f3bdd7"><div class="ttname"><a href="CurvaAceleracion_8h.html#afffb161533e5e74e0fcae841622a26b7a7f46ffa7d5d8f98bce2050f6c8f3bdd7">TipoCurva::S_CURVE</a></div><div class="ttdeci">@ S_CURVE</div></div>
+<div class="ttc" id="aCurvaAceleracion_8h_html_afffb161533e5e74e0fcae841622a26b7a96b4626bc47f80957508b5ec42ee5f27"><div class="ttname"><a href="CurvaAceleracion_8h.html#afffb161533e5e74e0fcae841622a26b7a96b4626bc47f80957508b5ec42ee5f27">TipoCurva::CUSTOM_1</a></div><div class="ttdeci">@ CUSTOM_1</div></div>
+<div class="ttc" id="aCurvaAceleracion_8h_html_afffb161533e5e74e0fcae841622a26b7a9b9ff7f1774e06092c715225f3c8a59e"><div class="ttname"><a href="CurvaAceleracion_8h.html#afffb161533e5e74e0fcae841622a26b7a9b9ff7f1774e06092c715225f3c8a59e">TipoCurva::LINEAL</a></div><div class="ttdeci">@ LINEAL</div></div>
+<div class="ttc" id="aCurvaAceleracion_8h_html_afffb161533e5e74e0fcae841622a26b7ab7654b1a285c20934afe66059eb48cc0"><div class="ttname"><a href="CurvaAceleracion_8h.html#afffb161533e5e74e0fcae841622a26b7ab7654b1a285c20934afe66059eb48cc0">TipoCurva::CUSTOM_2</a></div><div class="ttdeci">@ CUSTOM_2</div></div>
+<div class="ttc" id="aCurvaAceleracion_8h_html_afffb161533e5e74e0fcae841622a26b7ac9f3eaef1239d112ade7c3ef8959bbab"><div class="ttname"><a href="CurvaAceleracion_8h.html#afffb161533e5e74e0fcae841622a26b7ac9f3eaef1239d112ade7c3ef8959bbab">TipoCurva::CUSTOM_3</a></div><div class="ttdeci">@ CUSTOM_3</div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html"><div class="ttname"><a href="classCurvaAceleracion.html">CurvaAceleracion</a></div><div class="ttdoc">Gestiona y aplica curvas lineales, analiticas y custom.</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8h_source.html#l00042">CurvaAceleracion.h:42</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_a0406a813b267c9b29775528899fe8072"><div class="ttname"><a href="classCurvaAceleracion.html#a0406a813b267c9b29775528899fe8072">CurvaAceleracion::_aplicarCustom</a></div><div class="ttdeci">float _aplicarCustom(float in, uint8_t slot) const</div><div class="ttdoc">Aplica interpolacion sobre un banco custom.</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8cpp_source.html#l00151">CurvaAceleracion.cpp:151</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_a0d854abe24929caf415075c14c8d2d45"><div class="ttname"><a href="classCurvaAceleracion.html#a0d854abe24929caf415075c14c8d2d45">CurvaAceleracion::preview</a></div><div class="ttdeci">void preview(float *samples, uint8_t numSamples) const</div><div class="ttdoc">Genera muestras de previsualizacion de la curva activa.</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8cpp_source.html#l00054">CurvaAceleracion.cpp:54</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_a209dce236467c5600d9ff65e27d74df0"><div class="ttname"><a href="classCurvaAceleracion.html#a209dce236467c5600d9ff65e27d74df0">CurvaAceleracion::setCustomPoints</a></div><div class="ttdeci">void setCustomPoints(const uint8_t *points, uint8_t slot)</div><div class="ttdoc">Reemplaza un banco custom.</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8cpp_source.html#l00079">CurvaAceleracion.cpp:79</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_a25349c2be4c23a8e19a5d8860bd26cfe"><div class="ttname"><a href="classCurvaAceleracion.html#a25349c2be4c23a8e19a5d8860bd26cfe">CurvaAceleracion::getExponente</a></div><div class="ttdeci">float getExponente() const</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8h_source.html#l00103">CurvaAceleracion.h:103</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_a3033ac0e1058481d9557df0ecb2c2b49"><div class="ttname"><a href="classCurvaAceleracion.html#a3033ac0e1058481d9557df0ecb2c2b49">CurvaAceleracion::aplicar</a></div><div class="ttdeci">float aplicar(float input) const</div><div class="ttdoc">Aplica la curva activa a una entrada normalizada.</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8cpp_source.html#l00026">CurvaAceleracion.cpp:26</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_a32d7c8828d7b4bb88b25ee7a252f1b92"><div class="ttname"><a href="classCurvaAceleracion.html#a32d7c8828d7b4bb88b25ee7a252f1b92">CurvaAceleracion::_aplicarLogaritmica</a></div><div class="ttdeci">float _aplicarLogaritmica(float in) const</div><div class="ttdoc">Aplica mapeo logaritmico.</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8cpp_source.html#l00135">CurvaAceleracion.cpp:135</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_a33722c64a2125538e2fbfeeed2ec5cbc"><div class="ttname"><a href="classCurvaAceleracion.html#a33722c64a2125538e2fbfeeed2ec5cbc">CurvaAceleracion::_tipo</a></div><div class="ttdeci">TipoCurva _tipo</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8h_source.html#l00131">CurvaAceleracion.h:131</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_a3920fe16effbb180330d9c00fe24f293"><div class="ttname"><a href="classCurvaAceleracion.html#a3920fe16effbb180330d9c00fe24f293">CurvaAceleracion::_customPoints</a></div><div class="ttdeci">uint8_t _customPoints[CUSTOM_CURVE_SLOTS][CUSTOM_CURVE_POINTS]</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8h_source.html#l00134">CurvaAceleracion.h:134</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_a3aaa2f35717f4eec1c84f2e08ebb8bd8"><div class="ttname"><a href="classCurvaAceleracion.html#a3aaa2f35717f4eec1c84f2e08ebb8bd8">CurvaAceleracion::_exponente</a></div><div class="ttdeci">float _exponente</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8h_source.html#l00132">CurvaAceleracion.h:132</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_a3d737bcb6ddee7078c94826b4d38babd"><div class="ttname"><a href="classCurvaAceleracion.html#a3d737bcb6ddee7078c94826b4d38babd">CurvaAceleracion::getCustomPointsTodas</a></div><div class="ttdeci">void getCustomPointsTodas(uint8_t *points64) const</div><div class="ttdoc">Obtiene todos los bancos custom concatenados.</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8cpp_source.html#l00097">CurvaAceleracion.cpp:97</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_a4167566cc24ef79b9bc97e83db1b1003"><div class="ttname"><a href="classCurvaAceleracion.html#a4167566cc24ef79b9bc97e83db1b1003">CurvaAceleracion::CurvaAceleracion</a></div><div class="ttdeci">CurvaAceleracion()</div><div class="ttdoc">Construye la curva con valores por defecto.</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8cpp_source.html#l00011">CurvaAceleracion.cpp:11</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_a4f6761aedfd7adbd1cf731ba79e2b3e7"><div class="ttname"><a href="classCurvaAceleracion.html#a4f6761aedfd7adbd1cf731ba79e2b3e7">CurvaAceleracion::setTipo</a></div><div class="ttdeci">void setTipo(TipoCurva tipo)</div><div class="ttdoc">Selecciona el tipo de curva activa.</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8cpp_source.html#l00063">CurvaAceleracion.cpp:63</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_a8af4966afca781109c2d519bfe99fc31"><div class="ttname"><a href="classCurvaAceleracion.html#a8af4966afca781109c2d519bfe99fc31">CurvaAceleracion::getTipo</a></div><div class="ttdeci">TipoCurva getTipo() const</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8h_source.html#l00102">CurvaAceleracion.h:102</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_aa59b9d28169acfb4e03a7f7d57d1930d"><div class="ttname"><a href="classCurvaAceleracion.html#aa59b9d28169acfb4e03a7f7d57d1930d">CurvaAceleracion::getCustomPointsActiva</a></div><div class="ttdeci">void getCustomPointsActiva(uint8_t *points) const</div><div class="ttdoc">Obtiene los puntos del banco custom actualmente activo.</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8cpp_source.html#l00093">CurvaAceleracion.cpp:93</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_aa82850b8bcd368e7f7958e5ef71ef6c5"><div class="ttname"><a href="classCurvaAceleracion.html#aa82850b8bcd368e7f7958e5ef71ef6c5">CurvaAceleracion::_aplicarLineal</a></div><div class="ttdeci">float _aplicarLineal(float in) const</div><div class="ttdoc">Aplica mapeo lineal.</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8cpp_source.html#l00127">CurvaAceleracion.cpp:127</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_ab56df64a60d09caac6b936bb5c8d4388"><div class="ttname"><a href="classCurvaAceleracion.html#ab56df64a60d09caac6b936bb5c8d4388">CurvaAceleracion::_pendiente</a></div><div class="ttdeci">float _pendiente</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8h_source.html#l00133">CurvaAceleracion.h:133</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_ac63da34f18b1c9b7b4cc5d7af07e78c8"><div class="ttname"><a href="classCurvaAceleracion.html#ac63da34f18b1c9b7b4cc5d7af07e78c8">CurvaAceleracion::getCustomPoints</a></div><div class="ttdeci">void getCustomPoints(uint8_t *points, uint8_t slot) const</div><div class="ttdoc">Obtiene los puntos de un banco custom.</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8cpp_source.html#l00088">CurvaAceleracion.cpp:88</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_acb9af4719772de9b30adfb7f54fb104b"><div class="ttname"><a href="classCurvaAceleracion.html#acb9af4719772de9b30adfb7f54fb104b">CurvaAceleracion::setCustomPointsTodas</a></div><div class="ttdeci">void setCustomPointsTodas(const uint8_t *points64)</div><div class="ttdoc">Reemplaza todos los bancos custom de una vez.</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8cpp_source.html#l00084">CurvaAceleracion.cpp:84</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_accffeec5e2190936b1aadc193a8897f7"><div class="ttname"><a href="classCurvaAceleracion.html#accffeec5e2190936b1aadc193a8897f7">CurvaAceleracion::setPendiente</a></div><div class="ttdeci">void setPendiente(float steep)</div><div class="ttdoc">Define la pendiente para curva S.</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8cpp_source.html#l00073">CurvaAceleracion.cpp:73</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_acf3c774c4b4ba6eccf29ef8e083a8b21"><div class="ttname"><a href="classCurvaAceleracion.html#acf3c774c4b4ba6eccf29ef8e083a8b21">CurvaAceleracion::_aplicarSCurve</a></div><div class="ttdeci">float _aplicarSCurve(float in) const</div><div class="ttdoc">Aplica mapeo sigmoide tipo S.</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8cpp_source.html#l00142">CurvaAceleracion.cpp:142</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_ad2771e6da18f02a94cc5017fa3c5ab7c"><div class="ttname"><a href="classCurvaAceleracion.html#ad2771e6da18f02a94cc5017fa3c5ab7c">CurvaAceleracion::generarCustomDesdeTipo</a></div><div class="ttdeci">void generarCustomDesdeTipo(TipoCurva tipo)</div><div class="ttdoc">Genera una curva custom a partir de un tipo de curva base.</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8cpp_source.html#l00111">CurvaAceleracion.cpp:111</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_ad740f8a810a388e10d6973b1882e2512"><div class="ttname"><a href="classCurvaAceleracion.html#ad740f8a810a388e10d6973b1882e2512">CurvaAceleracion::getCustomSlotActivo</a></div><div class="ttdeci">uint8_t getCustomSlotActivo() const</div><div class="ttdoc">Devuelve el slot custom asociado al tipo de curva activo.</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8cpp_source.html#l00101">CurvaAceleracion.cpp:101</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_ad7a8bf08bc79ed89d0038b6dab186279"><div class="ttname"><a href="classCurvaAceleracion.html#ad7a8bf08bc79ed89d0038b6dab186279">CurvaAceleracion::_lerp</a></div><div class="ttdeci">static float _lerp(float a, float b, float t)</div><div class="ttdoc">Interpolacion lineal escalar.</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8cpp_source.html#l00166">CurvaAceleracion.cpp:166</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_adb7481a2946e0533de7cfb1d452f083d"><div class="ttname"><a href="classCurvaAceleracion.html#adb7481a2946e0533de7cfb1d452f083d">CurvaAceleracion::getPendiente</a></div><div class="ttdeci">float getPendiente() const</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8h_source.html#l00104">CurvaAceleracion.h:104</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_af706ef699ee4f68957d5f77d73221a88"><div class="ttname"><a href="classCurvaAceleracion.html#af706ef699ee4f68957d5f77d73221a88">CurvaAceleracion::setExponente</a></div><div class="ttdeci">void setExponente(float exp)</div><div class="ttdoc">Define el exponente para curva exponencial.</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8cpp_source.html#l00067">CurvaAceleracion.cpp:67</a></div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html_afebc2dff10c717f507a13f328da95bbc"><div class="ttname"><a href="classCurvaAceleracion.html#afebc2dff10c717f507a13f328da95bbc">CurvaAceleracion::_aplicarExponencial</a></div><div class="ttdeci">float _aplicarExponencial(float in) const</div><div class="ttdoc">Aplica mapeo exponencial.</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8cpp_source.html#l00131">CurvaAceleracion.cpp:131</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="CurvaAceleracion_8h.html">CurvaAceleracion.h</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<map id="Diagnostico::_esperarTecla" name="Diagnostico::_esperarTecla">
+<area shape="rect" id="Node000001" title="Bloquea hasta recibir una tecla por consola serie." alt="" coords="505,45,701,70"/>
+<area shape="rect" id="Node000002" href="$classDiagnostico.html#a9a82e8440a5b4af6385b6593756eab94" title="Muestra lecturas detalladas del gatillo." alt="" coords="269,5,443,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="491,46,443,39,444,34,492,40"/>
+<area shape="rect" id="Node000005" href="$classDiagnostico.html#aa853845f92b66d20a27016903f74e58d" title="Muestra estado actual de calibracion." alt="" coords="255,69,457,109"/>
+<area shape="poly" id="edge3_Node000001_Node000005" title=" " alt="" coords="492,74,458,79,457,74,492,69"/>
+<area shape="rect" id="Node000003" href="$classMandoController.html#a725c609e24bb96d04806fc6bb23f56c9" title="Procesa comandos de consola serie." alt="" coords="5,37,207,77"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="256,41,207,47,206,42,255,36"/>
+<area shape="poly" id="edge4_Node000005_Node000003" title=" " alt="" coords="241,77,207,73,207,68,241,72"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="CurvaAceleracion::getCustomPoints" name="CurvaAceleracion::getCustomPoints">
+<area shape="rect" id="Node000001" title="Obtiene los puntos de un banco custom." alt="" coords="507,5,721,45"/>
+<area shape="rect" id="Node000002" href="$classCurvaAceleracion.html#aa59b9d28169acfb4e03a7f7d57d1930d" title="Obtiene los puntos del banco custom actualmente activo." alt="" coords="244,5,459,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="493,28,459,28,459,23,493,23"/>
+<area shape="rect" id="Node000003" href="$classWebInterface.html#a1a5bea78a1e40b6832c79f1d3ed18890" title=" " alt="" coords="5,5,196,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="230,28,196,28,196,23,230,23"/>
+</map>

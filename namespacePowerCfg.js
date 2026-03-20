@@ -1,0 +1,36 @@
+var namespacePowerCfg =
+[
+    [ "Firmware", "namespacePowerCfg_1_1Firmware.html", [
+      [ "NAME", "namespacePowerCfg_1_1Firmware.html#aec234f22b3917100482decf86a32ef79", null ],
+      [ "VERSION", "namespacePowerCfg_1_1Firmware.html#a02b921298747285c9b2e9214ddcb38ba", null ],
+      [ "VERSION_MAJOR", "namespacePowerCfg_1_1Firmware.html#a8b0877aaea040d74f1e1eef67a6aa584", null ],
+      [ "VERSION_MINOR", "namespacePowerCfg_1_1Firmware.html#a0e825aeabb4772809d466ebe7b6c423e", null ],
+      [ "VERSION_PATCH", "namespacePowerCfg_1_1Firmware.html#a0d4a8df97b5812721e68977258ba9cd5", null ]
+    ] ],
+    [ "AUTO_BRAKE_MAX_MS", "namespacePowerCfg.html#ab11ea366fbcafb00caa976465017b117", null ],
+    [ "AUTO_BRAKE_MIN_MS", "namespacePowerCfg.html#a2af012a9c858fc441f09ee17aba9fff3", null ],
+    [ "CH_LED", "namespacePowerCfg.html#a082c07ae623c6ec957d04d1379dead05", null ],
+    [ "CH_PWMA", "namespacePowerCfg.html#adc2e8262bce967caa56e766741fb5963", null ],
+    [ "CH_PWMF", "namespacePowerCfg.html#a2534e16c300d721d1a5738f3c778d7a4", null ],
+    [ "DEAD_TIME_US", "namespacePowerCfg.html#ad5e96b39bc34f42efc465f90ad859e84", null ],
+    [ "FRAME_CONFIG_SIZE", "namespacePowerCfg.html#af19b7bb882c9c95fdb54525e05b4bfc8", null ],
+    [ "FRAME_CONTROL_SIZE", "namespacePowerCfg.html#a4942c124070809563213ec208655ba21", null ],
+    [ "FRAME_MAX_SIZE", "namespacePowerCfg.html#aca56f44fbbd35200e2be5778fa164eaf", null ],
+    [ "FRAME_STARTUP_SIZE", "namespacePowerCfg.html#a3322f6642545948e2d09c0c427d5f7a8", null ],
+    [ "HDR_CONFIG", "namespacePowerCfg.html#a792c4a97def33f551907f5f815c3463a", null ],
+    [ "HDR_CONTROL", "namespacePowerCfg.html#a3c39e14e82a3c8870b83c7ee03862c57", null ],
+    [ "HDR_STARTUP", "namespacePowerCfg.html#a85fb080e8aced0e0afcb0313225936a1", null ],
+    [ "LED_FREQ", "namespacePowerCfg.html#aa23b70785d2dcb56e79658b664e6b6c8", null ],
+    [ "PRINT_PERIODIC_STATS", "namespacePowerCfg.html#a6502f945b84251b315a7f2b0de6347be", null ],
+    [ "PRINT_RX_CONFIG", "namespacePowerCfg.html#ad029f52cc9c81c1c2d24e95e5eefe392", null ],
+    [ "PRINT_RX_CONTROL", "namespacePowerCfg.html#a4cbec9dcca5da7f444ccb2566b9e4630", null ],
+    [ "PWM_FREQ", "namespacePowerCfg.html#adf70583ba6810b342ff4e5195f10df80", null ],
+    [ "PWM_MAX", "namespacePowerCfg.html#a499ef5e850ab8bfc986411cffaba7c75", null ],
+    [ "PWM_RESOLUTION", "namespacePowerCfg.html#acde3c27855a3fa4b683c2e7f518eea21", null ],
+    [ "RELAY_OFF_THRESHOLD", "namespacePowerCfg.html#a7dfa54ad3d7361ab966634a0a2fa8260", null ],
+    [ "RELAY_ON_THRESHOLD", "namespacePowerCfg.html#a0353c780ebc30940ccec09d2cf977e29", null ],
+    [ "RS485_BAUDRATE", "namespacePowerCfg.html#ae2e994af6c9c1577121fe3223877fb2e", null ],
+    [ "RS485_RX_BUFFER", "namespacePowerCfg.html#a53852cc2847b21a3c7fbe62eb0064cde", null ],
+    [ "RS485_TIMEOUT_MS", "namespacePowerCfg.html#a357a08d6bd89abb330f51ecddd598075", null ],
+    [ "RS485_UART_NUM", "namespacePowerCfg.html#a8b3c810a724662875afd82297622a233", null ]
+];

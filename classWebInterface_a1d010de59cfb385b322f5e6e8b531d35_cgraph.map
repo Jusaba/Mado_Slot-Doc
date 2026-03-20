@@ -1,0 +1,11 @@
+<map id="WebInterface::_handleResetCal" name="WebInterface::_handleResetCal">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,231,56"/>
+<area shape="rect" id="Node000002" href="$classWebInterface.html#a306e76035a3301b4d0d77a16786b1d6f" title="Envia respuesta de exito estandar." alt="" coords="279,5,485,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="231,30,265,27,266,32,231,35"/>
+<area shape="rect" id="Node000004" href="$classGatillo.html#ad89d0641a041dedf921c4da8e182037b" title="Borra la calibracion almacenada y vuelve al estado no calibrado." alt="" coords="282,55,482,80"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="231,51,269,54,268,60,231,56"/>
+<area shape="rect" id="Node000003" href="$classWebInterface.html#a8e95fc54acad78fb662047e3d58dd465" title="Envia una respuesta JSON generica." alt="" coords="539,5,720,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="486,15,525,15,525,21,486,21"/>
+<area shape="rect" id="Node000005" href="$classStorage.html#a2ea11a478970020e11899308694a15a5" title="Elimina claves de calibracion de NVS." alt="" coords="533,55,725,80"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="482,65,520,65,520,70,482,70"/>
+</map>

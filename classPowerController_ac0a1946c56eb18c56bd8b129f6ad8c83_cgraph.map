@@ -1,0 +1,5 @@
+<map id="PowerController::PowerController" name="PowerController::PowerController">
+<area shape="rect" id="Node000001" title="Construye el controlador principal." alt="" coords="5,5,244,31"/>
+<area shape="rect" id="Node000002" href="$PowerTypes_8h.html#ab591ad1a1066c1a734e1236d3645a1e7" title="Carga valores por defecto en una configuracion runtime." alt="" coords="292,5,468,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="244,15,278,15,278,21,244,21"/>
+</map>

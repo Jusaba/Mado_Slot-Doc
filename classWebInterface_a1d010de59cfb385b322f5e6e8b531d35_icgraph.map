@@ -1,0 +1,9 @@
+<map id="WebInterface::_handleResetCal" name="WebInterface::_handleResetCal">
+<area shape="rect" id="Node000001" title=" " alt="" coords="455,42,680,67"/>
+<area shape="rect" id="Node000002" href="$classWebInterface.html#aadc1271f6e4446e4aba1466b0b345632" title="Inicia AP y servidor web con dependencias de negocio." alt="" coords="255,42,407,67"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="441,57,407,57,407,52,441,52"/>
+<area shape="rect" id="Node000003" href="$classMandoController.html#a725c609e24bb96d04806fc6bb23f56c9" title="Procesa comandos de consola serie." alt="" coords="5,5,207,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="240,46,206,41,207,36,241,40"/>
+<area shape="rect" id="Node000005" href="$classMandoController.html#aa041f5accb6f5de8eb190976b1cff43c" title="Inicializa todos los modulos y deja el sistema listo para operar." alt="" coords="19,70,193,95"/>
+<area shape="poly" id="edge3_Node000002_Node000005" title=" " alt="" coords="241,68,194,74,193,69,240,63"/>
+</map>

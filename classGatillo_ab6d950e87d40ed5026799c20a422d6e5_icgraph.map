@@ -1,0 +1,17 @@
+<map id="Gatillo::getRaw" name="Gatillo::getRaw">
+<area shape="rect" id="Node000001" title=" " alt="" coords="976,70,1099,95"/>
+<area shape="rect" id="Node000002" href="$classWebInterface.html#a8285a7e90e5bf121f22125117e5bec26" title=" " alt="" coords="720,70,928,95"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="962,85,928,85,928,80,962,80"/>
+<area shape="rect" id="Node000007" href="$classMandoController.html#a122969971fef162f8335d24d4658254e" title="Emite telemetria de depuracion por serie." alt="" coords="485,113,672,153"/>
+<area shape="poly" id="edge5_Node000001_Node000007" title=" " alt="" coords="976,101,928,111,794,126,672,133,672,128,794,120,928,105,975,96"/>
+<area shape="rect" id="Node000008" href="$classDiagnostico.html#aa853845f92b66d20a27016903f74e58d" title="Muestra estado actual de calibracion." alt="" coords="723,5,925,45"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="976,69,898,48,900,43,977,64"/>
+<area shape="rect" id="Node000003" href="$classWebInterface.html#aadc1271f6e4446e4aba1466b0b345632" title="Inicia AP y servidor web con dependencias de negocio." alt="" coords="503,63,655,89"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="706,82,655,81,655,75,706,77"/>
+<area shape="rect" id="Node000004" href="$classMandoController.html#a725c609e24bb96d04806fc6bb23f56c9" title="Procesa comandos de consola serie." alt="" coords="236,56,437,96"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="489,79,437,79,437,73,489,73"/>
+<area shape="rect" id="Node000005" href="$classMandoController.html#a1e51330a10f8f6bb7767149da13b98f0" title="Ejecuta un ciclo de control del sistema." alt="" coords="5,93,188,118"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="223,93,189,97,188,92,222,87"/>
+<area shape="poly" id="edge6_Node000007_Node000005" title=" " alt="" coords="471,130,188,113,188,108,472,124"/>
+<area shape="poly" id="edge8_Node000008_Node000004" title=" " alt="" coords="709,34,486,53,438,60,437,55,485,48,708,29"/>
+</map>

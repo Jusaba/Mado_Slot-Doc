@@ -1,0 +1,9 @@
+<map id="PowerRS485.h" name="PowerRS485.h">
+<area shape="rect" id="Node000001" title="Recepcion y parseo de tramas RS&#45;485 en la caja de potencia." alt="" coords="103,5,217,31"/>
+<area shape="rect" id="Node000002" href="$PowerController_8h.html" title="Orquestador principal del firmware de la caja de potencia." alt="" coords="13,79,150,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="139,42,96,80,92,76,135,38"/>
+<area shape="rect" id="Node000004" href="$PowerRS485_8cpp.html" title="Implementacion del parser RX de tramas RS&#45;485 de potencia." alt="" coords="175,79,305,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="185,38,229,76,225,80,181,42"/>
+<area shape="rect" id="Node000003" href="$PowerController_8cpp.html" title="Implementacion del orquestador principal de potencia." alt="" coords="5,152,157,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="84,118,84,152,79,152,79,118"/>
+</map>

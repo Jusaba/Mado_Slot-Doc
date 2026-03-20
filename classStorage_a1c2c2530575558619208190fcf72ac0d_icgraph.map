@@ -1,0 +1,5 @@
+<map id="Storage::begin" name="Storage::begin">
+<area shape="rect" id="Node000001" title="Abre el namespace de NVS del mando." alt="" coords="228,5,344,31"/>
+<area shape="rect" id="Node000002" href="$classMandoController.html#aa041f5accb6f5de8eb190976b1cff43c" title="Inicializa todos los modulos y deja el sistema listo para operar." alt="" coords="5,5,180,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="215,21,180,21,180,15,215,15"/>
+</map>

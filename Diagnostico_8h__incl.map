@@ -1,0 +1,22 @@
+<map id="Diagnostico.h" name="Diagnostico.h">
+<area shape="rect" id="Node000001" title="Herramientas de diagnostico por consola para el mando." alt="" coords="100,5,210,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="189,225,273,251"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="132,33,87,58,40,94,22,114,11,134,9,155,18,176,42,192,82,207,176,226,175,232,81,212,40,197,14,179,4,156,6,133,18,111,36,90,84,54,130,28"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="28,152,92,177"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="149,33,78,142,73,139,145,30"/>
+<area shape="rect" id="Node000004" href="$Configuracion_8h.html" title="Constantes globales de hardware, protocolo y defaults del mando." alt="" coords="378,152,500,177"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="181,28,283,76,408,143,405,147,280,81,179,33"/>
+<area shape="rect" id="Node000006" href="$Debug_8h.html" title=" " alt="" coords="117,152,193,177"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="158,31,158,138,152,138,152,31"/>
+<area shape="rect" id="Node000007" href="$Gatillo_8h.html" title="Gestion del sensor AS5600 y conversion a valor de gatillo 0..255." alt="" coords="192,79,270,104"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="169,29,210,67,207,71,165,33"/>
+<area shape="poly" id="edge5_Node000004_Node000002" title=" " alt="" coords="406,180,279,223,277,218,405,175"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="404,225,474,251"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="442,178,442,212,436,212,436,178"/>
+<area shape="poly" id="edge8_Node000007_Node000002" title=" " alt="" coords="234,104,234,212,228,212,228,104"/>
+<area shape="poly" id="edge9_Node000007_Node000003" title=" " alt="" coords="205,106,102,149,100,144,202,102"/>
+<area shape="poly" id="edge10_Node000007_Node000004" title=" " alt="" coords="265,101,393,145,391,150,263,107"/>
+<area shape="poly" id="edge11_Node000007_Node000006" title=" " alt="" coords="221,106,179,144,176,141,217,102"/>
+<area shape="rect" id="Node000008" href="$Storage_8h.html" title="Acceso a NVS para configuracion y calibracion del mando." alt="" coords="269,152,353,177"/>
+<area shape="poly" id="edge12_Node000007_Node000008" title=" " alt="" coords="246,102,290,141,286,145,242,106"/>
+</map>

@@ -1,0 +1,158 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>MandoSlot: Archivo de código fuente PowerController.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">MandoSlot<span id="projectnumber">&#160;0.1.0</span>
+   </div>
+   <div id="projectbrief">Firmware mando y caja de potencia para slot</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Buscar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('PowerController_8h_source.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">PowerController.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="PowerController_8h.html">Ir a la documentación de este archivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#ifndef POWER_CONTROLLER_H</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#define POWER_CONTROLLER_H</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;Arduino.h&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &quot;<a class="code" href="PowerMotor_8h.html">PowerMotor.h</a>&quot;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &quot;<a class="code" href="PowerRS485_8h.html">PowerRS485.h</a>&quot;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &quot;<a class="code" href="PowerStorage_8h.html">PowerStorage.h</a>&quot;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &quot;<a class="code" href="PowerTypes_8h.html">PowerTypes.h</a>&quot;</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span> </div>
+<div class="foldopen" id="foldopen00021" data-start="{" data-end="};">
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="classPowerController.html">   21</a></span><span class="keyword">class </span><a class="code hl_class" href="classPowerController.html">PowerController</a> {</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <a class="code hl_function" href="classPowerController.html#ac0a1946c56eb18c56bd8b129f6ad8c83">PowerController</a>();</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classPowerController.html#a0cf956f8c1eee47abd324d647e2fee0a">begin</a>();</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classPowerController.html#a5a6f64cd7f309e8ed9fa4bce6e44bc06">update</a>();</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="classPowerController.html#aa8013f28c97157291df5cd0333f2a9a9">   39</a></span>    <a class="code hl_class" href="classPowerStorage.html">PowerStorage</a> <a class="code hl_variable" href="classPowerController.html#aa8013f28c97157291df5cd0333f2a9a9">_storage</a>;</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="classPowerController.html#a4aa7edbc359b9464ed009dea68337c76">   40</a></span>    <a class="code hl_class" href="classPowerRS485.html">PowerRS485</a> <a class="code hl_variable" href="classPowerController.html#a4aa7edbc359b9464ed009dea68337c76">_rs485</a>;</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="classPowerController.html#a0da798a0b1c498adbc2b94a81fa544e7">   41</a></span>    <a class="code hl_class" href="classPowerMotor.html">PowerMotor</a> <a class="code hl_variable" href="classPowerController.html#a0da798a0b1c498adbc2b94a81fa544e7">_motor</a>;</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="classPowerController.html#a94426f92b95c46263c7e026374d164ec">   43</a></span>    <a class="code hl_struct" href="PowerTypes_8h.html#structRuntimeConfig">RuntimeConfig</a> <a class="code hl_variable" href="classPowerController.html#a94426f92b95c46263c7e026374d164ec">_runtimeCfg</a>;</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="classPowerController.html#aac6f2ab34d83168a023ea422f0ecbe6d">   44</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="classPowerController.html#aac6f2ab34d83168a023ea422f0ecbe6d">_lastLinkAlive</a>;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>};</div>
+</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="preprocessor">#endif  </span><span class="comment">// POWER_CONTROLLER_H</span></div>
+<div class="ttc" id="aPowerMotor_8h_html"><div class="ttname"><a href="PowerMotor_8h.html">PowerMotor.h</a></div><div class="ttdoc">Logica de control de PWM, freno, arranque y rele de potencia.</div></div>
+<div class="ttc" id="aPowerRS485_8h_html"><div class="ttname"><a href="PowerRS485_8h.html">PowerRS485.h</a></div><div class="ttdoc">Recepcion y parseo de tramas RS-485 en la caja de potencia.</div></div>
+<div class="ttc" id="aPowerStorage_8h_html"><div class="ttname"><a href="PowerStorage_8h.html">PowerStorage.h</a></div><div class="ttdoc">Persistencia de configuracion runtime de la caja de potencia.</div></div>
+<div class="ttc" id="aPowerTypes_8h_html"><div class="ttname"><a href="PowerTypes_8h.html">PowerTypes.h</a></div><div class="ttdoc">Tipos y utilidades compartidas del firmware de potencia.</div></div>
+<div class="ttc" id="aPowerTypes_8h_html_structRuntimeConfig"><div class="ttname"><a href="PowerTypes_8h.html#structRuntimeConfig">RuntimeConfig</a></div><div class="ttdoc">Configuracion runtime aplicada por la caja de potencia.</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00031">PowerTypes.h:31</a></div></div>
+<div class="ttc" id="aclassPowerController_html"><div class="ttname"><a href="classPowerController.html">PowerController</a></div><div class="ttdoc">Coordina comunicaciones, almacenamiento y control de salidas.</div><div class="ttdef"><b>Definition</b> <a href="PowerController_8h_source.html#l00021">PowerController.h:21</a></div></div>
+<div class="ttc" id="aclassPowerController_html_a0cf956f8c1eee47abd324d647e2fee0a"><div class="ttname"><a href="classPowerController.html#a0cf956f8c1eee47abd324d647e2fee0a">PowerController::begin</a></div><div class="ttdeci">void begin()</div><div class="ttdoc">Inicializa serial, NVS, RS-485 y modulo de motor.</div><div class="ttdef"><b>Definition</b> <a href="PowerController_8cpp_source.html#l00018">PowerController.cpp:18</a></div></div>
+<div class="ttc" id="aclassPowerController_html_a0da798a0b1c498adbc2b94a81fa544e7"><div class="ttname"><a href="classPowerController.html#a0da798a0b1c498adbc2b94a81fa544e7">PowerController::_motor</a></div><div class="ttdeci">PowerMotor _motor</div><div class="ttdef"><b>Definition</b> <a href="PowerController_8h_source.html#l00041">PowerController.h:41</a></div></div>
+<div class="ttc" id="aclassPowerController_html_a4aa7edbc359b9464ed009dea68337c76"><div class="ttname"><a href="classPowerController.html#a4aa7edbc359b9464ed009dea68337c76">PowerController::_rs485</a></div><div class="ttdeci">PowerRS485 _rs485</div><div class="ttdef"><b>Definition</b> <a href="PowerController_8h_source.html#l00040">PowerController.h:40</a></div></div>
+<div class="ttc" id="aclassPowerController_html_a5a6f64cd7f309e8ed9fa4bce6e44bc06"><div class="ttname"><a href="classPowerController.html#a5a6f64cd7f309e8ed9fa4bce6e44bc06">PowerController::update</a></div><div class="ttdeci">void update()</div><div class="ttdoc">Ejecuta un ciclo de control de la caja de potencia.</div><div class="ttdef"><b>Definition</b> <a href="PowerController_8cpp_source.html#l00049">PowerController.cpp:49</a></div></div>
+<div class="ttc" id="aclassPowerController_html_a94426f92b95c46263c7e026374d164ec"><div class="ttname"><a href="classPowerController.html#a94426f92b95c46263c7e026374d164ec">PowerController::_runtimeCfg</a></div><div class="ttdeci">RuntimeConfig _runtimeCfg</div><div class="ttdef"><b>Definition</b> <a href="PowerController_8h_source.html#l00043">PowerController.h:43</a></div></div>
+<div class="ttc" id="aclassPowerController_html_aa8013f28c97157291df5cd0333f2a9a9"><div class="ttname"><a href="classPowerController.html#aa8013f28c97157291df5cd0333f2a9a9">PowerController::_storage</a></div><div class="ttdeci">PowerStorage _storage</div><div class="ttdef"><b>Definition</b> <a href="PowerController_8h_source.html#l00039">PowerController.h:39</a></div></div>
+<div class="ttc" id="aclassPowerController_html_aac6f2ab34d83168a023ea422f0ecbe6d"><div class="ttname"><a href="classPowerController.html#aac6f2ab34d83168a023ea422f0ecbe6d">PowerController::_lastLinkAlive</a></div><div class="ttdeci">bool _lastLinkAlive</div><div class="ttdef"><b>Definition</b> <a href="PowerController_8h_source.html#l00044">PowerController.h:44</a></div></div>
+<div class="ttc" id="aclassPowerController_html_ac0a1946c56eb18c56bd8b129f6ad8c83"><div class="ttname"><a href="classPowerController.html#ac0a1946c56eb18c56bd8b129f6ad8c83">PowerController::PowerController</a></div><div class="ttdeci">PowerController()</div><div class="ttdoc">Construye el controlador principal.</div><div class="ttdef"><b>Definition</b> <a href="PowerController_8cpp_source.html#l00013">PowerController.cpp:13</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html"><div class="ttname"><a href="classPowerMotor.html">PowerMotor</a></div><div class="ttdoc">Ejecuta la estrategia de salida en tiempo real.</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8h_source.html#l00018">PowerMotor.h:18</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html"><div class="ttname"><a href="classPowerRS485.html">PowerRS485</a></div><div class="ttdoc">Implementa parser A1/A2/A4, estado de enlace y estadisticas RX.</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8h_source.html#l00020">PowerRS485.h:20</a></div></div>
+<div class="ttc" id="aclassPowerStorage_html"><div class="ttname"><a href="classPowerStorage.html">PowerStorage</a></div><div class="ttdoc">Gestiona carga y guardado selectivo en NVS (power-slot).</div><div class="ttdef"><b>Definition</b> <a href="PowerStorage_8h_source.html#l00019">PowerStorage.h:19</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="dir_1a7221172842e608fb9ea3ccaa9af247.html">Power</a></li><li class="navelem"><a class="el" href="PowerController_8h.html">PowerController.h</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>MandoSlot: Wiki Tecnica - MandoSlot (Caja de Potencia)</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">MandoSlot<span id="projectnumber">&#160;0.1.0</span>
+   </div>
+   <div id="projectbrief">Firmware mando y caja de potencia para slot</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Buscar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('md_WIKI__POWER.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">Wiki Tecnica - MandoSlot (Caja de Potencia)</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p><a class="anchor" id="autotoc_md81"></a> Documento de referencia del firmware de <code>Power/</code>.</p>
+<h1><a class="anchor" id="autotoc_md82"></a>
+1. Estructura de ficheros (tipo mando)</h1>
+<p>La caja de potencia ya no es un <code><a class="el" href="Power_8ino.html">Power.ino</a></code> monolitico. Se divide en modulos:</p>
+<ul>
+<li><code><a class="el" href="Power_8ino.html">Power/Power.ino</a></code>: entrada minima (<code>setup/loop</code>).</li>
+<li><code>Power/PowerController.*</code>: orquestacion general.</li>
+<li><code>Power/PowerRS485.*</code>: parser y recepcion de tramas RS-485.</li>
+<li><code>Power/PowerStorage.*</code>: persistencia NVS de configuracion.</li>
+<li><code>Power/PowerMotor.*</code>: logica de control de salidas (PWM + rele + freno auto/manual).</li>
+<li><code><a class="el" href="PowerConfig_8h.html" title="Constantes de pines, protocolo y control para la caja de potencia.">Power/PowerConfig.h</a></code>: pines, protocolo y constantes de control.</li>
+<li><code><a class="el" href="PowerTypes_8h.html" title="Tipos y utilidades compartidas del firmware de potencia.">Power/PowerTypes.h</a></code>: estructuras compartidas (<code><a class="el" href="PowerTypes_8h.html#structRuntimeConfig" title="Configuracion runtime aplicada por la caja de potencia.">RuntimeConfig</a></code>, <code><a class="el" href="PowerTypes_8h.html#structStartupConfig" title="Parametros de arranque recibidos por trama A4.">StartupConfig</a></code>).</li>
+<li><code><a class="el" href="PowerLedcCompat_8h.html" title="Capa de compatibilidad LEDC para cores ESP32 2.x y 3.x.">Power/PowerLedcCompat.h</a></code>: compatibilidad LEDC para core ESP32 2.x / 3.x.</li>
+</ul>
+<h1><a class="anchor" id="autotoc_md83"></a>
+2. Protocolo RS-485 soportado</h1>
+<p>Headers:</p>
+<ul>
+<li><code>A1</code> (<code>0xA1</code>): gatillo, 3 bytes.</li>
+<li><code>A2</code> (<code>0xA2</code>): freno/auto, 4 bytes.</li>
+<li><code>A4</code> (<code>0xA4</code>): startup K/H/R, 9 bytes.</li>
+</ul>
+<p>Integridad:</p>
+<ul>
+<li>ultimo byte = XOR de todos los anteriores del frame.</li>
+</ul>
+<h1><a class="anchor" id="autotoc_md84"></a>
+3. Reglas de control implementadas</h1>
+<h2><a class="anchor" id="autotoc_md85"></a>
+3.1 Modo freno manual (&lt;tt&gt;brakeAuto = 0&lt;/tt&gt;)</h2>
+<ul>
+<li><code>gatillo &gt; 0</code>: <code>PWM_A = gatillo</code>, <code>PWM_F = 0</code>.</li>
+<li><code>gatillo == 0</code>: <code>PWM_A = 0</code>, <code>PWM_F = brakeIntensity</code>.</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md86"></a>
+3.2 Modo freno automatico (&lt;tt&gt;brakeAuto = 1&lt;/tt&gt;)</h2>
+<ul>
+<li>Si el gatillo baja (<code>delta = gatillo_prev - gatillo_actual &gt; 0</code>):<ul>
+<li>se corta aceleracion,</li>
+<li>se aplica un pulso de freno proporcional:<ul>
+<li><code>PWM_F = brakeIntensity * delta / 255</code>,</li>
+<li>duracion en funcion de <code>delta</code> (min/max configurado).</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Al terminar el pulso:<ul>
+<li><code>PWM_F = 0</code>,</li>
+<li>se recupera <code>PWM_A</code> con el valor actual de gatillo.</li>
+</ul>
+</li>
+</ul>
+<p>En automatico no se mantiene freno fijo por estar a 0; el freno aparece por reduccion de gatillo.</p>
+<h2><a class="anchor" id="autotoc_md87"></a>
+3.3 Rele en tope de gatillo</h2>
+<ul>
+<li>Con histeresis para evitar chatter:<ul>
+<li>ON al superar <code>RELAY_ON_THRESHOLD</code>.</li>
+<li>OFF al bajar de <code>RELAY_OFF_THRESHOLD</code>.</li>
+</ul>
+</li>
+<li>Con rele activo:<ul>
+<li>PWM acelerador/freno a 0.</li>
+</ul>
+</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md88"></a>
+3.4 Seguridad de conmutacion</h2>
+<ul>
+<li>Nunca acelerador y freno simultaneos.</li>
+<li>Dead-time (<code>DEAD_TIME_US</code>) al pasar de una rama a la otra.</li>
+<li>Timeout RS-485 (<code>RS485_TIMEOUT_MS</code>):<ul>
+<li>si no llegan frames validos, salidas a estado seguro (<code>PWM_A=0</code>, <code>PWM_F=0</code>, rele OFF).</li>
+</ul>
+</li>
+</ul>
+<h1><a class="anchor" id="autotoc_md89"></a>
+4. Persistencia NVS</h1>
+<p>Namespace:</p>
+<ul>
+<li><code>power-slot</code></li>
+</ul>
+<p>Claves:</p>
+<ul>
+<li>Freno: <code>brk_int</code>, <code>brk_auto</code></li>
+<li>Startup: <code>stp_pid</code>, <code>stp_kd</code>, <code>stp_kms</code>, <code>stp_hd</code>, <code>stp_hms</code>, <code>stp_rd</code>, <code>stp_rms</code></li>
+</ul>
+<p>Politica de escritura:</p>
+<ul>
+<li>solo escribe cuando detecta cambios reales.</li>
+</ul>
+<h1><a class="anchor" id="autotoc_md90"></a>
+5. Estado de startup K/H/R</h1>
+<ul>
+<li><code>A4</code> se recibe, se persiste y se aplica en <code><a class="el" href="classPowerMotor.html" title="Ejecuta la estrategia de salida en tiempo real.">PowerMotor</a></code>.</li>
+<li>Al detectar transicion <code>0 -&gt; gatillo&gt;0</code> y con perfil no plano:<ul>
+<li>fase <code>Kick</code> por <code>kickMs</code>,</li>
+<li>fase <code>Hold</code> por <code>holdMs</code>,</li>
+<li>fase <code>Ramp</code> con <code>rampStepPct</code> cada <code>rampStepMs</code> hasta alcanzar el gatillo.</li>
+</ul>
+</li>
+<li>Si el perfil recibido es <code>Plano</code> (todos los parametros K/H/R a cero), el control va directo:<ul>
+<li><code>PWM_A = gatillo</code> sin estrategia de arranque.</li>
+</ul>
+</li>
+<li>Si entra freno (manual o automatico), se cancela startup y manda el freno. </li>
+</ul>
+</div></div><!-- contents -->
+</div><!-- PageDoc -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

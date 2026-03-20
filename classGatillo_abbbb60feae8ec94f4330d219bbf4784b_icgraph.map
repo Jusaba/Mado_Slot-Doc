@@ -1,0 +1,11 @@
+<map id="Gatillo::_calcularValor" name="Gatillo::_calcularValor">
+<area shape="rect" id="Node000001" title="Convierte lectura raw a valor de gatillo 0..255." alt="" coords="423,77,587,102"/>
+<area shape="rect" id="Node000002" href="$classGatillo.html#aaa1348d3b730e94f370ca6c11184fd0f" title="Actualiza lectura y valor de gatillo normalizado." alt="" coords="256,77,375,102"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="409,92,375,92,375,87,409,87"/>
+<area shape="rect" id="Node000003" href="$classDiagnostico.html#a9a82e8440a5b4af6385b6593756eab94" title="Muestra lecturas detalladas del gatillo." alt="" coords="19,5,194,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="259,75,172,48,173,43,261,70"/>
+<area shape="rect" id="Node000006" href="$classDiagnostico.html#aa853845f92b66d20a27016903f74e58d" title="Muestra estado actual de calibracion." alt="" coords="5,69,208,109"/>
+<area shape="poly" id="edge3_Node000002_Node000006" title=" " alt="" coords="242,92,208,92,208,87,242,87"/>
+<area shape="rect" id="Node000005" href="$classMandoController.html#a1e51330a10f8f6bb7767149da13b98f0" title="Ejecuta un ciclo de control del sistema." alt="" coords="15,134,198,159"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="261,109,209,124,161,137,159,131,207,119,260,103"/>
+</map>

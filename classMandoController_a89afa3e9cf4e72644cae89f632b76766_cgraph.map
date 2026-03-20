@@ -1,0 +1,19 @@
+<map id="MandoController::_cargarConfigCurva" name="MandoController::_cargarConfigCurva">
+<area shape="rect" id="Node000001" title="Carga curva, freno y perfil de arranque desde NVS." alt="" coords="5,175,192,215"/>
+<area shape="rect" id="Node000002" href="$classStorage.html#af7421039d61e5bc415b5f22493f51836" title="Carga tipo, parametros y puntos de curva custom." alt="" coords="277,5,436,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="110,174,160,107,197,70,239,40,263,29,265,34,241,44,200,74,164,110,114,177"/>
+<area shape="rect" id="Node000003" href="$classStorage.html#a569c2a55bd979bbe601fe5f5864ab779" title="Carga intensidad de freno." alt="" coords="278,55,435,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="119,173,171,130,204,108,239,89,263,80,265,85,241,94,207,112,174,134,123,177"/>
+<area shape="rect" id="Node000004" href="$classStorage.html#aa46fe6bfdffba8a771f5529dccff4fd8" title="Carga modo de freno automatico." alt="" coords="263,104,450,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="145,173,239,138,271,130,272,135,241,143,147,178"/>
+<area shape="rect" id="Node000005" href="$classStorage.html#a07b70a2ab5f627d71a8c2530a84536a6" title="Carga perfil de arranque seleccionado." alt="" coords="252,153,461,179"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="192,182,238,177,238,182,192,187"/>
+<area shape="rect" id="Node000006" href="$classCurvaAceleracion.html#acb9af4719772de9b30adfb7f54fb104b" title="Reemplaza todos los bancos custom de una vez." alt="" coords="249,203,464,243"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="192,203,236,208,235,213,192,208"/>
+<area shape="rect" id="Node000007" href="$classCurvaAceleracion.html#af706ef699ee4f68957d5f77d73221a88" title="Define el exponente para curva exponencial." alt="" coords="240,268,473,293"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="142,213,241,253,274,262,273,267,239,258,140,218"/>
+<area shape="rect" id="Node000008" href="$classCurvaAceleracion.html#accffeec5e2190936b1aadc193a8897f7" title="Define la pendiente para curva S." alt="" coords="242,317,471,343"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="122,214,173,259,206,282,241,302,263,311,261,316,239,307,203,287,170,263,118,218"/>
+<area shape="rect" id="Node000009" href="$classCurvaAceleracion.html#a4f6761aedfd7adbd1cf731ba79e2b3e7" title="Selecciona el tipo de curva activa." alt="" coords="261,367,453,392"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="114,214,164,283,200,320,241,352,257,360,255,364,239,356,196,324,159,286,110,217"/>
+</map>

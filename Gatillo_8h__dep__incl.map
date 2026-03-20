@@ -1,0 +1,17 @@
+<map id="Gatillo.h" name="Gatillo.h">
+<area shape="rect" id="Node000001" title="Gestion del sensor AS5600 y conversion a valor de gatillo 0..255." alt="" coords="203,5,281,31"/>
+<area shape="rect" id="Node000002" href="$Diagnostico_8h.html" title="Herramientas de diagnostico por consola para el mando." alt="" coords="52,79,163,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="210,39,131,81,128,76,207,35"/>
+<area shape="rect" id="Node000004" href="$MandoController_8h.html" title="Orquestador principal del firmware del mando." alt="" coords="157,152,298,177"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="236,44,229,79,227,119,229,152,223,152,222,119,223,78,231,43"/>
+<area shape="rect" id="Node000006" href="$Gatillo_8cpp.html" title="Implementacion del manejo de AS5600, calibracion y normalizacion." alt="" coords="239,79,331,104"/>
+<area shape="poly" id="edge4_Node000001_Node000006" title=" " alt="" coords="258,41,280,77,275,80,254,44"/>
+<area shape="rect" id="Node000007" href="$WebInterface_8h.html" title="Interfaz web embebida para configuracion del mando." alt="" coords="355,79,475,104"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="283,33,388,76,386,81,281,38"/>
+<area shape="rect" id="Node000003" href="$Diagnostico_8cpp.html" title="Implementacion de rutinas de diagnostico por consola serie." alt="" coords="5,152,132,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="97,118,77,153,73,151,92,115"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="140,109,209,149,206,154,137,113"/>
+<area shape="poly" id="edge7_Node000007_Node000004" title=" " alt="" coords="373,111,259,154,257,149,372,106"/>
+<area shape="rect" id="Node000008" href="$WebInterface_8cpp.html" title="Implementacion del servidor HTTP y UI embebida del mando." alt="" coords="348,152,483,177"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="418,118,418,152,413,152,413,118"/>
+</map>

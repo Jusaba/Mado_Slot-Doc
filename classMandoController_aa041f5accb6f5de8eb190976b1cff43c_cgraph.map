@@ -1,0 +1,91 @@
+<map id="MandoController::begin" name="MandoController::begin">
+<area shape="rect" id="Node000001" title="Inicializa todos los modulos y deja el sistema listo para operar." alt="" coords="5,1165,180,1191"/>
+<area shape="rect" id="Node000002" href="$classMandoController.html#a89afa3e9cf4e72644cae89f632b76766" title="Carga curva, freno y perfil de arranque desde NVS." alt="" coords="546,154,733,194"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="92,1165,100,1075,121,926,138,839,161,748,190,658,226,572,284,451,310,403,338,360,370,321,409,283,456,245,515,204,532,194,535,199,517,208,459,249,412,287,374,324,342,363,315,406,288,454,230,574,195,660,166,750,144,840,126,927,105,1076,97,1165"/>
+<area shape="rect" id="Node000011" href="$classMandoController.html#a350c98a68ba772949f1c2b1675b1b33a" title="Muestra el menu reducido cuando RS&#45;485 esta detenido." alt="" coords="250,585,446,625"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="93,1165,106,1062,133,903,151,819,173,742,198,678,212,653,226,635,236,626,240,630,230,639,216,656,203,680,178,743,157,820,138,904,111,1063,98,1166"/>
+<area shape="rect" id="Node000012" href="$classRS485Comm.html#abac085062a5ff9ede002ea2632d8ff5a" title="Inicializa UART y pin de control DE/RE." alt="" coords="273,649,423,675"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="93,1165,107,1070,135,924,154,849,175,779,199,722,226,684,241,673,258,666,260,670,244,678,230,688,204,725,180,781,159,850,140,926,113,1071,98,1165"/>
+<area shape="rect" id="Node000013" href="$classStorage.html#a1c2c2530575558619208190fcf72ac0d" title="Abre el namespace de NVS del mando." alt="" coords="290,699,406,724"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="91,1165,93,1090,98,1035,108,973,124,908,148,844,182,785,226,733,249,719,276,710,277,716,252,723,230,737,186,788,153,846,129,910,113,974,103,1035,98,1090,96,1165"/>
+<area shape="rect" id="Node000014" href="$classWebInterface.html#aadc1271f6e4446e4aba1466b0b345632" title="Inicia AP y servidor web con dependencias de negocio." alt="" coords="272,748,424,773"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="100,1164,330,784,334,786,104,1166"/>
+<area shape="rect" id="Node000032" href="$classGatillo.html#a4aea8f861ef25a978276e5f72d52bcfa" title=" " alt="" coords="854,1085,1001,1111"/>
+<area shape="poly" id="edge45_Node000001_Node000032" title=" " alt="" coords="153,1163,228,1150,398,1131,567,1116,840,1099,841,1104,567,1121,398,1136,228,1155,154,1168"/>
+<area shape="rect" id="Node000066" href="$classGatillo.html#a516c09fa6bfeea718e4e6f9dd3fc0cf8" title="Inicializa I2C, sensor y carga calibracion desde almacenamiento." alt="" coords="293,1165,403,1191"/>
+<area shape="poly" id="edge38_Node000001_Node000066" title=" " alt="" coords="180,1175,280,1175,280,1181,180,1181"/>
+<area shape="rect" id="Node000070" href="$classRS485Comm.html#ad1d148c19043260861a42a50c5ffc13e" title="Envia trama de configuracion de freno (A2)." alt="" coords="250,1215,446,1240"/>
+<area shape="poly" id="edge42_Node000001_Node000070" title=" " alt="" coords="160,1188,269,1209,268,1215,159,1193"/>
+<area shape="rect" id="Node000071" href="$classRS485Comm.html#ad9c9c8c99c5b3dfad066264ca5dcedc3" title="Envia trama de perfil de arranque (A4)." alt="" coords="247,1264,449,1289"/>
+<area shape="poly" id="edge43_Node000001_Node000071" title=" " alt="" coords="114,1189,165,1220,229,1250,254,1258,252,1263,227,1255,162,1224,111,1193"/>
+<area shape="rect" id="Node000072" href="$classDiagnostico.html#a088698cbd06be4ae45d1a6ef44dc4612" title="Asocia la instancia de gatillo a diagnosticar." alt="" coords="284,1313,412,1339"/>
+<area shape="poly" id="edge44_Node000001_Node000072" title=" " alt="" coords="106,1189,155,1244,190,1274,229,1300,271,1314,269,1319,227,1304,187,1279,151,1247,102,1193"/>
+<area shape="rect" id="Node000073" href="$classWebInterface.html#a715e328108b18ee721bbb33a3ec2ff14" title=" " alt="" coords="247,1363,449,1388"/>
+<area shape="poly" id="edge46_Node000001_Node000073" title=" " alt="" coords="102,1190,120,1223,147,1266,184,1312,229,1349,240,1355,238,1360,227,1354,180,1315,143,1270,115,1225,98,1192"/>
+<area shape="rect" id="Node000074" href="$classWebInterface.html#ab939a6d19db0ff218c59ae5b486cc3f7" title=" " alt="" coords="228,1412,468,1437"/>
+<area shape="poly" id="edge47_Node000001_Node000074" title=" " alt="" coords="100,1190,115,1232,140,1289,179,1349,202,1376,230,1399,237,1403,235,1408,226,1403,199,1379,174,1352,136,1291,110,1234,95,1192"/>
+<area shape="rect" id="Node000075" href="$classWebInterface.html#a00389d4612ada459cb19d2f0a5916d02" title=" " alt="" coords="257,1462,439,1502"/>
+<area shape="poly" id="edge48_Node000001_Node000075" title=" " alt="" coords="99,1191,111,1239,135,1309,153,1347,174,1384,200,1418,230,1448,246,1459,243,1463,226,1452,196,1422,170,1387,148,1349,130,1311,106,1241,94,1192"/>
+<area shape="rect" id="Node000003" href="$classStorage.html#af7421039d61e5bc415b5f22493f51836" title="Carga tipo, parametros y puntos de curva custom." alt="" coords="848,120,1007,145"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="733,158,834,143,835,149,733,163"/>
+<area shape="rect" id="Node000004" href="$classStorage.html#a569c2a55bd979bbe601fe5f5864ab779" title="Carga intensidad de freno." alt="" coords="849,169,1006,195"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="733,174,835,177,835,182,733,179"/>
+<area shape="rect" id="Node000005" href="$classStorage.html#aa46fe6bfdffba8a771f5529dccff4fd8" title="Carga modo de freno automatico." alt="" coords="834,219,1021,244"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="733,190,850,213,849,219,732,195"/>
+<area shape="rect" id="Node000006" href="$classStorage.html#a07b70a2ab5f627d71a8c2530a84536a6" title="Carga perfil de arranque seleccionado." alt="" coords="823,5,1032,31"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="659,152,722,96,764,66,810,41,832,32,834,37,812,46,767,71,726,100,662,156"/>
+<area shape="rect" id="Node000007" href="$classCurvaAceleracion.html#acb9af4719772de9b30adfb7f54fb104b" title="Reemplaza todos los bancos custom de una vez." alt="" coords="820,55,1035,95"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="687,152,810,105,836,97,837,102,812,110,689,156"/>
+<area shape="rect" id="Node000008" href="$classCurvaAceleracion.html#af706ef699ee4f68957d5f77d73221a88" title="Define el exponente para curva exponencial." alt="" coords="811,317,1044,343"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="734,187,764,204,776,216,783,229,789,255,795,280,801,291,812,303,821,309,818,313,809,307,797,295,790,282,784,256,778,231,772,219,761,208,732,191"/>
+<area shape="rect" id="Node000009" href="$classCurvaAceleracion.html#accffeec5e2190936b1aadc193a8897f7" title="Define la pendiente para curva S." alt="" coords="813,268,1042,293"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="734,190,764,204,780,216,789,229,798,242,812,253,829,261,827,266,809,258,794,245,784,232,776,220,761,208,732,195"/>
+<area shape="rect" id="Node000010" href="$classCurvaAceleracion.html#a4f6761aedfd7adbd1cf731ba79e2b3e7" title="Selecciona el tipo de curva activa." alt="" coords="831,396,1023,421"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="735,185,764,204,780,222,788,241,791,278,794,315,800,333,813,352,838,373,867,389,864,393,835,378,809,356,795,336,788,316,786,279,782,243,775,225,761,208,732,190"/>
+<area shape="rect" id="Node000015" href="$classWebInterface.html#ae3aa735fca0007670b7352ce82b9fcb3" title=" " alt="" coords="516,1000,763,1025"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="357,772,377,814,411,873,458,934,486,962,517,985,531,992,528,997,515,990,483,966,454,938,407,876,372,817,352,775"/>
+<area shape="rect" id="Node000019" href="$classWebInterface.html#a95565e0ed8efeffd6f62004fa5d1cc41" title=" " alt="" coords="518,219,761,244"/>
+<area shape="poly" id="edge15_Node000014_Node000019" title=" " alt="" coords="424,757,447,748,466,734,477,716,485,694,493,638,493,569,489,495,485,421,485,352,494,295,502,272,514,254,517,251,521,254,518,257,507,274,499,296,491,353,491,421,494,495,498,569,498,638,490,696,482,719,470,737,449,753,425,762"/>
+<area shape="rect" id="Node000021" href="$classWebInterface.html#a1a5bea78a1e40b6832c79f1d3ed18890" title=" " alt="" coords="544,1050,735,1090"/>
+<area shape="poly" id="edge16_Node000014_Node000021" title=" " alt="" coords="356,773,373,822,406,893,428,932,454,969,484,1004,518,1035,533,1044,530,1049,514,1039,480,1008,450,973,424,934,401,895,369,824,351,774"/>
+<area shape="rect" id="Node000034" href="$classWebInterface.html#a948c70b95ba38459394598c62e371660" title=" " alt="" coords="537,268,741,293"/>
+<area shape="poly" id="edge18_Node000014_Node000034" title=" " alt="" coords="424,756,447,748,466,733,486,707,499,681,507,654,509,628,503,574,489,520,475,466,469,412,472,384,479,357,493,330,514,303,523,294,527,298,518,306,498,333,484,359,477,385,474,412,480,465,494,519,508,573,514,628,512,655,504,683,491,710,470,737,449,753,425,761"/>
+<area shape="rect" id="Node000040" href="$classWebInterface.html#a1d010de59cfb385b322f5e6e8b531d35" title=" " alt="" coords="527,317,752,343"/>
+<area shape="poly" id="edge22_Node000014_Node000040" title=" " alt="" coords="423,756,447,748,466,733,484,710,496,687,503,664,505,640,501,593,489,545,477,497,473,449,476,424,483,400,495,376,514,352,517,349,521,353,518,356,500,379,488,402,481,425,478,449,483,496,494,544,506,592,511,640,508,665,501,689,489,713,470,737,449,753,425,761"/>
+<area shape="rect" id="Node000043" href="$classWebInterface.html#a89e2405df07f2998d5bec151a9280e6f" title=" " alt="" coords="541,367,738,392"/>
+<area shape="poly" id="edge23_Node000014_Node000043" title=" " alt="" coords="423,756,447,748,466,733,482,713,493,694,501,653,498,612,489,570,480,529,477,487,486,445,498,424,514,403,527,392,530,396,518,407,502,426,491,446,482,487,485,528,494,569,504,611,507,653,498,695,486,716,470,737,449,752,425,761"/>
+<area shape="rect" id="Node000044" href="$classWebInterface.html#a6ab224aaf53403eb543b1612d39b4195" title=" " alt="" coords="540,481,739,507"/>
+<area shape="poly" id="edge24_Node000014_Node000044" title=" " alt="" coords="423,755,447,747,466,733,485,708,493,681,493,654,489,627,486,599,486,571,494,543,514,516,526,507,529,511,518,520,499,546,491,572,491,599,494,626,498,654,498,682,490,710,470,737,449,752,425,760"/>
+<area shape="rect" id="Node000049" href="$classWebInterface.html#aa6326f34538ba7814ffb1b463df6c1bd" title=" " alt="" coords="529,531,749,556"/>
+<area shape="poly" id="edge25_Node000014_Node000049" title=" " alt="" coords="423,755,446,747,466,733,482,714,489,694,489,652,490,609,498,587,514,567,521,561,524,565,518,571,502,590,495,610,495,652,494,695,486,717,470,737,449,751,425,760"/>
+<area shape="rect" id="Node000054" href="$classWebInterface.html#adb918ba85e4b33caec5b9b9d881d3374" title=" " alt="" coords="545,581,733,621"/>
+<area shape="poly" id="edge26_Node000014_Node000054" title=" " alt="" coords="423,753,446,745,466,733,478,722,484,710,490,684,495,657,502,644,514,631,531,619,534,624,518,635,507,647,500,659,495,685,489,712,482,725,470,737,448,750,425,758"/>
+<area shape="rect" id="Node000055" href="$classWebInterface.html#a0e9ba7933d9fe288df7201c6cedc0cbf" title=" " alt="" coords="545,417,733,457"/>
+<area shape="poly" id="edge27_Node000014_Node000055" title=" " alt="" coords="424,756,447,747,466,733,488,702,497,669,496,637,490,603,484,569,483,535,491,501,514,467,531,453,534,457,518,470,496,503,488,536,490,569,495,602,501,636,502,670,493,704,470,737,449,752,425,761"/>
+<area shape="rect" id="Node000056" href="$classWebInterface.html#a637ae0ebf9987d9d634ffb53f071e8e0" title=" " alt="" coords="545,645,733,685"/>
+<area shape="poly" id="edge31_Node000014_Node000056" title=" " alt="" coords="424,748,467,733,481,724,490,714,500,704,515,694,531,687,534,692,517,699,503,708,494,718,484,728,469,738,425,753"/>
+<area shape="rect" id="Node000057" href="$classWebInterface.html#a0f0095f4d9e8a1784a84ba7528768886" title=" " alt="" coords="545,709,733,749"/>
+<area shape="poly" id="edge33_Node000014_Node000057" title=" " alt="" coords="424,750,531,738,532,743,424,755"/>
+<area shape="rect" id="Node000058" href="$classWebInterface.html#a7e36985dd2f3081dd1855b07a8343506" title=" " alt="" coords="545,773,733,813"/>
+<area shape="poly" id="edge34_Node000014_Node000058" title=" " alt="" coords="424,766,532,778,531,784,424,772"/>
+<area shape="rect" id="Node000061" href="$classWebInterface.html#a7650ded508e75fb911f43bd53cac00d6" title=" " alt="" coords="545,837,733,877"/>
+<area shape="poly" id="edge35_Node000014_Node000061" title=" " alt="" coords="381,771,517,822,544,830,542,835,515,827,379,776"/>
+<area shape="rect" id="Node000062" href="$classWebInterface.html#a8285a7e90e5bf121f22125117e5bec26" title=" " alt="" coords="535,901,743,927"/>
+<area shape="poly" id="edge36_Node000014_Node000062" title=" " alt="" coords="364,772,426,828,470,860,517,886,540,895,538,900,515,891,467,864,423,832,360,776"/>
+<area shape="rect" id="Node000065" href="$classWebInterface.html#ac60cd3bc0569e9be78ca2a0cb23242d8" title=" " alt="" coords="534,951,745,976"/>
+<area shape="poly" id="edge37_Node000014_Node000065" title=" " alt="" coords="359,772,382,806,418,850,464,897,517,936,534,944,532,948,515,940,460,901,414,854,378,809,355,775"/>
+<area shape="poly" id="edge17_Node000021_Node000032" title=" " alt="" coords="735,1077,840,1087,840,1092,735,1082"/>
+<area shape="poly" id="edge19_Node000034_Node000008" title=" " alt="" coords="715,291,839,312,839,318,714,296"/>
+<area shape="poly" id="edge20_Node000034_Node000009" title=" " alt="" coords="742,278,799,278,799,283,742,283"/>
+<area shape="poly" id="edge21_Node000034_Node000010" title=" " alt="" coords="737,291,764,302,780,314,790,327,798,339,812,352,845,372,879,388,877,393,843,377,809,356,794,343,785,330,776,318,761,307,735,296"/>
+<area shape="poly" id="edge28_Node000055_Node000008" title=" " alt="" coords="720,414,762,401,886,346,888,351,764,406,722,419"/>
+<area shape="poly" id="edge29_Node000055_Node000009" title=" " alt="" coords="732,418,761,401,772,390,778,378,784,353,790,327,797,315,809,303,816,298,819,302,812,307,801,318,795,329,789,354,783,380,776,393,764,405,735,423"/>
+<area shape="poly" id="edge30_Node000055_Node000010" title=" " alt="" coords="733,425,817,417,818,422,734,430"/>
+<area shape="poly" id="edge32_Node000056_Node000010" title=" " alt="" coords="732,645,761,630,788,609,814,584,857,530,890,476,912,433,917,435,895,479,861,533,818,588,792,613,764,635,735,650"/>
+<area shape="rect" id="Node000067" href="$classGatillo.html#a3da7b53e3f0f996579b63099a004a3ec" title="Inicializa el bus I2C con los pines configurados." alt="" coords="557,1165,721,1191"/>
+<area shape="poly" id="edge39_Node000066_Node000067" title=" " alt="" coords="403,1175,543,1175,543,1181,403,1181"/>
+<area shape="rect" id="Node000068" href="$classStorage.html#afda192e7d4148051f905ab2ed0e0a63c" title="Carga calibracion de gatillo." alt="" coords="542,1215,737,1240"/>
+<area shape="poly" id="edge40_Node000066_Node000068" title=" " alt="" coords="403,1185,551,1210,550,1215,403,1190"/>
+<area shape="rect" id="Node000069" href="$classStorage.html#a00f4f097ebfd1f21adb99b5ce09d03a8" title="Carga zona muerta." alt="" coords="545,1264,733,1289"/>
+<area shape="poly" id="edge41_Node000066_Node000069" title=" " alt="" coords="404,1179,437,1187,469,1200,485,1212,494,1226,503,1239,517,1250,534,1258,531,1263,515,1255,499,1242,490,1229,481,1216,467,1204,435,1192,403,1184"/>
+</map>

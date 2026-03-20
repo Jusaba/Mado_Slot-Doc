@@ -1,0 +1,12 @@
+<map id="WebInterface::_handleSetDeadZone" name="WebInterface::_handleSetDeadZone">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,47,193,87"/>
+<area shape="rect" id="Node000002" href="$classWebInterface.html#a88c0f8a8eafb7412a927044dcb233316" title="Envia respuesta de error estandar." alt="" coords="252,5,437,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="193,46,267,31,268,36,194,51"/>
+<area shape="rect" id="Node000004" href="$classWebInterface.html#a306e76035a3301b4d0d77a16786b1d6f" title="Envia respuesta de exito estandar." alt="" coords="241,55,448,80"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="193,65,228,65,228,70,193,70"/>
+<area shape="rect" id="Node000005" href="$classGatillo.html#a12917d3a24ef36f068fedead71f5f07f" title="Ajusta la zona muerta del gatillo." alt="" coords="265,104,425,129"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="194,84,268,99,267,104,193,89"/>
+<area shape="rect" id="Node000003" href="$classWebInterface.html#a8e95fc54acad78fb662047e3d58dd465" title="Envia una respuesta JSON generica." alt="" coords="496,31,677,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="438,25,483,30,482,35,437,30"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="448,54,482,51,483,56,448,60"/>
+</map>

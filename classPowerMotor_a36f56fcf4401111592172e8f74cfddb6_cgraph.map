@@ -1,0 +1,5 @@
+<map id="PowerMotor::_applyOutputs" name="PowerMotor::_applyOutputs">
+<area shape="rect" id="Node000001" title="Aplica salidas PWM con anti shoot&#45;through y dead&#45;time." alt="" coords="5,5,208,31"/>
+<area shape="rect" id="Node000002" href="$namespacePowerLedc.html#ae889e93b529bfbc08ae7342525bbfa2b" title="Escribe duty PWM con saturacion al maximo configurado." alt="" coords="256,5,389,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="208,15,242,15,242,21,208,21"/>
+</map>

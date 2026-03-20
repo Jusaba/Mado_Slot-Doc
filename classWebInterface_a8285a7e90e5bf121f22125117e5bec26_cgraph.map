@@ -1,0 +1,9 @@
+<map id="WebInterface::_handleStatus" name="WebInterface::_handleStatus">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,55,213,80"/>
+<area shape="rect" id="Node000002" href="$classWebInterface.html#a8e95fc54acad78fb662047e3d58dd465" title="Envia una respuesta JSON generica." alt="" coords="261,5,443,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="172,52,275,31,276,36,173,57"/>
+<area shape="rect" id="Node000003" href="$classGatillo.html#ab6d950e87d40ed5026799c20a422d6e5" title=" " alt="" coords="291,55,413,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="213,65,277,65,277,70,213,70"/>
+<area shape="rect" id="Node000004" href="$classGatillo.html#a04243bc5a7c545556936c36598b9bb85" title=" " alt="" coords="289,104,415,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="173,77,276,99,275,104,172,83"/>
+</map>

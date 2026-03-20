@@ -1,0 +1,17 @@
+<map id="PowerController::begin" name="PowerController::begin">
+<area shape="rect" id="Node000001" title="Inicializa serial, NVS, RS&#45;485 y modulo de motor." alt="" coords="5,104,176,129"/>
+<area shape="rect" id="Node000002" href="$classPowerMotor.html#aaaf8970f2fe94ffaeee25832be3e6655" title="Inicializa canales PWM y pines de salida." alt="" coords="230,29,374,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,101,223,63,245,56,246,61,225,69,125,106"/>
+<area shape="rect" id="Node000005" href="$classPowerRS485.html#aceb72f633e7079c1fffd266526a52e69" title="Inicializa UART para enlace RS&#45;485." alt="" coords="229,79,375,104"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="176,104,214,99,215,104,177,109"/>
+<area shape="rect" id="Node000006" href="$classPowerStorage.html#a89908d85f1a012cb58016f27912da1c3" title="Abre el namespace de NVS." alt="" coords="224,128,380,153"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="177,124,211,128,210,133,176,129"/>
+<area shape="rect" id="Node000007" href="$classPowerStorage.html#a01e5f4f6c89823e71b5a4557c86f748a" title="Carga configuracion persistida en runtime." alt="" coords="228,177,376,203"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="127,127,225,162,249,170,248,176,223,167,125,132"/>
+<area shape="rect" id="Node000003" href="$namespacePowerLedc.html#a989e7ea53bcc7088f12f065ad411379f" title="Vincula un pin a un canal PWM segun la version del core." alt="" coords="445,5,587,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="374,31,431,25,432,30,375,37"/>
+<area shape="rect" id="Node000004" href="$namespacePowerLedc.html#ae889e93b529bfbc08ae7342525bbfa2b" title="Escribe duty PWM con saturacion al maximo configurado." alt="" coords="449,55,583,80"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="375,48,436,55,435,60,374,53"/>
+<area shape="rect" id="Node000008" href="$PowerTypes_8h.html#ab591ad1a1066c1a734e1236d3645a1e7" title="Carga valores por defecto en una configuracion runtime." alt="" coords="428,177,604,203"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="376,187,415,187,415,193,376,193"/>
+</map>

@@ -1,0 +1,28 @@
+var classPowerMotor =
+[
+    [ "PowerMotor", "classPowerMotor.html#acc1f25080d61c4c8b44abbc9c3822455", null ],
+    [ "_applyOutputs", "classPowerMotor.html#a36f56fcf4401111592172e8f74cfddb6", null ],
+    [ "_computeStartupAccel", "classPowerMotor.html#ab60f04df9aa181fc0900d46396347301", null ],
+    [ "_isFlatStartup", "classPowerMotor.html#ab04f2458498d7208390ccdc36351f2c2", null ],
+    [ "_pctToPwm", "classPowerMotor.html#a4333b4c408640bdba84740f344ade5df", null ],
+    [ "_setRelay", "classPowerMotor.html#a982aac0886d42230646e26bf1b6f4d21", null ],
+    [ "_startAutoBrake", "classPowerMotor.html#a603323cac65b3393daeb77659d8d07d7", null ],
+    [ "_startStartup", "classPowerMotor.html#a68f8b70aba51a18b7a1f4f7d9fc7dc99", null ],
+    [ "_stopStartup", "classPowerMotor.html#a843fd961bf6f09e5e8b20a1500146cc1", null ],
+    [ "_updateRelayRequest", "classPowerMotor.html#a95ba8b0aec165dd50211f80d8083c0b6", null ],
+    [ "begin", "classPowerMotor.html#aaaf8970f2fe94ffaeee25832be3e6655", null ],
+    [ "getPwmAccel", "classPowerMotor.html#a45aaa79ab0e2a54941c130bd9d37ecc4", null ],
+    [ "getPwmBrake", "classPowerMotor.html#aca616be71c0d0ee52411f904c5264d43", null ],
+    [ "isRelayOn", "classPowerMotor.html#a6c2eaeaf698f243cd1d6379d21a6e503", null ],
+    [ "update", "classPowerMotor.html#a0a24e193aeba017ec9ed5e3fd7abcaf5", null ],
+    [ "_autoBrakeActive", "classPowerMotor.html#a5037d28bc416af587e849c92e0350db2", null ],
+    [ "_autoBrakePwm", "classPowerMotor.html#a26f06495fe2ec984f688bc7e19a89b27", null ],
+    [ "_autoBrakeUntilMs", "classPowerMotor.html#a52395666794a3ada850af147d822fc06", null ],
+    [ "_hasPrevThrottle", "classPowerMotor.html#a6d33b14539906e603752efdaed9c94c5", null ],
+    [ "_prevThrottle", "classPowerMotor.html#a2c8d28dbc0efa0db11ef7e45e264e13c", null ],
+    [ "_pwmAccel", "classPowerMotor.html#a93c8ccf47750b4e5aaeeaa844e2fe8ee", null ],
+    [ "_pwmBrake", "classPowerMotor.html#aaaa8a9832efa296a72f13b54c1a40cb3", null ],
+    [ "_relayOn", "classPowerMotor.html#a50c34fdf4b4a5c59aab80cda9cd4c5f1", null ],
+    [ "_startupActive", "classPowerMotor.html#a9a6e279549906cd9420b27de85186882", null ],
+    [ "_startupStartMs", "classPowerMotor.html#abd6614657eac1c925409a29ff253328f", null ]
+];

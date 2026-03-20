@@ -1,0 +1,242 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>MandoSlot: Archivo de código fuente WebInterface.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">MandoSlot<span id="projectnumber">&#160;0.1.0</span>
+   </div>
+   <div id="projectbrief">Firmware mando y caja de potencia para slot</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Buscar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('WebInterface_8h_source.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">WebInterface.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="WebInterface_8h.html">Ir a la documentación de este archivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#ifndef WEBINTERFACE_H</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#define WEBINTERFACE_H</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;Arduino.h&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;WiFi.h&gt;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &lt;WebServer.h&gt;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &quot;<a class="code" href="Configuracion_8h.html">Configuracion.h</a>&quot;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &quot;<a class="code" href="Power_2Debug_8h.html">Debug.h</a>&quot;</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &quot;<a class="code" href="CurvaAceleracion_8h.html">CurvaAceleracion.h</a>&quot;</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#include &quot;<a class="code" href="Gatillo_8h.html">Gatillo.h</a>&quot;</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="preprocessor">#include &quot;<a class="code" href="Storage_8h.html">Storage.h</a>&quot;</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span> </div>
+<div class="foldopen" id="foldopen00024" data-start="{" data-end="};">
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="classWebInterface.html">   24</a></span><span class="keyword">class </span><a class="code hl_class" href="classWebInterface.html">WebInterface</a> {</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <a class="code hl_function" href="classWebInterface.html#ac2bb75e21583712fb77b5f6d9b2cb3ac">WebInterface</a>();</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classWebInterface.html#aadc1271f6e4446e4aba1466b0b345632">begin</a>(<a class="code hl_class" href="classCurvaAceleracion.html">CurvaAceleracion</a>* curva, <a class="code hl_class" href="classGatillo.html">Gatillo</a>* gatillo, <a class="code hl_class" href="classStorage.html">Storage</a>* storage);</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#a71b67c503fc7cc1e286414323b713812">handle</a>();</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#a69dec244b7de918a1e67d9638219d20d">stop</a>();</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="classWebInterface.html#ab20d036a7812a557017af3a34ed39318">   54</a></span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classWebInterface.html#ab20d036a7812a557017af3a34ed39318">isActive</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classWebInterface.html#ab5f0f514660b5ad370c92b0bf4d79e46">_isActive</a>; }</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span> </div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="classWebInterface.html#a926fa6c66d79c109cc76b684732348ef">   56</a></span>    <span class="keywordtype">byte</span> <a class="code hl_function" href="classWebInterface.html#a926fa6c66d79c109cc76b684732348ef">getFrenoIntensidad</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classWebInterface.html#a7c01f5058078dc3c854e64c3446b03e3">_frenoIntensidad</a>; }</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno"><a class="line" href="classWebInterface.html#ab939a6d19db0ff218c59ae5b486cc3f7">   57</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#ab939a6d19db0ff218c59ae5b486cc3f7">setFrenoIntensidad</a>(<span class="keywordtype">byte</span> valor) { <a class="code hl_variable" href="classWebInterface.html#a7c01f5058078dc3c854e64c3446b03e3">_frenoIntensidad</a> = valor; }</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="classWebInterface.html#a1f33e7b7308ed13067200639d80bd074">   58</a></span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classWebInterface.html#a1f33e7b7308ed13067200639d80bd074">getFrenoAuto</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classWebInterface.html#a29800879cb3c50eb55999bcdf492e01e">_frenoAuto</a>; }</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="classWebInterface.html#a715e328108b18ee721bbb33a3ec2ff14">   59</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#a715e328108b18ee721bbb33a3ec2ff14">setFrenoAuto</a>(<span class="keywordtype">bool</span> valor) { <a class="code hl_variable" href="classWebInterface.html#a29800879cb3c50eb55999bcdf492e01e">_frenoAuto</a> = valor; }</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="classWebInterface.html#a6243de05eed104569f1aa8eb36685e96">   60</a></span>    uint8_t <a class="code hl_function" href="classWebInterface.html#a6243de05eed104569f1aa8eb36685e96">getStartupProfile</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classWebInterface.html#a86e923b6ff989c23922a00725c76d42b">_startupProfile</a>; }</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno"><a class="line" href="classWebInterface.html#a00389d4612ada459cb19d2f0a5916d02">   61</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#a00389d4612ada459cb19d2f0a5916d02">setStartupProfile</a>(uint8_t perfil) { <a class="code hl_variable" href="classWebInterface.html#a86e923b6ff989c23922a00725c76d42b">_startupProfile</a> = perfil; }</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span> </div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <span class="comment">// Para que MandoController pase el valor con curva aplicada</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno"><a class="line" href="classWebInterface.html#ae4e82ae81b749a241f3e8b3f8ea10739">   64</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#ae4e82ae81b749a241f3e8b3f8ea10739">setValorCurva</a>(<span class="keywordtype">byte</span> valor) { <a class="code hl_variable" href="classWebInterface.html#a7dffbf689056bf5b7f5775f13be942bf">_valorCurva</a> = valor; }</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span> </div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    <span class="comment">// Apagado WiFi solicitado desde web</span></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span> </div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno"><a class="line" href="classWebInterface.html#ab73258b2295bb2517fadc515db61e3e4">   72</a></span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classWebInterface.html#ab73258b2295bb2517fadc515db61e3e4">isStopRequested</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classWebInterface.html#acc2e634d3931e025c9adc432df40c3af">_requestStop</a>; }</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span> </div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno"><a class="line" href="classWebInterface.html#af3621ec5acd98901c849828a588d9286">   75</a></span>    WebServer* <a class="code hl_variable" href="classWebInterface.html#af3621ec5acd98901c849828a588d9286">_server</a>;</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno"><a class="line" href="classWebInterface.html#a1663940b3f628d757388fa67032fc06b">   76</a></span>    <a class="code hl_class" href="classCurvaAceleracion.html">CurvaAceleracion</a>* <a class="code hl_variable" href="classWebInterface.html#a1663940b3f628d757388fa67032fc06b">_curva</a>;</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno"><a class="line" href="classWebInterface.html#a0753621322cbc54bd869879c60445d44">   77</a></span>    <a class="code hl_class" href="classGatillo.html">Gatillo</a>* <a class="code hl_variable" href="classWebInterface.html#a0753621322cbc54bd869879c60445d44">_gatillo</a>;</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno"><a class="line" href="classWebInterface.html#a832506a84f1b5c2aa2a686cf0f948fce">   78</a></span>    <a class="code hl_class" href="classStorage.html">Storage</a>* <a class="code hl_variable" href="classWebInterface.html#a832506a84f1b5c2aa2a686cf0f948fce">_storage</a>;</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno"><a class="line" href="classWebInterface.html#ab5f0f514660b5ad370c92b0bf4d79e46">   79</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="classWebInterface.html#ab5f0f514660b5ad370c92b0bf4d79e46">_isActive</a>;</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno"><a class="line" href="classWebInterface.html#acc2e634d3931e025c9adc432df40c3af">   80</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="classWebInterface.html#acc2e634d3931e025c9adc432df40c3af">_requestStop</a>;</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno"><a class="line" href="classWebInterface.html#a7c01f5058078dc3c854e64c3446b03e3">   81</a></span>    <span class="keywordtype">byte</span> <a class="code hl_variable" href="classWebInterface.html#a7c01f5058078dc3c854e64c3446b03e3">_frenoIntensidad</a>;</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno"><a class="line" href="classWebInterface.html#a29800879cb3c50eb55999bcdf492e01e">   82</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="classWebInterface.html#a29800879cb3c50eb55999bcdf492e01e">_frenoAuto</a>;</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno"><a class="line" href="classWebInterface.html#a86e923b6ff989c23922a00725c76d42b">   83</a></span>    uint8_t <a class="code hl_variable" href="classWebInterface.html#a86e923b6ff989c23922a00725c76d42b">_startupProfile</a>;</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno"><a class="line" href="classWebInterface.html#a7dffbf689056bf5b7f5775f13be942bf">   84</a></span>    <span class="keywordtype">byte</span> <a class="code hl_variable" href="classWebInterface.html#a7dffbf689056bf5b7f5775f13be942bf">_valorCurva</a>;</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span> </div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#a89e2405df07f2998d5bec151a9280e6f">_handleRoot</a>();</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#a8285a7e90e5bf121f22125117e5bec26">_handleStatus</a>();</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#a1a5bea78a1e40b6832c79f1d3ed18890">_handleGetConfig</a>();</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#a0e9ba7933d9fe288df7201c6cedc0cbf">_handleSetCurve</a>();</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#adb918ba85e4b33caec5b9b9d881d3374">_handleSetBrake</a>();</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#a7650ded508e75fb911f43bd53cac00d6">_handleSetStartup</a>();</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#a637ae0ebf9987d9d634ffb53f071e8e0">_handleSetCustom</a>();</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#a6ab224aaf53403eb543b1612d39b4195">_handleSave</a>();</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#a948c70b95ba38459394598c62e371660">_handleReset</a>();</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span> </div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#a95565e0ed8efeffd6f62004fa5d1cc41">_handleCaptureMin</a>();</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#ae3aa735fca0007670b7352ce82b9fcb3">_handleCaptureMax</a>();</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#aa6326f34538ba7814ffb1b463df6c1bd">_handleSaveCal</a>();</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#a1d010de59cfb385b322f5e6e8b531d35">_handleResetCal</a>();</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#a7e36985dd2f3081dd1855b07a8343506">_handleSetDirection</a>();</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#a0f0095f4d9e8a1784a84ba7528768886">_handleSetDeadZone</a>();</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#ac60cd3bc0569e9be78ca2a0cb23242d8">_handleWifiOff</a>();</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span> </div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>    <span class="comment">// Helpers</span></div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#a8e95fc54acad78fb662047e3d58dd465">_sendJson</a>(<span class="keywordtype">int</span> code, <span class="keyword">const</span> String&amp; json);</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span> </div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#a306e76035a3301b4d0d77a16786b1d6f">_sendSuccess</a>(<span class="keyword">const</span> String&amp; msg);</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span> </div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classWebInterface.html#a88c0f8a8eafb7412a927044dcb233316">_sendError</a>(<span class="keyword">const</span> String&amp; msg);</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>};</div>
+</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span> </div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span><span class="preprocessor">#endif </span><span class="comment">// WEBINTERFACE_H</span></div>
+<div class="ttc" id="aConfiguracion_8h_html"><div class="ttname"><a href="Configuracion_8h.html">Configuracion.h</a></div><div class="ttdoc">Constantes globales de hardware, protocolo y defaults del mando.</div></div>
+<div class="ttc" id="aCurvaAceleracion_8h_html"><div class="ttname"><a href="CurvaAceleracion_8h.html">CurvaAceleracion.h</a></div><div class="ttdoc">Definicion de curvas de aceleracion para mapear entrada de gatillo.</div></div>
+<div class="ttc" id="aGatillo_8h_html"><div class="ttname"><a href="Gatillo_8h.html">Gatillo.h</a></div><div class="ttdoc">Gestion del sensor AS5600 y conversion a valor de gatillo 0..255.</div></div>
+<div class="ttc" id="aPower_2Debug_8h_html"><div class="ttname"><a href="Power_2Debug_8h.html">Debug.h</a></div></div>
+<div class="ttc" id="aStorage_8h_html"><div class="ttname"><a href="Storage_8h.html">Storage.h</a></div><div class="ttdoc">Acceso a NVS para configuracion y calibracion del mando.</div></div>
+<div class="ttc" id="aclassCurvaAceleracion_html"><div class="ttname"><a href="classCurvaAceleracion.html">CurvaAceleracion</a></div><div class="ttdoc">Gestiona y aplica curvas lineales, analiticas y custom.</div><div class="ttdef"><b>Definition</b> <a href="CurvaAceleracion_8h_source.html#l00042">CurvaAceleracion.h:42</a></div></div>
+<div class="ttc" id="aclassGatillo_html"><div class="ttname"><a href="classGatillo.html">Gatillo</a></div><div class="ttdoc">Encapsula lectura, calibracion y procesamiento del gatillo.</div><div class="ttdef"><b>Definition</b> <a href="Gatillo_8h_source.html#l00049">Gatillo.h:49</a></div></div>
+<div class="ttc" id="aclassStorage_html"><div class="ttname"><a href="classStorage.html">Storage</a></div><div class="ttdoc">Encapsula operaciones de lectura/escritura en Preferences.</div><div class="ttdef"><b>Definition</b> <a href="Storage_8h_source.html#l00017">Storage.h:17</a></div></div>
+<div class="ttc" id="aclassWebInterface_html"><div class="ttname"><a href="classWebInterface.html">WebInterface</a></div><div class="ttdoc">Gestiona AP WiFi, servidor HTTP y endpoints REST.</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8h_source.html#l00024">WebInterface.h:24</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a00389d4612ada459cb19d2f0a5916d02"><div class="ttname"><a href="classWebInterface.html#a00389d4612ada459cb19d2f0a5916d02">WebInterface::setStartupProfile</a></div><div class="ttdeci">void setStartupProfile(uint8_t perfil)</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8h_source.html#l00061">WebInterface.h:61</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a0753621322cbc54bd869879c60445d44"><div class="ttname"><a href="classWebInterface.html#a0753621322cbc54bd869879c60445d44">WebInterface::_gatillo</a></div><div class="ttdeci">Gatillo * _gatillo</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8h_source.html#l00077">WebInterface.h:77</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a0e9ba7933d9fe288df7201c6cedc0cbf"><div class="ttname"><a href="classWebInterface.html#a0e9ba7933d9fe288df7201c6cedc0cbf">WebInterface::_handleSetCurve</a></div><div class="ttdeci">void _handleSetCurve()</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8cpp_source.html#l00742">WebInterface.cpp:742</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a0f0095f4d9e8a1784a84ba7528768886"><div class="ttname"><a href="classWebInterface.html#a0f0095f4d9e8a1784a84ba7528768886">WebInterface::_handleSetDeadZone</a></div><div class="ttdeci">void _handleSetDeadZone()</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8cpp_source.html#l00948">WebInterface.cpp:948</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a1663940b3f628d757388fa67032fc06b"><div class="ttname"><a href="classWebInterface.html#a1663940b3f628d757388fa67032fc06b">WebInterface::_curva</a></div><div class="ttdeci">CurvaAceleracion * _curva</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8h_source.html#l00076">WebInterface.h:76</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a1a5bea78a1e40b6832c79f1d3ed18890"><div class="ttname"><a href="classWebInterface.html#a1a5bea78a1e40b6832c79f1d3ed18890">WebInterface::_handleGetConfig</a></div><div class="ttdeci">void _handleGetConfig()</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8cpp_source.html#l00691">WebInterface.cpp:691</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a1d010de59cfb385b322f5e6e8b531d35"><div class="ttname"><a href="classWebInterface.html#a1d010de59cfb385b322f5e6e8b531d35">WebInterface::_handleResetCal</a></div><div class="ttdeci">void _handleResetCal()</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8cpp_source.html#l00927">WebInterface.cpp:927</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a1f33e7b7308ed13067200639d80bd074"><div class="ttname"><a href="classWebInterface.html#a1f33e7b7308ed13067200639d80bd074">WebInterface::getFrenoAuto</a></div><div class="ttdeci">bool getFrenoAuto() const</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8h_source.html#l00058">WebInterface.h:58</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a29800879cb3c50eb55999bcdf492e01e"><div class="ttname"><a href="classWebInterface.html#a29800879cb3c50eb55999bcdf492e01e">WebInterface::_frenoAuto</a></div><div class="ttdeci">bool _frenoAuto</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8h_source.html#l00082">WebInterface.h:82</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a306e76035a3301b4d0d77a16786b1d6f"><div class="ttname"><a href="classWebInterface.html#a306e76035a3301b4d0d77a16786b1d6f">WebInterface::_sendSuccess</a></div><div class="ttdeci">void _sendSuccess(const String &amp;msg)</div><div class="ttdoc">Envia respuesta de exito estandar.</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8cpp_source.html#l00977">WebInterface.cpp:977</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a6243de05eed104569f1aa8eb36685e96"><div class="ttname"><a href="classWebInterface.html#a6243de05eed104569f1aa8eb36685e96">WebInterface::getStartupProfile</a></div><div class="ttdeci">uint8_t getStartupProfile() const</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8h_source.html#l00060">WebInterface.h:60</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a637ae0ebf9987d9d634ffb53f071e8e0"><div class="ttname"><a href="classWebInterface.html#a637ae0ebf9987d9d634ffb53f071e8e0">WebInterface::_handleSetCustom</a></div><div class="ttdeci">void _handleSetCustom()</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8cpp_source.html#l00810">WebInterface.cpp:810</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a69dec244b7de918a1e67d9638219d20d"><div class="ttname"><a href="classWebInterface.html#a69dec244b7de918a1e67d9638219d20d">WebInterface::stop</a></div><div class="ttdeci">void stop()</div><div class="ttdoc">Detiene servidor y apaga el AP WiFi.</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8cpp_source.html#l00660">WebInterface.cpp:660</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a6ab224aaf53403eb543b1612d39b4195"><div class="ttname"><a href="classWebInterface.html#a6ab224aaf53403eb543b1612d39b4195">WebInterface::_handleSave</a></div><div class="ttdeci">void _handleSave()</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8cpp_source.html#l00846">WebInterface.cpp:846</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a715e328108b18ee721bbb33a3ec2ff14"><div class="ttname"><a href="classWebInterface.html#a715e328108b18ee721bbb33a3ec2ff14">WebInterface::setFrenoAuto</a></div><div class="ttdeci">void setFrenoAuto(bool valor)</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8h_source.html#l00059">WebInterface.h:59</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a71b67c503fc7cc1e286414323b713812"><div class="ttname"><a href="classWebInterface.html#a71b67c503fc7cc1e286414323b713812">WebInterface::handle</a></div><div class="ttdeci">void handle()</div><div class="ttdoc">Atiende peticiones HTTP pendientes.</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8cpp_source.html#l00654">WebInterface.cpp:654</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a7650ded508e75fb911f43bd53cac00d6"><div class="ttname"><a href="classWebInterface.html#a7650ded508e75fb911f43bd53cac00d6">WebInterface::_handleSetStartup</a></div><div class="ttdeci">void _handleSetStartup()</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8cpp_source.html#l00786">WebInterface.cpp:786</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a7c01f5058078dc3c854e64c3446b03e3"><div class="ttname"><a href="classWebInterface.html#a7c01f5058078dc3c854e64c3446b03e3">WebInterface::_frenoIntensidad</a></div><div class="ttdeci">byte _frenoIntensidad</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8h_source.html#l00081">WebInterface.h:81</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a7dffbf689056bf5b7f5775f13be942bf"><div class="ttname"><a href="classWebInterface.html#a7dffbf689056bf5b7f5775f13be942bf">WebInterface::_valorCurva</a></div><div class="ttdeci">byte _valorCurva</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8h_source.html#l00084">WebInterface.h:84</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a7e36985dd2f3081dd1855b07a8343506"><div class="ttname"><a href="classWebInterface.html#a7e36985dd2f3081dd1855b07a8343506">WebInterface::_handleSetDirection</a></div><div class="ttdeci">void _handleSetDirection()</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8cpp_source.html#l00932">WebInterface.cpp:932</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a8285a7e90e5bf121f22125117e5bec26"><div class="ttname"><a href="classWebInterface.html#a8285a7e90e5bf121f22125117e5bec26">WebInterface::_handleStatus</a></div><div class="ttdeci">void _handleStatus()</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8cpp_source.html#l00678">WebInterface.cpp:678</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a832506a84f1b5c2aa2a686cf0f948fce"><div class="ttname"><a href="classWebInterface.html#a832506a84f1b5c2aa2a686cf0f948fce">WebInterface::_storage</a></div><div class="ttdeci">Storage * _storage</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8h_source.html#l00078">WebInterface.h:78</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a86e923b6ff989c23922a00725c76d42b"><div class="ttname"><a href="classWebInterface.html#a86e923b6ff989c23922a00725c76d42b">WebInterface::_startupProfile</a></div><div class="ttdeci">uint8_t _startupProfile</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8h_source.html#l00083">WebInterface.h:83</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a88c0f8a8eafb7412a927044dcb233316"><div class="ttname"><a href="classWebInterface.html#a88c0f8a8eafb7412a927044dcb233316">WebInterface::_sendError</a></div><div class="ttdeci">void _sendError(const String &amp;msg)</div><div class="ttdoc">Envia respuesta de error estandar.</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8cpp_source.html#l00982">WebInterface.cpp:982</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a89e2405df07f2998d5bec151a9280e6f"><div class="ttname"><a href="classWebInterface.html#a89e2405df07f2998d5bec151a9280e6f">WebInterface::_handleRoot</a></div><div class="ttdeci">void _handleRoot()</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8cpp_source.html#l00674">WebInterface.cpp:674</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a8e95fc54acad78fb662047e3d58dd465"><div class="ttname"><a href="classWebInterface.html#a8e95fc54acad78fb662047e3d58dd465">WebInterface::_sendJson</a></div><div class="ttdeci">void _sendJson(int code, const String &amp;json)</div><div class="ttdoc">Envia una respuesta JSON generica.</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8cpp_source.html#l00972">WebInterface.cpp:972</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a926fa6c66d79c109cc76b684732348ef"><div class="ttname"><a href="classWebInterface.html#a926fa6c66d79c109cc76b684732348ef">WebInterface::getFrenoIntensidad</a></div><div class="ttdeci">byte getFrenoIntensidad() const</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8h_source.html#l00056">WebInterface.h:56</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a948c70b95ba38459394598c62e371660"><div class="ttname"><a href="classWebInterface.html#a948c70b95ba38459394598c62e371660">WebInterface::_handleReset</a></div><div class="ttdeci">void _handleReset()</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8cpp_source.html#l00864">WebInterface.cpp:864</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_a95565e0ed8efeffd6f62004fa5d1cc41"><div class="ttname"><a href="classWebInterface.html#a95565e0ed8efeffd6f62004fa5d1cc41">WebInterface::_handleCaptureMin</a></div><div class="ttdeci">void _handleCaptureMin()</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8cpp_source.html#l00888">WebInterface.cpp:888</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_aa6326f34538ba7814ffb1b463df6c1bd"><div class="ttname"><a href="classWebInterface.html#aa6326f34538ba7814ffb1b463df6c1bd">WebInterface::_handleSaveCal</a></div><div class="ttdeci">void _handleSaveCal()</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8cpp_source.html#l00910">WebInterface.cpp:910</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_aadc1271f6e4446e4aba1466b0b345632"><div class="ttname"><a href="classWebInterface.html#aadc1271f6e4446e4aba1466b0b345632">WebInterface::begin</a></div><div class="ttdeci">bool begin(CurvaAceleracion *curva, Gatillo *gatillo, Storage *storage)</div><div class="ttdoc">Inicia AP y servidor web con dependencias de negocio.</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8cpp_source.html#l00608">WebInterface.cpp:608</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_ab20d036a7812a557017af3a34ed39318"><div class="ttname"><a href="classWebInterface.html#ab20d036a7812a557017af3a34ed39318">WebInterface::isActive</a></div><div class="ttdeci">bool isActive() const</div><div class="ttdoc">Indica si la interfaz web esta activa.</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8h_source.html#l00054">WebInterface.h:54</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_ab5f0f514660b5ad370c92b0bf4d79e46"><div class="ttname"><a href="classWebInterface.html#ab5f0f514660b5ad370c92b0bf4d79e46">WebInterface::_isActive</a></div><div class="ttdeci">bool _isActive</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8h_source.html#l00079">WebInterface.h:79</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_ab73258b2295bb2517fadc515db61e3e4"><div class="ttname"><a href="classWebInterface.html#ab73258b2295bb2517fadc515db61e3e4">WebInterface::isStopRequested</a></div><div class="ttdeci">bool isStopRequested() const</div><div class="ttdoc">Indica si la web pidio apagado de WiFi.</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8h_source.html#l00072">WebInterface.h:72</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_ab939a6d19db0ff218c59ae5b486cc3f7"><div class="ttname"><a href="classWebInterface.html#ab939a6d19db0ff218c59ae5b486cc3f7">WebInterface::setFrenoIntensidad</a></div><div class="ttdeci">void setFrenoIntensidad(byte valor)</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8h_source.html#l00057">WebInterface.h:57</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_ac2bb75e21583712fb77b5f6d9b2cb3ac"><div class="ttname"><a href="classWebInterface.html#ac2bb75e21583712fb77b5f6d9b2cb3ac">WebInterface::WebInterface</a></div><div class="ttdeci">WebInterface()</div><div class="ttdoc">Construye la interfaz web sin iniciar recursos de red.</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8cpp_source.html#l00592">WebInterface.cpp:592</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_ac60cd3bc0569e9be78ca2a0cb23242d8"><div class="ttname"><a href="classWebInterface.html#ac60cd3bc0569e9be78ca2a0cb23242d8">WebInterface::_handleWifiOff</a></div><div class="ttdeci">void _handleWifiOff()</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8cpp_source.html#l00965">WebInterface.cpp:965</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_acc2e634d3931e025c9adc432df40c3af"><div class="ttname"><a href="classWebInterface.html#acc2e634d3931e025c9adc432df40c3af">WebInterface::_requestStop</a></div><div class="ttdeci">bool _requestStop</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8h_source.html#l00080">WebInterface.h:80</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_adb918ba85e4b33caec5b9b9d881d3374"><div class="ttname"><a href="classWebInterface.html#adb918ba85e4b33caec5b9b9d881d3374">WebInterface::_handleSetBrake</a></div><div class="ttdeci">void _handleSetBrake()</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8cpp_source.html#l00767">WebInterface.cpp:767</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_ae3aa735fca0007670b7352ce82b9fcb3"><div class="ttname"><a href="classWebInterface.html#ae3aa735fca0007670b7352ce82b9fcb3">WebInterface::_handleCaptureMax</a></div><div class="ttdeci">void _handleCaptureMax()</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8cpp_source.html#l00899">WebInterface.cpp:899</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_ae4e82ae81b749a241f3e8b3f8ea10739"><div class="ttname"><a href="classWebInterface.html#ae4e82ae81b749a241f3e8b3f8ea10739">WebInterface::setValorCurva</a></div><div class="ttdeci">void setValorCurva(byte valor)</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8h_source.html#l00064">WebInterface.h:64</a></div></div>
+<div class="ttc" id="aclassWebInterface_html_af3621ec5acd98901c849828a588d9286"><div class="ttname"><a href="classWebInterface.html#af3621ec5acd98901c849828a588d9286">WebInterface::_server</a></div><div class="ttdeci">WebServer * _server</div><div class="ttdef"><b>Definition</b> <a href="WebInterface_8h_source.html#l00075">WebInterface.h:75</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="WebInterface_8h.html">WebInterface.h</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

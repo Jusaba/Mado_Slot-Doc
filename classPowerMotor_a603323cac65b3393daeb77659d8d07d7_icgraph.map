@@ -1,0 +1,7 @@
+<map id="PowerMotor::_startAutoBrake" name="PowerMotor::_startAutoBrake">
+<area shape="rect" id="Node000001" title="Lanza pulso de freno automatico proporcional a delta." alt="" coords="433,5,645,31"/>
+<area shape="rect" id="Node000002" href="$classPowerMotor.html#a0a24e193aeba017ec9ed5e3fd7abcaf5" title="Actualiza salidas de potencia segun gatillo, config y enlace." alt="" coords="232,5,385,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="419,21,386,21,386,15,419,15"/>
+<area shape="rect" id="Node000003" href="$classPowerController.html#a5a6f64cd7f309e8ed9fa4bce6e44bc06" title="Ejecuta un ciclo de control de la caja de potencia." alt="" coords="5,5,184,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="218,21,184,21,184,15,218,15"/>
+</map>

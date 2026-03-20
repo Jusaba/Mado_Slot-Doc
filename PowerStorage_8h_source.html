@@ -1,0 +1,148 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>MandoSlot: Archivo de código fuente PowerStorage.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">MandoSlot<span id="projectnumber">&#160;0.1.0</span>
+   </div>
+   <div id="projectbrief">Firmware mando y caja de potencia para slot</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Buscar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('PowerStorage_8h_source.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">PowerStorage.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="PowerStorage_8h.html">Ir a la documentación de este archivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#ifndef POWER_STORAGE_H</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#define POWER_STORAGE_H</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;Arduino.h&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;Preferences.h&gt;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &quot;<a class="code" href="PowerTypes_8h.html">PowerTypes.h</a>&quot;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
+<div class="foldopen" id="foldopen00019" data-start="{" data-end="};">
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="classPowerStorage.html">   19</a></span><span class="keyword">class </span><a class="code hl_class" href="classPowerStorage.html">PowerStorage</a> {</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <a class="code hl_function" href="classPowerStorage.html#ab1474d41c166cad03a8a198a82fc4c0f">PowerStorage</a>();</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span> </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classPowerStorage.html#a89908d85f1a012cb58016f27912da1c3">begin</a>();</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classPowerStorage.html#a01e5f4f6c89823e71b5a4557c86f748a">load</a>(<a class="code hl_struct" href="PowerTypes_8h.html#structRuntimeConfig">RuntimeConfig</a>&amp; cfgOut);</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classPowerStorage.html#ae2c4a444c84738d70b497bf846e7bc31">saveIfChanged</a>(<span class="keyword">const</span> <a class="code hl_struct" href="PowerTypes_8h.html#structRuntimeConfig">RuntimeConfig</a>&amp; cfg);</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="classPowerStorage.html#a2cc5222697f9bde217c01feb416ef26b">   44</a></span>    Preferences <a class="code hl_variable" href="classPowerStorage.html#a2cc5222697f9bde217c01feb416ef26b">_prefs</a>;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="classPowerStorage.html#a42422babebab22c5717cf806f1a7af33">   45</a></span>    <a class="code hl_struct" href="PowerTypes_8h.html#structRuntimeConfig">RuntimeConfig</a> <a class="code hl_variable" href="classPowerStorage.html#a42422babebab22c5717cf806f1a7af33">_stored</a>;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="classPowerStorage.html#ad21ea7a1c009c55557f089553ba9484b">   46</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="classPowerStorage.html#ad21ea7a1c009c55557f089553ba9484b">_hasStored</a>;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>};</div>
+</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="preprocessor">#endif  </span><span class="comment">// POWER_STORAGE_H</span></div>
+<div class="ttc" id="aPowerTypes_8h_html"><div class="ttname"><a href="PowerTypes_8h.html">PowerTypes.h</a></div><div class="ttdoc">Tipos y utilidades compartidas del firmware de potencia.</div></div>
+<div class="ttc" id="aPowerTypes_8h_html_structRuntimeConfig"><div class="ttname"><a href="PowerTypes_8h.html#structRuntimeConfig">RuntimeConfig</a></div><div class="ttdoc">Configuracion runtime aplicada por la caja de potencia.</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00031">PowerTypes.h:31</a></div></div>
+<div class="ttc" id="aclassPowerStorage_html"><div class="ttname"><a href="classPowerStorage.html">PowerStorage</a></div><div class="ttdoc">Gestiona carga y guardado selectivo en NVS (power-slot).</div><div class="ttdef"><b>Definition</b> <a href="PowerStorage_8h_source.html#l00019">PowerStorage.h:19</a></div></div>
+<div class="ttc" id="aclassPowerStorage_html_a01e5f4f6c89823e71b5a4557c86f748a"><div class="ttname"><a href="classPowerStorage.html#a01e5f4f6c89823e71b5a4557c86f748a">PowerStorage::load</a></div><div class="ttdeci">void load(RuntimeConfig &amp;cfgOut)</div><div class="ttdoc">Carga configuracion persistida en runtime.</div><div class="ttdef"><b>Definition</b> <a href="PowerStorage_8cpp_source.html#l00019">PowerStorage.cpp:19</a></div></div>
+<div class="ttc" id="aclassPowerStorage_html_a2cc5222697f9bde217c01feb416ef26b"><div class="ttname"><a href="classPowerStorage.html#a2cc5222697f9bde217c01feb416ef26b">PowerStorage::_prefs</a></div><div class="ttdeci">Preferences _prefs</div><div class="ttdef"><b>Definition</b> <a href="PowerStorage_8h_source.html#l00044">PowerStorage.h:44</a></div></div>
+<div class="ttc" id="aclassPowerStorage_html_a42422babebab22c5717cf806f1a7af33"><div class="ttname"><a href="classPowerStorage.html#a42422babebab22c5717cf806f1a7af33">PowerStorage::_stored</a></div><div class="ttdeci">RuntimeConfig _stored</div><div class="ttdef"><b>Definition</b> <a href="PowerStorage_8h_source.html#l00045">PowerStorage.h:45</a></div></div>
+<div class="ttc" id="aclassPowerStorage_html_a89908d85f1a012cb58016f27912da1c3"><div class="ttname"><a href="classPowerStorage.html#a89908d85f1a012cb58016f27912da1c3">PowerStorage::begin</a></div><div class="ttdeci">void begin()</div><div class="ttdoc">Abre el namespace de NVS.</div><div class="ttdef"><b>Definition</b> <a href="PowerStorage_8cpp_source.html#l00015">PowerStorage.cpp:15</a></div></div>
+<div class="ttc" id="aclassPowerStorage_html_ab1474d41c166cad03a8a198a82fc4c0f"><div class="ttname"><a href="classPowerStorage.html#ab1474d41c166cad03a8a198a82fc4c0f">PowerStorage::PowerStorage</a></div><div class="ttdeci">PowerStorage()</div><div class="ttdoc">Construye el contenedor de almacenamiento.</div><div class="ttdef"><b>Definition</b> <a href="PowerStorage_8cpp_source.html#l00010">PowerStorage.cpp:10</a></div></div>
+<div class="ttc" id="aclassPowerStorage_html_ad21ea7a1c009c55557f089553ba9484b"><div class="ttname"><a href="classPowerStorage.html#ad21ea7a1c009c55557f089553ba9484b">PowerStorage::_hasStored</a></div><div class="ttdeci">bool _hasStored</div><div class="ttdef"><b>Definition</b> <a href="PowerStorage_8h_source.html#l00046">PowerStorage.h:46</a></div></div>
+<div class="ttc" id="aclassPowerStorage_html_ae2c4a444c84738d70b497bf846e7bc31"><div class="ttname"><a href="classPowerStorage.html#ae2c4a444c84738d70b497bf846e7bc31">PowerStorage::saveIfChanged</a></div><div class="ttdeci">void saveIfChanged(const RuntimeConfig &amp;cfg)</div><div class="ttdoc">Guarda en NVS solo los campos que hayan cambiado.</div><div class="ttdef"><b>Definition</b> <a href="PowerStorage_8cpp_source.html#l00039">PowerStorage.cpp:39</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="dir_1a7221172842e608fb9ea3ccaa9af247.html">Power</a></li><li class="navelem"><a class="el" href="PowerStorage_8h.html">PowerStorage.h</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

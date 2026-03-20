@@ -1,0 +1,5 @@
+<map id="PowerStorage::PowerStorage" name="PowerStorage::PowerStorage">
+<area shape="rect" id="Node000001" title="Construye el contenedor de almacenamiento." alt="" coords="5,5,216,31"/>
+<area shape="rect" id="Node000002" href="$PowerTypes_8h.html#ab591ad1a1066c1a734e1236d3645a1e7" title="Carga valores por defecto en una configuracion runtime." alt="" coords="264,5,440,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="216,15,250,15,250,21,216,21"/>
+</map>

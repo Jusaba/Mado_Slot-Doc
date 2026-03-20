@@ -1,0 +1,19 @@
+<map id="PowerRS485.cpp" name="PowerRS485.cpp">
+<area shape="rect" id="Node000001" title="Implementacion del parser RX de tramas RS&#45;485 de potencia." alt="" coords="315,5,445,31"/>
+<area shape="rect" id="Node000002" href="$PowerRS485_8h.html" title="Recepcion y parseo de tramas RS&#45;485 en la caja de potencia." alt="" coords="185,79,300,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="359,33,279,75,276,70,357,28"/>
+<area shape="rect" id="Node000005" href="$PowerConfig_8h.html" title="Constantes de pines, protocolo y control para la caja de potencia." alt="" coords="323,152,437,177"/>
+<area shape="poly" id="edge8_Node000001_Node000005" title=" " alt="" coords="383,31,383,138,377,138,377,31"/>
+<area shape="rect" id="Node000007" href="$Power_2Debug_8h.html" title=" " alt="" coords="427,79,503,104"/>
+<area shape="poly" id="edge9_Node000001_Node000007" title=" " alt="" coords="396,29,443,68,439,72,392,33"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="269,225,353,251"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="186,98,118,104,53,118,28,129,13,142,9,157,18,176,33,188,56,198,118,214,189,225,255,231,254,236,189,230,117,220,54,203,30,192,14,179,3,157,8,139,25,124,51,113,117,99,185,92"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="29,152,163,177"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="220,106,133,148,131,144,218,102"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="266,102,347,143,344,148,264,106"/>
+<area shape="rect" id="Node000006" href="$PowerTypes_8h.html" title="Tipos y utilidades compartidas del firmware de potencia." alt="" coords="187,152,298,177"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="245,104,245,138,240,138,240,104"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="371,180,333,217,330,214,367,176"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="256,176,292,213,288,217,252,180"/>
+<area shape="poly" id="edge10_Node000007_Node000003" title=" " alt="" coords="469,105,467,140,462,160,452,179,433,197,412,211,367,229,365,224,410,206,430,193,447,176,457,158,462,139,464,104"/>
+</map>

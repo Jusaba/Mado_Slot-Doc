@@ -1,0 +1,17 @@
+<map id="PowerMotor.cpp" name="PowerMotor.cpp">
+<area shape="rect" id="Node000001" title="Implementacion de control de PWM, freno, startup y rele." alt="" coords="120,5,247,31"/>
+<area shape="rect" id="Node000002" href="$PowerMotor_8h.html" title="Logica de control de PWM, freno, arranque y rele de potencia." alt="" coords="23,79,134,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="168,33,108,73,105,69,165,28"/>
+<area shape="rect" id="Node000005" href="$PowerConfig_8h.html" title="Constantes de pines, protocolo y control para la caja de potencia." alt="" coords="158,152,273,177"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="189,31,213,138,207,139,184,32"/>
+<area shape="rect" id="Node000006" href="$PowerLedcCompat_8h.html" title="Capa de compatibilidad LEDC para cores ESP32 2.x y 3.x." alt="" coords="221,79,376,104"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="203,28,269,69,267,74,201,33"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="104,225,188,251"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="59,106,38,120,19,138,9,157,9,166,12,176,28,194,48,207,92,225,90,230,45,212,24,198,8,179,3,167,4,156,15,135,35,116,56,102"/>
+<area shape="rect" id="Node000004" href="$PowerTypes_8h.html" title="Tipos y utilidades compartidas del firmware de potencia." alt="" coords="23,152,134,177"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="81,104,81,138,76,138,76,104"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="91,176,128,213,124,217,88,180"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="206,180,169,217,165,214,202,176"/>
+<area shape="poly" id="edge8_Node000006_Node000003" title=" " alt="" coords="302,104,302,140,297,160,287,179,269,197,248,211,203,229,201,224,245,206,266,193,283,176,292,158,296,139,297,104"/>
+<area shape="poly" id="edge9_Node000006_Node000005" title=" " alt="" coords="287,106,241,145,238,141,283,102"/>
+</map>

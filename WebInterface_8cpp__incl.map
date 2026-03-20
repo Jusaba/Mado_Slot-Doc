@@ -1,0 +1,30 @@
+<map id="WebInterface.cpp" name="WebInterface.cpp">
+<area shape="rect" id="Node000001" title="Implementacion del servidor HTTP y UI embebida del mando." alt="" coords="331,5,466,31"/>
+<area shape="rect" id="Node000002" href="$WebInterface_8h.html" title="Interfaz web embebida para configuracion del mando." alt="" coords="269,79,389,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="389,33,351,71,348,67,385,29"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="414,79,524,104"/>
+<area shape="poly" id="edge17_Node000001_Node000014" title=" " alt="" coords="412,29,450,67,446,71,408,33"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="75,299,159,324"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="269,98,200,104,124,114,59,130,35,141,19,154,10,171,9,189,14,207,25,226,57,261,91,289,87,293,53,264,21,229,10,209,4,189,5,169,15,150,32,137,57,125,123,109,199,98,268,93"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="456,152,519,177"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="355,102,450,144,448,149,353,106"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="543,152,646,177"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="372,101,539,146,537,151,371,107"/>
+<area shape="rect" id="Node000006" href="$Configuracion_8h.html" title="Constantes globales de hardware, protocolo y defaults del mando." alt="" coords="105,225,228,251"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="310,106,278,127,243,154,211,185,185,216,181,213,207,182,239,150,275,123,308,102"/>
+<area shape="rect" id="Node000008" href="$Debug_8h.html" title=" " alt="" coords="303,225,379,251"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="335,104,345,152,346,211,340,212,340,152,330,105"/>
+<area shape="rect" id="Node000009" href="$CurvaAceleracion_8h.html" title="Definicion de curvas de aceleracion para mapear entrada de gatillo." alt="" coords="30,152,178,177"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="293,107,154,150,152,145,292,101"/>
+<area shape="rect" id="Node000010" href="$Gatillo_8h.html" title="Gestion del sensor AS5600 y conversion a valor de gatillo 0..255." alt="" coords="253,152,330,177"/>
+<area shape="poly" id="edge11_Node000002_Node000010" title=" " alt="" coords="325,106,306,141,302,139,320,103"/>
+<area shape="rect" id="Node000012" href="$Storage_8h.html" title="Acceso a NVS para configuracion y calibracion del mando." alt="" coords="403,225,487,251"/>
+<area shape="poly" id="edge16_Node000002_Node000012" title=" " alt="" coords="340,103,429,213,425,216,336,106"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="160,253,135,289,130,286,156,249"/>
+<area shape="poly" id="edge9_Node000009_Node000003" title=" " alt="" coords="102,178,95,211,96,250,107,286,102,287,90,251,90,210,97,177"/>
+<area shape="poly" id="edge10_Node000009_Node000006" title=" " alt="" coords="116,176,149,213,145,217,112,179"/>
+<area shape="poly" id="edge12_Node000010_Node000003" title=" " alt="" coords="289,179,271,214,241,253,205,278,167,296,165,291,203,273,238,249,267,212,284,177"/>
+<area shape="poly" id="edge13_Node000010_Node000006" title=" " alt="" coords="273,180,200,221,197,216,270,175"/>
+<area shape="poly" id="edge14_Node000010_Node000008" title=" " alt="" coords="302,176,327,213,323,216,298,179"/>
+<area shape="poly" id="edge15_Node000010_Node000012" title=" " alt="" coords="317,175,409,217,406,222,315,180"/>
+</map>

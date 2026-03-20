@@ -1,0 +1,5 @@
+<map id="WebInterface::_sendError" name="WebInterface::_sendError">
+<area shape="rect" id="Node000001" title="Envia respuesta de error estandar." alt="" coords="5,5,191,31"/>
+<area shape="rect" id="Node000002" href="$classWebInterface.html#a8e95fc54acad78fb662047e3d58dd465" title="Envia una respuesta JSON generica." alt="" coords="239,5,420,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="191,15,225,15,225,21,191,21"/>
+</map>

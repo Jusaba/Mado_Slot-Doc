@@ -1,0 +1,198 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>MandoSlot: Archivo de código fuente PowerMotor.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">MandoSlot<span id="projectnumber">&#160;0.1.0</span>
+   </div>
+   <div id="projectbrief">Firmware mando y caja de potencia para slot</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Buscar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('PowerMotor_8h_source.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">PowerMotor.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="PowerMotor_8h.html">Ir a la documentación de este archivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#ifndef POWER_MOTOR_H</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#define POWER_MOTOR_H</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;Arduino.h&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &quot;<a class="code" href="PowerTypes_8h.html">PowerTypes.h</a>&quot;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
+<div class="foldopen" id="foldopen00018" data-start="{" data-end="};">
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="classPowerMotor.html">   18</a></span><span class="keyword">class </span><a class="code hl_class" href="classPowerMotor.html">PowerMotor</a> {</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <a class="code hl_function" href="classPowerMotor.html#acc1f25080d61c4c8b44abbc9c3822455">PowerMotor</a>();</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classPowerMotor.html#aaaf8970f2fe94ffaeee25832be3e6655">begin</a>();</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classPowerMotor.html#a0a24e193aeba017ec9ed5e3fd7abcaf5">update</a>(uint8_t throttle, <span class="keyword">const</span> <a class="code hl_struct" href="PowerTypes_8h.html#structRuntimeConfig">RuntimeConfig</a>&amp; cfg, <span class="keywordtype">bool</span> linkAlive);</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    uint8_t <a class="code hl_function" href="classPowerMotor.html#a45aaa79ab0e2a54941c130bd9d37ecc4">getPwmAccel</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    uint8_t <a class="code hl_function" href="classPowerMotor.html#aca616be71c0d0ee52411f904c5264d43">getPwmBrake</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classPowerMotor.html#a6c2eaeaf698f243cd1d6379d21a6e503">isRelayOn</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span> </div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classPowerMotor.html#ab04f2458498d7208390ccdc36351f2c2">_isFlatStartup</a>(<span class="keyword">const</span> <a class="code hl_struct" href="PowerTypes_8h.html#structStartupConfig">StartupConfig</a>&amp; startup) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span> </div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    uint8_t <a class="code hl_function" href="classPowerMotor.html#a4333b4c408640bdba84740f344ade5df">_pctToPwm</a>(uint8_t pct) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span> </div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classPowerMotor.html#a68f8b70aba51a18b7a1f4f7d9fc7dc99">_startStartup</a>(<span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> nowMs);</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span> </div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classPowerMotor.html#a843fd961bf6f09e5e8b20a1500146cc1">_stopStartup</a>();</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span> </div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    uint8_t <a class="code hl_function" href="classPowerMotor.html#ab60f04df9aa181fc0900d46396347301">_computeStartupAccel</a>(uint8_t throttle, <span class="keyword">const</span> <a class="code hl_struct" href="PowerTypes_8h.html#structStartupConfig">StartupConfig</a>&amp; startup, <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> nowMs);</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span> </div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classPowerMotor.html#a95ba8b0aec165dd50211f80d8083c0b6">_updateRelayRequest</a>(uint8_t throttle);</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span> </div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classPowerMotor.html#a982aac0886d42230646e26bf1b6f4d21">_setRelay</a>(<span class="keywordtype">bool</span> enabled);</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span> </div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classPowerMotor.html#a603323cac65b3393daeb77659d8d07d7">_startAutoBrake</a>(uint8_t delta, uint8_t brakeIntensity, <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> nowMs);</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span> </div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classPowerMotor.html#a36f56fcf4401111592172e8f74cfddb6">_applyOutputs</a>(uint8_t accel, uint8_t brake);</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span> </div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno"><a class="line" href="classPowerMotor.html#a93c8ccf47750b4e5aaeeaa844e2fe8ee">  118</a></span>    uint8_t <a class="code hl_variable" href="classPowerMotor.html#a93c8ccf47750b4e5aaeeaa844e2fe8ee">_pwmAccel</a>;</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno"><a class="line" href="classPowerMotor.html#aaaa8a9832efa296a72f13b54c1a40cb3">  119</a></span>    uint8_t <a class="code hl_variable" href="classPowerMotor.html#aaaa8a9832efa296a72f13b54c1a40cb3">_pwmBrake</a>;</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno"><a class="line" href="classPowerMotor.html#a50c34fdf4b4a5c59aab80cda9cd4c5f1">  120</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="classPowerMotor.html#a50c34fdf4b4a5c59aab80cda9cd4c5f1">_relayOn</a>;</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span> </div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno"><a class="line" href="classPowerMotor.html#a6d33b14539906e603752efdaed9c94c5">  122</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="classPowerMotor.html#a6d33b14539906e603752efdaed9c94c5">_hasPrevThrottle</a>;</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno"><a class="line" href="classPowerMotor.html#a2c8d28dbc0efa0db11ef7e45e264e13c">  123</a></span>    uint8_t <a class="code hl_variable" href="classPowerMotor.html#a2c8d28dbc0efa0db11ef7e45e264e13c">_prevThrottle</a>;</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span> </div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno"><a class="line" href="classPowerMotor.html#a9a6e279549906cd9420b27de85186882">  125</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="classPowerMotor.html#a9a6e279549906cd9420b27de85186882">_startupActive</a>;</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno"><a class="line" href="classPowerMotor.html#abd6614657eac1c925409a29ff253328f">  126</a></span>    <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <a class="code hl_variable" href="classPowerMotor.html#abd6614657eac1c925409a29ff253328f">_startupStartMs</a>;</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span> </div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno"><a class="line" href="classPowerMotor.html#a5037d28bc416af587e849c92e0350db2">  128</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="classPowerMotor.html#a5037d28bc416af587e849c92e0350db2">_autoBrakeActive</a>;</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno"><a class="line" href="classPowerMotor.html#a26f06495fe2ec984f688bc7e19a89b27">  129</a></span>    uint8_t <a class="code hl_variable" href="classPowerMotor.html#a26f06495fe2ec984f688bc7e19a89b27">_autoBrakePwm</a>;</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno"><a class="line" href="classPowerMotor.html#a52395666794a3ada850af147d822fc06">  130</a></span>    <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <a class="code hl_variable" href="classPowerMotor.html#a52395666794a3ada850af147d822fc06">_autoBrakeUntilMs</a>;</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>};</div>
+</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span> </div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span><span class="preprocessor">#endif  </span><span class="comment">// POWER_MOTOR_H</span></div>
+<div class="ttc" id="aPowerTypes_8h_html"><div class="ttname"><a href="PowerTypes_8h.html">PowerTypes.h</a></div><div class="ttdoc">Tipos y utilidades compartidas del firmware de potencia.</div></div>
+<div class="ttc" id="aPowerTypes_8h_html_structRuntimeConfig"><div class="ttname"><a href="PowerTypes_8h.html#structRuntimeConfig">RuntimeConfig</a></div><div class="ttdoc">Configuracion runtime aplicada por la caja de potencia.</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00031">PowerTypes.h:31</a></div></div>
+<div class="ttc" id="aPowerTypes_8h_html_structStartupConfig"><div class="ttname"><a href="PowerTypes_8h.html#structStartupConfig">StartupConfig</a></div><div class="ttdoc">Parametros de arranque recibidos por trama A4.</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00017">PowerTypes.h:17</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html"><div class="ttname"><a href="classPowerMotor.html">PowerMotor</a></div><div class="ttdoc">Ejecuta la estrategia de salida en tiempo real.</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8h_source.html#l00018">PowerMotor.h:18</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_a0a24e193aeba017ec9ed5e3fd7abcaf5"><div class="ttname"><a href="classPowerMotor.html#a0a24e193aeba017ec9ed5e3fd7abcaf5">PowerMotor::update</a></div><div class="ttdeci">void update(uint8_t throttle, const RuntimeConfig &amp;cfg, bool linkAlive)</div><div class="ttdoc">Actualiza salidas de potencia segun gatillo, config y enlace.</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8cpp_source.html#l00190">PowerMotor.cpp:190</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_a26f06495fe2ec984f688bc7e19a89b27"><div class="ttname"><a href="classPowerMotor.html#a26f06495fe2ec984f688bc7e19a89b27">PowerMotor::_autoBrakePwm</a></div><div class="ttdeci">uint8_t _autoBrakePwm</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8h_source.html#l00129">PowerMotor.h:129</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_a2c8d28dbc0efa0db11ef7e45e264e13c"><div class="ttname"><a href="classPowerMotor.html#a2c8d28dbc0efa0db11ef7e45e264e13c">PowerMotor::_prevThrottle</a></div><div class="ttdeci">uint8_t _prevThrottle</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8h_source.html#l00123">PowerMotor.h:123</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_a36f56fcf4401111592172e8f74cfddb6"><div class="ttname"><a href="classPowerMotor.html#a36f56fcf4401111592172e8f74cfddb6">PowerMotor::_applyOutputs</a></div><div class="ttdeci">void _applyOutputs(uint8_t accel, uint8_t brake)</div><div class="ttdoc">Aplica salidas PWM con anti shoot-through y dead-time.</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8cpp_source.html#l00161">PowerMotor.cpp:161</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_a4333b4c408640bdba84740f344ade5df"><div class="ttname"><a href="classPowerMotor.html#a4333b4c408640bdba84740f344ade5df">PowerMotor::_pctToPwm</a></div><div class="ttdeci">uint8_t _pctToPwm(uint8_t pct) const</div><div class="ttdoc">Convierte porcentaje 0..100 a duty PWM 0..255.</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8cpp_source.html#l00035">PowerMotor.cpp:35</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_a45aaa79ab0e2a54941c130bd9d37ecc4"><div class="ttname"><a href="classPowerMotor.html#a45aaa79ab0e2a54941c130bd9d37ecc4">PowerMotor::getPwmAccel</a></div><div class="ttdeci">uint8_t getPwmAccel() const</div><div class="ttdoc">Obtiene PWM actual de aceleracion.</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8cpp_source.html#l00274">PowerMotor.cpp:274</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_a5037d28bc416af587e849c92e0350db2"><div class="ttname"><a href="classPowerMotor.html#a5037d28bc416af587e849c92e0350db2">PowerMotor::_autoBrakeActive</a></div><div class="ttdeci">bool _autoBrakeActive</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8h_source.html#l00128">PowerMotor.h:128</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_a50c34fdf4b4a5c59aab80cda9cd4c5f1"><div class="ttname"><a href="classPowerMotor.html#a50c34fdf4b4a5c59aab80cda9cd4c5f1">PowerMotor::_relayOn</a></div><div class="ttdeci">bool _relayOn</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8h_source.html#l00120">PowerMotor.h:120</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_a52395666794a3ada850af147d822fc06"><div class="ttname"><a href="classPowerMotor.html#a52395666794a3ada850af147d822fc06">PowerMotor::_autoBrakeUntilMs</a></div><div class="ttdeci">unsigned long _autoBrakeUntilMs</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8h_source.html#l00130">PowerMotor.h:130</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_a603323cac65b3393daeb77659d8d07d7"><div class="ttname"><a href="classPowerMotor.html#a603323cac65b3393daeb77659d8d07d7">PowerMotor::_startAutoBrake</a></div><div class="ttdeci">void _startAutoBrake(uint8_t delta, uint8_t brakeIntensity, unsigned long nowMs)</div><div class="ttdoc">Lanza pulso de freno automatico proporcional a delta.</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8cpp_source.html#l00130">PowerMotor.cpp:130</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_a68f8b70aba51a18b7a1f4f7d9fc7dc99"><div class="ttname"><a href="classPowerMotor.html#a68f8b70aba51a18b7a1f4f7d9fc7dc99">PowerMotor::_startStartup</a></div><div class="ttdeci">void _startStartup(unsigned long nowMs)</div><div class="ttdoc">Activa secuencia de arranque K/H/R.</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8cpp_source.html#l00042">PowerMotor.cpp:42</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_a6c2eaeaf698f243cd1d6379d21a6e503"><div class="ttname"><a href="classPowerMotor.html#a6c2eaeaf698f243cd1d6379d21a6e503">PowerMotor::isRelayOn</a></div><div class="ttdeci">bool isRelayOn() const</div><div class="ttdoc">Indica estado actual del rele principal.</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8cpp_source.html#l00282">PowerMotor.cpp:282</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_a6d33b14539906e603752efdaed9c94c5"><div class="ttname"><a href="classPowerMotor.html#a6d33b14539906e603752efdaed9c94c5">PowerMotor::_hasPrevThrottle</a></div><div class="ttdeci">bool _hasPrevThrottle</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8h_source.html#l00122">PowerMotor.h:122</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_a843fd961bf6f09e5e8b20a1500146cc1"><div class="ttname"><a href="classPowerMotor.html#a843fd961bf6f09e5e8b20a1500146cc1">PowerMotor::_stopStartup</a></div><div class="ttdeci">void _stopStartup()</div><div class="ttdoc">Cancela secuencia de arranque activa.</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8cpp_source.html#l00047">PowerMotor.cpp:47</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_a93c8ccf47750b4e5aaeeaa844e2fe8ee"><div class="ttname"><a href="classPowerMotor.html#a93c8ccf47750b4e5aaeeaa844e2fe8ee">PowerMotor::_pwmAccel</a></div><div class="ttdeci">uint8_t _pwmAccel</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8h_source.html#l00118">PowerMotor.h:118</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_a95ba8b0aec165dd50211f80d8083c0b6"><div class="ttname"><a href="classPowerMotor.html#a95ba8b0aec165dd50211f80d8083c0b6">PowerMotor::_updateRelayRequest</a></div><div class="ttdeci">void _updateRelayRequest(uint8_t throttle)</div><div class="ttdoc">Actualiza solicitud de rele con histeresis.</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8cpp_source.html#l00114">PowerMotor.cpp:114</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_a982aac0886d42230646e26bf1b6f4d21"><div class="ttname"><a href="classPowerMotor.html#a982aac0886d42230646e26bf1b6f4d21">PowerMotor::_setRelay</a></div><div class="ttdeci">void _setRelay(bool enabled)</div><div class="ttdoc">Conmuta salida digital de rele principal.</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8cpp_source.html#l00122">PowerMotor.cpp:122</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_a9a6e279549906cd9420b27de85186882"><div class="ttname"><a href="classPowerMotor.html#a9a6e279549906cd9420b27de85186882">PowerMotor::_startupActive</a></div><div class="ttdeci">bool _startupActive</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8h_source.html#l00125">PowerMotor.h:125</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_aaaa8a9832efa296a72f13b54c1a40cb3"><div class="ttname"><a href="classPowerMotor.html#aaaa8a9832efa296a72f13b54c1a40cb3">PowerMotor::_pwmBrake</a></div><div class="ttdeci">uint8_t _pwmBrake</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8h_source.html#l00119">PowerMotor.h:119</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_aaaf8970f2fe94ffaeee25832be3e6655"><div class="ttname"><a href="classPowerMotor.html#aaaf8970f2fe94ffaeee25832be3e6655">PowerMotor::begin</a></div><div class="ttdeci">void begin()</div><div class="ttdoc">Inicializa canales PWM y pines de salida.</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8cpp_source.html#l00101">PowerMotor.cpp:101</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_ab04f2458498d7208390ccdc36351f2c2"><div class="ttname"><a href="classPowerMotor.html#ab04f2458498d7208390ccdc36351f2c2">PowerMotor::_isFlatStartup</a></div><div class="ttdeci">bool _isFlatStartup(const StartupConfig &amp;startup) const</div><div class="ttdoc">Detecta si el perfil de arranque es plano (sin estrategia).</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8cpp_source.html#l00026">PowerMotor.cpp:26</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_ab60f04df9aa181fc0900d46396347301"><div class="ttname"><a href="classPowerMotor.html#ab60f04df9aa181fc0900d46396347301">PowerMotor::_computeStartupAccel</a></div><div class="ttdeci">uint8_t _computeStartupAccel(uint8_t throttle, const StartupConfig &amp;startup, unsigned long nowMs)</div><div class="ttdoc">Calcula duty de aceleracion durante startup.</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8cpp_source.html#l00052">PowerMotor.cpp:52</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_abd6614657eac1c925409a29ff253328f"><div class="ttname"><a href="classPowerMotor.html#abd6614657eac1c925409a29ff253328f">PowerMotor::_startupStartMs</a></div><div class="ttdeci">unsigned long _startupStartMs</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8h_source.html#l00126">PowerMotor.h:126</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_aca616be71c0d0ee52411f904c5264d43"><div class="ttname"><a href="classPowerMotor.html#aca616be71c0d0ee52411f904c5264d43">PowerMotor::getPwmBrake</a></div><div class="ttdeci">uint8_t getPwmBrake() const</div><div class="ttdoc">Obtiene PWM actual de freno.</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8cpp_source.html#l00278">PowerMotor.cpp:278</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_acc1f25080d61c4c8b44abbc9c3822455"><div class="ttname"><a href="classPowerMotor.html#acc1f25080d61c4c8b44abbc9c3822455">PowerMotor::PowerMotor</a></div><div class="ttdeci">PowerMotor()</div><div class="ttdoc">Construye el modulo de control de salidas.</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8cpp_source.html#l00013">PowerMotor.cpp:13</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="dir_1a7221172842e608fb9ea3ccaa9af247.html">Power</a></li><li class="navelem"><a class="el" href="PowerMotor_8h.html">PowerMotor.h</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

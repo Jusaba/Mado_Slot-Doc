@@ -1,0 +1,12 @@
+<map id="Gatillo::getPorcentaje" name="Gatillo::getPorcentaje">
+<area shape="rect" id="Node000001" title=" " alt="" coords="736,46,899,71"/>
+<area shape="rect" id="Node000002" href="$classMandoController.html#a122969971fef162f8335d24d4658254e" title="Emite telemetria de depuracion por serie." alt="" coords="243,5,430,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="722,55,430,34,430,29,722,49"/>
+<area shape="rect" id="Node000004" href="$classDiagnostico.html#aa853845f92b66d20a27016903f74e58d" title="Muestra estado actual de calibracion." alt="" coords="485,67,688,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="722,73,688,77,688,72,722,68"/>
+<area shape="rect" id="Node000003" href="$classMandoController.html#a1e51330a10f8f6bb7767149da13b98f0" title="Ejecuta un ciclo de control del sistema." alt="" coords="5,45,188,70"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="230,42,188,48,188,43,230,37"/>
+<area shape="rect" id="Node000005" href="$classMandoController.html#a725c609e24bb96d04806fc6bb23f56c9" title="Procesa comandos de consola serie." alt="" coords="236,69,437,109"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="471,91,438,91,438,86,471,85"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="222,77,188,72,189,67,223,71"/>
+</map>

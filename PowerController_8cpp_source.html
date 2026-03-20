@@ -1,0 +1,219 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>MandoSlot: Archivo de código fuente PowerController.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">MandoSlot<span id="projectnumber">&#160;0.1.0</span>
+   </div>
+   <div id="projectbrief">Firmware mando y caja de potencia para slot</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Buscar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('PowerController_8cpp_source.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">PowerController.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="PowerController_8cpp.html">Ir a la documentación de este archivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="PowerController_8h.html">PowerController.h</a>&quot;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &quot;<a class="code" href="PowerConfig_8h.html">PowerConfig.h</a>&quot;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &quot;<a class="code" href="Power_2Debug_8h.html">Debug.h</a>&quot;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="foldopen" id="foldopen00013" data-start="{" data-end="}">
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="classPowerController.html#ac0a1946c56eb18c56bd8b129f6ad8c83">   13</a></span><a class="code hl_function" href="classPowerController.html#ac0a1946c56eb18c56bd8b129f6ad8c83">PowerController::PowerController</a>()</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    : _lastLinkAlive(false) {</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    <a class="code hl_function" href="PowerTypes_8h.html#ab591ad1a1066c1a734e1236d3645a1e7">cargarConfigPorDefecto</a>(<a class="code hl_variable" href="classPowerController.html#a94426f92b95c46263c7e026374d164ec">_runtimeCfg</a>);</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>}</div>
+</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="foldopen" id="foldopen00018" data-start="{" data-end="}">
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="classPowerController.html#a0cf956f8c1eee47abd324d647e2fee0a">   18</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classPowerController.html#a0cf956f8c1eee47abd324d647e2fee0a">PowerController::begin</a>() {</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    Serial.begin(115200);</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    delay(100);</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <a class="code hl_variable" href="classPowerController.html#aa8013f28c97157291df5cd0333f2a9a9">_storage</a>.<a class="code hl_function" href="classPowerStorage.html#a89908d85f1a012cb58016f27912da1c3">begin</a>();</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <a class="code hl_variable" href="classPowerController.html#aa8013f28c97157291df5cd0333f2a9a9">_storage</a>.<a class="code hl_function" href="classPowerStorage.html#a01e5f4f6c89823e71b5a4557c86f748a">load</a>(<a class="code hl_variable" href="classPowerController.html#a94426f92b95c46263c7e026374d164ec">_runtimeCfg</a>);</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <a class="code hl_variable" href="classPowerController.html#a4aa7edbc359b9464ed009dea68337c76">_rs485</a>.<a class="code hl_function" href="classPowerRS485.html#aceb72f633e7079c1fffd266526a52e69">begin</a>();</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <a class="code hl_variable" href="classPowerController.html#a0da798a0b1c498adbc2b94a81fa544e7">_motor</a>.<a class="code hl_function" href="classPowerMotor.html#aaaf8970f2fe94ffaeee25832be3e6655">begin</a>();</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <a class="code hl_define" href="Debug_8h.html#ad052354b8345e9791d7c472f4331b989">DBG_SERIAL_PRINTLN</a>(<span class="stringliteral">&quot;\n=== ETAPA POTENCIA SLOT ===&quot;</span>);</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <a class="code hl_define" href="Debug_8h.html#ad052354b8345e9791d7c472f4331b989">DBG_SERIAL_PRINTLN</a>(<span class="stringliteral">&quot;Arquitectura modular: PowerController/RS485/Storage/Motor&quot;</span>);</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <a class="code hl_define" href="Debug_8h.html#ad052354b8345e9791d7c472f4331b989">DBG_SERIAL_PRINTLN</a>(<span class="stringliteral">&quot;RS-485: [A1 gatillo] [A2 freno] [A4 startup]&quot;</span>);</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <a class="code hl_define" href="Debug_8h.html#a1ee3acb6439a6c4976c537ed106a5e1b">DBG_SERIAL_PRINT</a>(<span class="stringliteral">&quot;PWM A/F: &quot;</span>);</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <a class="code hl_define" href="Debug_8h.html#a1ee3acb6439a6c4976c537ed106a5e1b">DBG_SERIAL_PRINT</a>(PowerCfg::PIN_PWMA);</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <a class="code hl_define" href="Debug_8h.html#a1ee3acb6439a6c4976c537ed106a5e1b">DBG_SERIAL_PRINT</a>(<span class="stringliteral">&quot;/&quot;</span>);</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <a class="code hl_define" href="Debug_8h.html#a1ee3acb6439a6c4976c537ed106a5e1b">DBG_SERIAL_PRINT</a>(PowerCfg::PIN_PWMF);</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <a class="code hl_define" href="Debug_8h.html#a1ee3acb6439a6c4976c537ed106a5e1b">DBG_SERIAL_PRINT</a>(<span class="stringliteral">&quot; @&quot;</span>);</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <a class="code hl_define" href="Debug_8h.html#a1ee3acb6439a6c4976c537ed106a5e1b">DBG_SERIAL_PRINT</a>(<a class="code hl_variable" href="namespacePowerCfg.html#adf70583ba6810b342ff4e5195f10df80">PowerCfg::PWM_FREQ</a>);</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <a class="code hl_define" href="Debug_8h.html#ad052354b8345e9791d7c472f4331b989">DBG_SERIAL_PRINTLN</a>(<span class="stringliteral">&quot;Hz&quot;</span>);</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <a class="code hl_define" href="Debug_8h.html#a1ee3acb6439a6c4976c537ed106a5e1b">DBG_SERIAL_PRINT</a>(<span class="stringliteral">&quot;Rele MD: GPIO&quot;</span>);</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <a class="code hl_define" href="Debug_8h.html#ad052354b8345e9791d7c472f4331b989">DBG_SERIAL_PRINTLN</a>(PowerCfg::PIN_MD);</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <a class="code hl_define" href="Debug_8h.html#a1ee3acb6439a6c4976c537ed106a5e1b">DBG_SERIAL_PRINT</a>(<span class="stringliteral">&quot;Cfg local: freno=&quot;</span>);</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <a class="code hl_define" href="Debug_8h.html#a1ee3acb6439a6c4976c537ed106a5e1b">DBG_SERIAL_PRINT</a>(<a class="code hl_variable" href="classPowerController.html#a94426f92b95c46263c7e026374d164ec">_runtimeCfg</a>.<a class="code hl_variable" href="PowerTypes_8h.html#a1bbaf9e30173701da01ee5bb15c13a89">brakeIntensity</a>);</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <a class="code hl_define" href="Debug_8h.html#a1ee3acb6439a6c4976c537ed106a5e1b">DBG_SERIAL_PRINT</a>(<span class="stringliteral">&quot; auto=&quot;</span>);</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <a class="code hl_define" href="Debug_8h.html#a1ee3acb6439a6c4976c537ed106a5e1b">DBG_SERIAL_PRINT</a>(<a class="code hl_variable" href="classPowerController.html#a94426f92b95c46263c7e026374d164ec">_runtimeCfg</a>.<a class="code hl_variable" href="PowerTypes_8h.html#ad1471b1dad10925012b2a4597becf7de">brakeAuto</a>);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <a class="code hl_define" href="Debug_8h.html#a1ee3acb6439a6c4976c537ed106a5e1b">DBG_SERIAL_PRINT</a>(<span class="stringliteral">&quot; startup=&quot;</span>);</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <a class="code hl_define" href="Debug_8h.html#ad052354b8345e9791d7c472f4331b989">DBG_SERIAL_PRINTLN</a>(<a class="code hl_variable" href="classPowerController.html#a94426f92b95c46263c7e026374d164ec">_runtimeCfg</a>.<a class="code hl_variable" href="PowerTypes_8h.html#a98b0f3ce44c961dc5285eff177fe1867">startup</a>.<a class="code hl_variable" href="PowerTypes_8h.html#aab9a4814d568a9d8fa78663f6dd4661a">profileId</a>);</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>}</div>
+</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
+<div class="foldopen" id="foldopen00049" data-start="{" data-end="}">
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="classPowerController.html#a5a6f64cd7f309e8ed9fa4bce6e44bc06">   49</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classPowerController.html#a5a6f64cd7f309e8ed9fa4bce6e44bc06">PowerController::update</a>() {</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    <span class="keywordtype">bool</span> cfgChanged = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <a class="code hl_variable" href="classPowerController.html#a4aa7edbc359b9464ed009dea68337c76">_rs485</a>.<a class="code hl_function" href="classPowerRS485.html#abce412b827e215107d9692a6322853ba">update</a>(<a class="code hl_variable" href="classPowerController.html#a94426f92b95c46263c7e026374d164ec">_runtimeCfg</a>, cfgChanged);</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <span class="keywordflow">if</span> (cfgChanged) {</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>        <a class="code hl_variable" href="classPowerController.html#aa8013f28c97157291df5cd0333f2a9a9">_storage</a>.<a class="code hl_function" href="classPowerStorage.html#ae2c4a444c84738d70b497bf846e7bc31">saveIfChanged</a>(<a class="code hl_variable" href="classPowerController.html#a94426f92b95c46263c7e026374d164ec">_runtimeCfg</a>);</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    }</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="keyword">const</span> <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> nowMs = millis();</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <span class="keyword">const</span> <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> lastFrameMs = <a class="code hl_variable" href="classPowerController.html#a4aa7edbc359b9464ed009dea68337c76">_rs485</a>.<a class="code hl_function" href="classPowerRS485.html#ab33554d26df61a33f7702b033ff69a6e">getLastFrameMs</a>();</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <span class="keyword">const</span> <span class="keywordtype">bool</span> linkAlive = (lastFrameMs &gt; 0) &amp;&amp; ((nowMs - lastFrameMs) &lt;= <a class="code hl_variable" href="namespacePowerCfg.html#a357a08d6bd89abb330f51ecddd598075">PowerCfg::RS485_TIMEOUT_MS</a>);</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span> </div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keywordflow">if</span> (linkAlive != <a class="code hl_variable" href="classPowerController.html#aac6f2ab34d83168a023ea422f0ecbe6d">_lastLinkAlive</a>) {</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>        <a class="code hl_define" href="Debug_8h.html#a1ee3acb6439a6c4976c537ed106a5e1b">DBG_SERIAL_PRINT</a>(<span class="stringliteral">&quot;[LINK] &quot;</span>);</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>        <a class="code hl_define" href="Debug_8h.html#ad052354b8345e9791d7c472f4331b989">DBG_SERIAL_PRINTLN</a>(linkAlive ? <span class="stringliteral">&quot;UP&quot;</span> : <span class="stringliteral">&quot;DOWN&quot;</span>);</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>        <a class="code hl_variable" href="classPowerController.html#aac6f2ab34d83168a023ea422f0ecbe6d">_lastLinkAlive</a> = linkAlive;</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    }</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span> </div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    <a class="code hl_variable" href="classPowerController.html#a0da798a0b1c498adbc2b94a81fa544e7">_motor</a>.<a class="code hl_function" href="classPowerMotor.html#a0a24e193aeba017ec9ed5e3fd7abcaf5">update</a>(<a class="code hl_variable" href="classPowerController.html#a4aa7edbc359b9464ed009dea68337c76">_rs485</a>.<a class="code hl_function" href="classPowerRS485.html#ac6ff31258136e6757062076d4b8d38ac">getThrottle</a>(), <a class="code hl_variable" href="classPowerController.html#a94426f92b95c46263c7e026374d164ec">_runtimeCfg</a>, linkAlive);</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    <a class="code hl_variable" href="classPowerController.html#a4aa7edbc359b9464ed009dea68337c76">_rs485</a>.<a class="code hl_function" href="classPowerRS485.html#af9a7e0c7f4dad66f3242feb4395e82ee">printStatsIfDue</a>(</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>        <a class="code hl_variable" href="classPowerController.html#a0da798a0b1c498adbc2b94a81fa544e7">_motor</a>.<a class="code hl_function" href="classPowerMotor.html#a45aaa79ab0e2a54941c130bd9d37ecc4">getPwmAccel</a>(),</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>        <a class="code hl_variable" href="classPowerController.html#a0da798a0b1c498adbc2b94a81fa544e7">_motor</a>.<a class="code hl_function" href="classPowerMotor.html#aca616be71c0d0ee52411f904c5264d43">getPwmBrake</a>(),</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>        <a class="code hl_variable" href="classPowerController.html#a0da798a0b1c498adbc2b94a81fa544e7">_motor</a>.<a class="code hl_function" href="classPowerMotor.html#a6c2eaeaf698f243cd1d6379d21a6e503">isRelayOn</a>(),</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>        linkAlive</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    );</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>}</div>
+</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span> </div>
+<div class="ttc" id="aDebug_8h_html_a1ee3acb6439a6c4976c537ed106a5e1b"><div class="ttname"><a href="Debug_8h.html#a1ee3acb6439a6c4976c537ed106a5e1b">DBG_SERIAL_PRINT</a></div><div class="ttdeci">#define DBG_SERIAL_PRINT(...)</div><div class="ttdef"><b>Definition</b> <a href="Debug_8h_source.html#l00132">Debug.h:132</a></div></div>
+<div class="ttc" id="aDebug_8h_html_ad052354b8345e9791d7c472f4331b989"><div class="ttname"><a href="Debug_8h.html#ad052354b8345e9791d7c472f4331b989">DBG_SERIAL_PRINTLN</a></div><div class="ttdeci">#define DBG_SERIAL_PRINTLN(...)</div><div class="ttdef"><b>Definition</b> <a href="Debug_8h_source.html#l00133">Debug.h:133</a></div></div>
+<div class="ttc" id="aPowerConfig_8h_html"><div class="ttname"><a href="PowerConfig_8h.html">PowerConfig.h</a></div><div class="ttdoc">Constantes de pines, protocolo y control para la caja de potencia.</div></div>
+<div class="ttc" id="aPowerController_8h_html"><div class="ttname"><a href="PowerController_8h.html">PowerController.h</a></div><div class="ttdoc">Orquestador principal del firmware de la caja de potencia.</div></div>
+<div class="ttc" id="aPowerTypes_8h_html_a1bbaf9e30173701da01ee5bb15c13a89"><div class="ttname"><a href="PowerTypes_8h.html#a1bbaf9e30173701da01ee5bb15c13a89">RuntimeConfig::brakeIntensity</a></div><div class="ttdeci">uint8_t brakeIntensity</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00032">PowerTypes.h:32</a></div></div>
+<div class="ttc" id="aPowerTypes_8h_html_a98b0f3ce44c961dc5285eff177fe1867"><div class="ttname"><a href="PowerTypes_8h.html#a98b0f3ce44c961dc5285eff177fe1867">RuntimeConfig::startup</a></div><div class="ttdeci">StartupConfig startup</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00034">PowerTypes.h:34</a></div></div>
+<div class="ttc" id="aPowerTypes_8h_html_aab9a4814d568a9d8fa78663f6dd4661a"><div class="ttname"><a href="PowerTypes_8h.html#aab9a4814d568a9d8fa78663f6dd4661a">StartupConfig::profileId</a></div><div class="ttdeci">uint8_t profileId</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00018">PowerTypes.h:18</a></div></div>
+<div class="ttc" id="aPowerTypes_8h_html_ab591ad1a1066c1a734e1236d3645a1e7"><div class="ttname"><a href="PowerTypes_8h.html#ab591ad1a1066c1a734e1236d3645a1e7">cargarConfigPorDefecto</a></div><div class="ttdeci">void cargarConfigPorDefecto(RuntimeConfig &amp;cfg)</div><div class="ttdoc">Carga valores por defecto en una configuracion runtime.</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00041">PowerTypes.h:41</a></div></div>
+<div class="ttc" id="aPowerTypes_8h_html_ad1471b1dad10925012b2a4597becf7de"><div class="ttname"><a href="PowerTypes_8h.html#ad1471b1dad10925012b2a4597becf7de">RuntimeConfig::brakeAuto</a></div><div class="ttdeci">uint8_t brakeAuto</div><div class="ttdef"><b>Definition</b> <a href="PowerTypes_8h_source.html#l00033">PowerTypes.h:33</a></div></div>
+<div class="ttc" id="aPower_2Debug_8h_html"><div class="ttname"><a href="Power_2Debug_8h.html">Debug.h</a></div></div>
+<div class="ttc" id="aclassPowerController_html_a0cf956f8c1eee47abd324d647e2fee0a"><div class="ttname"><a href="classPowerController.html#a0cf956f8c1eee47abd324d647e2fee0a">PowerController::begin</a></div><div class="ttdeci">void begin()</div><div class="ttdoc">Inicializa serial, NVS, RS-485 y modulo de motor.</div><div class="ttdef"><b>Definition</b> <a href="PowerController_8cpp_source.html#l00018">PowerController.cpp:18</a></div></div>
+<div class="ttc" id="aclassPowerController_html_a0da798a0b1c498adbc2b94a81fa544e7"><div class="ttname"><a href="classPowerController.html#a0da798a0b1c498adbc2b94a81fa544e7">PowerController::_motor</a></div><div class="ttdeci">PowerMotor _motor</div><div class="ttdef"><b>Definition</b> <a href="PowerController_8h_source.html#l00041">PowerController.h:41</a></div></div>
+<div class="ttc" id="aclassPowerController_html_a4aa7edbc359b9464ed009dea68337c76"><div class="ttname"><a href="classPowerController.html#a4aa7edbc359b9464ed009dea68337c76">PowerController::_rs485</a></div><div class="ttdeci">PowerRS485 _rs485</div><div class="ttdef"><b>Definition</b> <a href="PowerController_8h_source.html#l00040">PowerController.h:40</a></div></div>
+<div class="ttc" id="aclassPowerController_html_a5a6f64cd7f309e8ed9fa4bce6e44bc06"><div class="ttname"><a href="classPowerController.html#a5a6f64cd7f309e8ed9fa4bce6e44bc06">PowerController::update</a></div><div class="ttdeci">void update()</div><div class="ttdoc">Ejecuta un ciclo de control de la caja de potencia.</div><div class="ttdef"><b>Definition</b> <a href="PowerController_8cpp_source.html#l00049">PowerController.cpp:49</a></div></div>
+<div class="ttc" id="aclassPowerController_html_a94426f92b95c46263c7e026374d164ec"><div class="ttname"><a href="classPowerController.html#a94426f92b95c46263c7e026374d164ec">PowerController::_runtimeCfg</a></div><div class="ttdeci">RuntimeConfig _runtimeCfg</div><div class="ttdef"><b>Definition</b> <a href="PowerController_8h_source.html#l00043">PowerController.h:43</a></div></div>
+<div class="ttc" id="aclassPowerController_html_aa8013f28c97157291df5cd0333f2a9a9"><div class="ttname"><a href="classPowerController.html#aa8013f28c97157291df5cd0333f2a9a9">PowerController::_storage</a></div><div class="ttdeci">PowerStorage _storage</div><div class="ttdef"><b>Definition</b> <a href="PowerController_8h_source.html#l00039">PowerController.h:39</a></div></div>
+<div class="ttc" id="aclassPowerController_html_aac6f2ab34d83168a023ea422f0ecbe6d"><div class="ttname"><a href="classPowerController.html#aac6f2ab34d83168a023ea422f0ecbe6d">PowerController::_lastLinkAlive</a></div><div class="ttdeci">bool _lastLinkAlive</div><div class="ttdef"><b>Definition</b> <a href="PowerController_8h_source.html#l00044">PowerController.h:44</a></div></div>
+<div class="ttc" id="aclassPowerController_html_ac0a1946c56eb18c56bd8b129f6ad8c83"><div class="ttname"><a href="classPowerController.html#ac0a1946c56eb18c56bd8b129f6ad8c83">PowerController::PowerController</a></div><div class="ttdeci">PowerController()</div><div class="ttdoc">Construye el controlador principal.</div><div class="ttdef"><b>Definition</b> <a href="PowerController_8cpp_source.html#l00013">PowerController.cpp:13</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_a0a24e193aeba017ec9ed5e3fd7abcaf5"><div class="ttname"><a href="classPowerMotor.html#a0a24e193aeba017ec9ed5e3fd7abcaf5">PowerMotor::update</a></div><div class="ttdeci">void update(uint8_t throttle, const RuntimeConfig &amp;cfg, bool linkAlive)</div><div class="ttdoc">Actualiza salidas de potencia segun gatillo, config y enlace.</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8cpp_source.html#l00190">PowerMotor.cpp:190</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_a45aaa79ab0e2a54941c130bd9d37ecc4"><div class="ttname"><a href="classPowerMotor.html#a45aaa79ab0e2a54941c130bd9d37ecc4">PowerMotor::getPwmAccel</a></div><div class="ttdeci">uint8_t getPwmAccel() const</div><div class="ttdoc">Obtiene PWM actual de aceleracion.</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8cpp_source.html#l00274">PowerMotor.cpp:274</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_a6c2eaeaf698f243cd1d6379d21a6e503"><div class="ttname"><a href="classPowerMotor.html#a6c2eaeaf698f243cd1d6379d21a6e503">PowerMotor::isRelayOn</a></div><div class="ttdeci">bool isRelayOn() const</div><div class="ttdoc">Indica estado actual del rele principal.</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8cpp_source.html#l00282">PowerMotor.cpp:282</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_aaaf8970f2fe94ffaeee25832be3e6655"><div class="ttname"><a href="classPowerMotor.html#aaaf8970f2fe94ffaeee25832be3e6655">PowerMotor::begin</a></div><div class="ttdeci">void begin()</div><div class="ttdoc">Inicializa canales PWM y pines de salida.</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8cpp_source.html#l00101">PowerMotor.cpp:101</a></div></div>
+<div class="ttc" id="aclassPowerMotor_html_aca616be71c0d0ee52411f904c5264d43"><div class="ttname"><a href="classPowerMotor.html#aca616be71c0d0ee52411f904c5264d43">PowerMotor::getPwmBrake</a></div><div class="ttdeci">uint8_t getPwmBrake() const</div><div class="ttdoc">Obtiene PWM actual de freno.</div><div class="ttdef"><b>Definition</b> <a href="PowerMotor_8cpp_source.html#l00278">PowerMotor.cpp:278</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_ab33554d26df61a33f7702b033ff69a6e"><div class="ttname"><a href="classPowerRS485.html#ab33554d26df61a33f7702b033ff69a6e">PowerRS485::getLastFrameMs</a></div><div class="ttdeci">unsigned long getLastFrameMs() const</div><div class="ttdoc">Devuelve timestamp del ultimo frame valido.</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8cpp_source.html#l00164">PowerRS485.cpp:164</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_abce412b827e215107d9692a6322853ba"><div class="ttname"><a href="classPowerRS485.html#abce412b827e215107d9692a6322853ba">PowerRS485::update</a></div><div class="ttdeci">void update(RuntimeConfig &amp;runtimeCfg, bool &amp;cfgChanged)</div><div class="ttdoc">Consume bytes del puerto serie y aplica cambios de runtime.</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8cpp_source.html#l00128">PowerRS485.cpp:128</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_ac6ff31258136e6757062076d4b8d38ac"><div class="ttname"><a href="classPowerRS485.html#ac6ff31258136e6757062076d4b8d38ac">PowerRS485::getThrottle</a></div><div class="ttdeci">uint8_t getThrottle() const</div><div class="ttdoc">Obtiene ultimo valor de gatillo recibido.</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8cpp_source.html#l00160">PowerRS485.cpp:160</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_aceb72f633e7079c1fffd266526a52e69"><div class="ttname"><a href="classPowerRS485.html#aceb72f633e7079c1fffd266526a52e69">PowerRS485::begin</a></div><div class="ttdeci">void begin()</div><div class="ttdoc">Inicializa UART para enlace RS-485.</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8cpp_source.html#l00027">PowerRS485.cpp:27</a></div></div>
+<div class="ttc" id="aclassPowerRS485_html_af9a7e0c7f4dad66f3242feb4395e82ee"><div class="ttname"><a href="classPowerRS485.html#af9a7e0c7f4dad66f3242feb4395e82ee">PowerRS485::printStatsIfDue</a></div><div class="ttdeci">void printStatsIfDue(uint8_t pwmA, uint8_t pwmF, bool relayOn, bool linkAlive)</div><div class="ttdoc">Emite telemetria periodica por serie.</div><div class="ttdef"><b>Definition</b> <a href="PowerRS485_8cpp_source.html#l00168">PowerRS485.cpp:168</a></div></div>
+<div class="ttc" id="aclassPowerStorage_html_a01e5f4f6c89823e71b5a4557c86f748a"><div class="ttname"><a href="classPowerStorage.html#a01e5f4f6c89823e71b5a4557c86f748a">PowerStorage::load</a></div><div class="ttdeci">void load(RuntimeConfig &amp;cfgOut)</div><div class="ttdoc">Carga configuracion persistida en runtime.</div><div class="ttdef"><b>Definition</b> <a href="PowerStorage_8cpp_source.html#l00019">PowerStorage.cpp:19</a></div></div>
+<div class="ttc" id="aclassPowerStorage_html_a89908d85f1a012cb58016f27912da1c3"><div class="ttname"><a href="classPowerStorage.html#a89908d85f1a012cb58016f27912da1c3">PowerStorage::begin</a></div><div class="ttdeci">void begin()</div><div class="ttdoc">Abre el namespace de NVS.</div><div class="ttdef"><b>Definition</b> <a href="PowerStorage_8cpp_source.html#l00015">PowerStorage.cpp:15</a></div></div>
+<div class="ttc" id="aclassPowerStorage_html_ae2c4a444c84738d70b497bf846e7bc31"><div class="ttname"><a href="classPowerStorage.html#ae2c4a444c84738d70b497bf846e7bc31">PowerStorage::saveIfChanged</a></div><div class="ttdeci">void saveIfChanged(const RuntimeConfig &amp;cfg)</div><div class="ttdoc">Guarda en NVS solo los campos que hayan cambiado.</div><div class="ttdef"><b>Definition</b> <a href="PowerStorage_8cpp_source.html#l00039">PowerStorage.cpp:39</a></div></div>
+<div class="ttc" id="anamespacePowerCfg_html_a357a08d6bd89abb330f51ecddd598075"><div class="ttname"><a href="namespacePowerCfg.html#a357a08d6bd89abb330f51ecddd598075">PowerCfg::RS485_TIMEOUT_MS</a></div><div class="ttdeci">constexpr uint32_t RS485_TIMEOUT_MS</div><div class="ttdef"><b>Definition</b> <a href="PowerConfig_8h_source.html#l00060">PowerConfig.h:60</a></div></div>
+<div class="ttc" id="anamespacePowerCfg_html_adf70583ba6810b342ff4e5195f10df80"><div class="ttname"><a href="namespacePowerCfg.html#adf70583ba6810b342ff4e5195f10df80">PowerCfg::PWM_FREQ</a></div><div class="ttdeci">constexpr uint32_t PWM_FREQ</div><div class="ttdef"><b>Definition</b> <a href="PowerConfig_8h_source.html#l00073">PowerConfig.h:73</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="dir_1a7221172842e608fb9ea3ccaa9af247.html">Power</a></li><li class="navelem"><a class="el" href="PowerController_8cpp.html">PowerController.cpp</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

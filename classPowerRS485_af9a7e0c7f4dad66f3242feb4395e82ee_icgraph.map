@@ -1,0 +1,5 @@
+<map id="PowerRS485::printStatsIfDue" name="PowerRS485::printStatsIfDue">
+<area shape="rect" id="Node000001" title="Emite telemetria periodica por serie." alt="" coords="232,5,441,31"/>
+<area shape="rect" id="Node000002" href="$classPowerController.html#a5a6f64cd7f309e8ed9fa4bce6e44bc06" title="Ejecuta un ciclo de control de la caja de potencia." alt="" coords="5,5,184,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="218,21,184,21,184,15,218,15"/>
+</map>

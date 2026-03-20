@@ -1,0 +1,7 @@
+<map id="Gatillo::update" name="Gatillo::update">
+<area shape="rect" id="Node000001" title="Actualiza lectura y valor de gatillo normalizado." alt="" coords="5,31,124,56"/>
+<area shape="rect" id="Node000002" href="$classGatillo.html#abbbb60feae8ec94f4330d219bbf4784b" title="Convierte lectura raw a valor de gatillo 0..255." alt="" coords="172,5,336,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,33,158,28,159,33,124,38"/>
+<area shape="rect" id="Node000003" href="$classGatillo.html#afa22ac0516d376593a7a64e25cc57e49" title="Lee dos bytes de un registro del AS5600." alt="" coords="183,55,325,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="124,48,170,54,169,59,124,53"/>
+</map>

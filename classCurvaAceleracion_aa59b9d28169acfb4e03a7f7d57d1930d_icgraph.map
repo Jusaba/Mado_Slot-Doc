@@ -1,0 +1,7 @@
+<map id="CurvaAceleracion::getCustomPointsActiva" name="CurvaAceleracion::getCustomPointsActiva">
+<area shape="rect" id="Node000001" title="Obtiene los puntos del banco custom actualmente activo." alt="" coords="444,5,659,45"/>
+<area shape="rect" id="Node000002" href="$classWebInterface.html#a1a5bea78a1e40b6832c79f1d3ed18890" title=" " alt="" coords="205,5,396,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="430,28,396,28,396,23,430,23"/>
+<area shape="rect" id="Node000003" href="$classWebInterface.html#aadc1271f6e4446e4aba1466b0b345632" title="Inicia AP y servidor web con dependencias de negocio." alt="" coords="5,13,157,38"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="192,28,158,28,158,23,192,23"/>
+</map>

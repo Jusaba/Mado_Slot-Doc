@@ -1,0 +1,5 @@
+<map id="PowerStorage::load" name="PowerStorage::load">
+<area shape="rect" id="Node000001" title="Carga configuracion persistida en runtime." alt="" coords="224,5,372,31"/>
+<area shape="rect" id="Node000002" href="$classPowerController.html#a0cf956f8c1eee47abd324d647e2fee0a" title="Inicializa serial, NVS, RS&#45;485 y modulo de motor." alt="" coords="5,5,176,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="210,21,176,21,176,15,210,15"/>
+</map>

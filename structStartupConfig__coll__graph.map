@@ -1,0 +1,5 @@
+<map id="StartupConfig" name="StartupConfig">
+<area shape="rect" id="Node000001" title="Parametros de arranque recibidos por trama A4." alt="" coords="5,181,116,207"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="27,5,94,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="63,44,63,181,58,181,58,44"/>
+</map>

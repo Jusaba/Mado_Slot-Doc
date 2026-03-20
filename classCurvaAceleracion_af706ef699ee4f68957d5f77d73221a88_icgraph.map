@@ -1,0 +1,15 @@
+<map id="CurvaAceleracion::setExponente" name="CurvaAceleracion::setExponente">
+<area shape="rect" id="Node000001" title="Define el exponente para curva exponencial." alt="" coords="715,63,948,89"/>
+<area shape="rect" id="Node000002" href="$classMandoController.html#a89afa3e9cf4e72644cae89f632b76766" title="Carga curva, freno y perfil de arranque desde NVS." alt="" coords="228,5,415,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="743,64,666,53,535,41,415,33,415,27,535,36,667,48,744,59"/>
+<area shape="rect" id="Node000004" href="$classWebInterface.html#a948c70b95ba38459394598c62e371660" title=" " alt="" coords="463,63,667,89"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="701,79,667,79,667,73,701,73"/>
+<area shape="rect" id="Node000008" href="$classWebInterface.html#a0e9ba7933d9fe288df7201c6cedc0cbf" title=" " alt="" coords="471,113,659,153"/>
+<area shape="poly" id="edge6_Node000001_Node000008" title=" " alt="" coords="759,94,659,116,658,111,758,89"/>
+<area shape="rect" id="Node000003" href="$classMandoController.html#aa041f5accb6f5de8eb190976b1cff43c" title="Inicializa todos los modulos y deja el sistema listo para operar." alt="" coords="5,42,180,67"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="215,42,181,46,180,41,214,36"/>
+<area shape="rect" id="Node000005" href="$classWebInterface.html#aadc1271f6e4446e4aba1466b0b345632" title="Inicia AP y servidor web con dependencias de negocio." alt="" coords="245,70,397,95"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="449,82,398,83,398,78,449,76"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="231,74,180,68,181,63,232,69"/>
+<area shape="poly" id="edge7_Node000008_Node000005" title=" " alt="" coords="457,114,382,98,384,93,458,108"/>
+</map>

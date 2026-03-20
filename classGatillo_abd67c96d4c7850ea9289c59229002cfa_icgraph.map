@@ -1,0 +1,20 @@
+<map id="Gatillo::leerRegistro" name="Gatillo::leerRegistro">
+<area shape="rect" id="Node000001" title="Lee un byte de un registro del AS5600." alt="" coords="772,107,924,133"/>
+<area shape="rect" id="Node000002" href="$classMandoController.html#a122969971fef162f8335d24d4658254e" title="Emite telemetria de depuracion por serie." alt="" coords="247,5,434,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="820,101,776,71,723,47,649,29,573,21,499,18,434,20,434,14,499,13,573,15,650,24,725,41,779,67,823,97"/>
+<area shape="rect" id="Node000004" href="$classGatillo.html#a2e7faabe067a7b1c5e2eb6b2174f2eda" title="Configura parametros basicos del AS5600." alt="" coords="517,57,700,82"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="773,107,669,85,670,79,774,102"/>
+<area shape="rect" id="Node000005" href="$classDiagnostico.html#ad2384ff2784b16d24b831c32b01d0289" title="Muestra diagnostico inicial del sistema." alt="" coords="236,75,445,115"/>
+<area shape="poly" id="edge8_Node000001_Node000005" title=" " alt="" coords="758,118,445,103,446,97,758,113"/>
+<area shape="rect" id="Node000006" href="$classDiagnostico.html#a170c0ab27d53f6ef899c1becf5e1900b" title="Ejecuta test de conectividad y estado I2C." alt="" coords="493,158,724,183"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="774,138,670,161,669,155,773,133"/>
+<area shape="rect" id="Node000008" href="$classDiagnostico.html#a227f2aceb6fdca08e16870134f2f9d6f" title="Ejecuta test temporal de estabilidad de lectura." alt="" coords="507,207,711,233"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="820,143,777,172,725,198,689,210,688,205,723,194,774,167,817,139"/>
+<area shape="rect" id="Node000003" href="$classMandoController.html#a1e51330a10f8f6bb7767149da13b98f0" title="Ejecuta un ciclo de control del sistema." alt="" coords="5,94,188,119"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="268,52,137,96,135,91,266,47"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="504,82,446,87,445,82,503,77"/>
+<area shape="rect" id="Node000007" href="$classMandoController.html#a725c609e24bb96d04806fc6bb23f56c9" title="Procesa comandos de consola serie." alt="" coords="240,151,441,191"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="480,173,441,173,441,168,480,168"/>
+<area shape="poly" id="edge7_Node000007_Node000003" title=" " alt="" coords="250,150,145,122,147,117,251,144"/>
+<area shape="poly" id="edge10_Node000008_Node000007" title=" " alt="" coords="525,207,441,192,442,187,526,202"/>
+</map>

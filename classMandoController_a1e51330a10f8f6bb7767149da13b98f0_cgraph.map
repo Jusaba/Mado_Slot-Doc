@@ -1,0 +1,98 @@
+<map id="MandoController::update" name="MandoController::update">
+<area shape="rect" id="Node000001" title="Ejecuta un ciclo de control del sistema." alt="" coords="5,1136,188,1161"/>
+<area shape="rect" id="Node000002" href="$classMandoController.html#a122969971fef162f8335d24d4658254e" title="Emite telemetria de depuracion por serie." alt="" coords="552,37,739,77"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="96,1135,109,935,138,600,157,427,179,273,205,156,219,117,234,93,267,68,304,49,343,36,384,28,467,25,543,32,542,37,467,30,385,33,344,41,306,54,270,72,238,97,224,119,210,158,185,274,162,428,143,601,115,935,101,1136"/>
+<area shape="rect" id="Node000005" href="$classGatillo.html#a04243bc5a7c545556936c36598b9bb85" title=" " alt="" coords="849,161,976,187"/>
+<area shape="poly" id="edge50_Node000001_Node000005" title=" " alt="" coords="95,1135,98,1071,107,965,126,829,160,675,183,596,212,517,247,440,288,366,335,297,390,235,453,181,524,137,558,122,587,114,615,112,642,114,697,124,766,137,851,155,849,160,765,142,696,130,641,119,615,117,588,119,559,127,527,142,456,185,394,239,340,301,292,369,252,442,217,519,189,598,165,677,131,830,112,965,103,1072,101,1136"/>
+<area shape="rect" id="Node000008" href="$classMandoController.html#a725c609e24bb96d04806fc6bb23f56c9" title="Procesa comandos de consola serie." alt="" coords="256,558,457,598"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="99,1135,144,978,184,865,234,751,281,672,328,607,333,610,286,675,238,754,189,867,149,980,104,1136"/>
+<area shape="rect" id="Node000066" href="$classGatillo.html#aaa1348d3b730e94f370ca6c11184fd0f" title="Actualiza lectura y valor de gatillo normalizado." alt="" coords="853,569,972,595"/>
+<area shape="poly" id="edge56_Node000001_Node000066" title=" " alt="" coords="103,1134,152,1056,190,1007,234,961,307,901,369,861,436,829,524,794,560,783,592,777,648,774,702,768,731,758,764,742,815,688,889,604,893,607,819,691,767,747,733,763,703,773,648,779,593,782,562,788,526,799,438,834,372,865,310,905,238,965,194,1010,157,1059,107,1137"/>
+<area shape="rect" id="Node000028" href="$classGatillo.html#a4aea8f861ef25a978276e5f72d52bcfa" title=" " alt="" coords="839,757,986,783"/>
+<area shape="poly" id="edge52_Node000001_Node000028" title=" " alt="" coords="109,1134,161,1089,196,1065,235,1046,286,1034,352,1030,506,1030,584,1029,657,1025,719,1014,744,1005,764,994,784,973,792,951,798,925,811,895,851,838,889,791,893,795,855,841,816,898,803,927,797,952,788,976,767,999,746,1010,720,1019,658,1030,585,1034,506,1035,352,1035,287,1040,237,1051,199,1070,164,1093,112,1138"/>
+<area shape="rect" id="Node000072" href="$classWebInterface.html#a69dec244b7de918a1e67d9638219d20d" title="Detiene servidor y apaga el AP WiFi." alt="" coords="573,960,717,985"/>
+<area shape="poly" id="edge55_Node000001_Node000072" title=" " alt="" coords="103,1134,123,1105,152,1068,190,1031,235,1002,275,986,318,974,404,960,487,956,560,960,560,965,487,962,405,965,319,979,277,991,237,1007,193,1036,156,1072,127,1108,108,1137"/>
+<area shape="rect" id="Node000075" href="$classCurvaAceleracion.html#a3033ac0e1058481d9557df0ecb2c2b49" title="Aplica la curva activa a una entrada normalizada." alt="" coords="263,1061,451,1087"/>
+<area shape="poly" id="edge38_Node000001_Node000075" title=" " alt="" coords="128,1133,235,1095,269,1087,270,1092,237,1100,130,1138"/>
+<area shape="rect" id="Node000082" href="$classRS485Comm.html#ad1d148c19043260861a42a50c5ffc13e" title="Envia trama de configuracion de freno (A2)." alt="" coords="259,1111,455,1136"/>
+<area shape="poly" id="edge44_Node000001_Node000082" title=" " alt="" coords="188,1137,244,1131,245,1137,188,1142"/>
+<area shape="rect" id="Node000083" href="$classRS485Comm.html#a6e4f13d6a63b7b1af5dbb6db23691040" title="Envia trama de gatillo (A1)." alt="" coords="257,1160,456,1185"/>
+<area shape="poly" id="edge45_Node000001_Node000083" title=" " alt="" coords="188,1154,244,1159,243,1165,188,1160"/>
+<area shape="rect" id="Node000084" href="$classRS485Comm.html#ad9c9c8c99c5b3dfad066264ca5dcedc3" title="Envia trama de perfil de arranque (A4)." alt="" coords="255,1209,458,1235"/>
+<area shape="poly" id="edge46_Node000001_Node000084" title=" " alt="" coords="132,1159,237,1194,275,1204,274,1209,235,1199,130,1164"/>
+<area shape="rect" id="Node000085" href="$classWebInterface.html#a1f33e7b7308ed13067200639d80bd074" title=" " alt="" coords="255,1259,458,1284"/>
+<area shape="poly" id="edge47_Node000001_Node000085" title=" " alt="" coords="114,1159,166,1201,200,1224,237,1243,261,1252,260,1257,235,1248,198,1229,163,1206,110,1164"/>
+<area shape="rect" id="Node000086" href="$classWebInterface.html#a926fa6c66d79c109cc76b684732348ef" title=" " alt="" coords="236,1308,477,1333"/>
+<area shape="poly" id="edge48_Node000001_Node000086" title=" " alt="" coords="108,1160,157,1225,194,1263,237,1294,251,1301,248,1305,235,1299,191,1267,153,1229,104,1163"/>
+<area shape="rect" id="Node000087" href="$classWebInterface.html#a6243de05eed104569f1aa8eb36685e96" title=" " alt="" coords="265,1358,449,1398"/>
+<area shape="poly" id="edge49_Node000001_Node000087" title=" " alt="" coords="106,1160,123,1197,151,1247,189,1299,212,1323,238,1344,253,1353,251,1358,234,1348,209,1327,185,1303,146,1250,118,1199,101,1163"/>
+<area shape="rect" id="Node000088" href="$classWebInterface.html#a71b67c503fc7cc1e286414323b713812" title="Atiende peticiones HTTP pendientes." alt="" coords="277,1423,437,1448"/>
+<area shape="poly" id="edge51_Node000001_Node000088" title=" " alt="" coords="103,1161,116,1208,141,1276,159,1312,181,1347,207,1380,238,1408,265,1422,263,1427,234,1412,203,1384,177,1351,155,1315,137,1278,111,1210,98,1162"/>
+<area shape="rect" id="Node000089" href="$classWebInterface.html#ab73258b2295bb2517fadc515db61e3e4" title="Indica si la web pidio apagado de WiFi." alt="" coords="244,1472,469,1497"/>
+<area shape="poly" id="edge53_Node000001_Node000089" title=" " alt="" coords="102,1161,112,1217,135,1298,153,1342,175,1385,204,1425,238,1459,244,1463,241,1467,234,1463,199,1428,171,1388,148,1344,130,1300,107,1218,97,1162"/>
+<area shape="rect" id="Node000090" href="$classWebInterface.html#ae4e82ae81b749a241f3e8b3f8ea10739" title=" " alt="" coords="253,1521,460,1547"/>
+<area shape="poly" id="edge54_Node000001_Node000090" title=" " alt="" coords="101,1161,108,1224,129,1318,146,1370,169,1421,200,1468,238,1508,243,1512,240,1516,234,1512,196,1471,165,1424,141,1372,123,1320,103,1225,96,1162"/>
+<area shape="rect" id="Node000003" href="$classGatillo.html#a9b46fe8778c5c204f3c923daba5b7d29" title=" " alt="" coords="831,112,994,137"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="725,74,849,106,848,111,724,79"/>
+<area shape="rect" id="Node000004" href="$classGatillo.html#ab6d950e87d40ed5026799c20a422d6e5" title=" " alt="" coords="851,63,974,88"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="739,60,838,67,837,73,739,66"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="729,74,767,93,782,107,791,121,800,134,815,146,837,157,835,162,812,151,796,137,787,124,778,110,764,97,727,79"/>
+<area shape="rect" id="Node000006" href="$classGatillo.html#abd67c96d4c7850ea9289c59229002cfa" title="Lee un byte de un registro del AS5600." alt="" coords="837,708,989,733"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="695,75,734,101,753,118,768,138,785,171,797,202,809,261,808,315,801,368,793,422,789,477,795,538,816,605,830,632,848,656,887,697,883,700,844,660,826,634,811,607,789,539,783,477,787,421,796,368,803,315,803,261,792,204,780,173,763,141,749,121,731,105,692,79"/>
+<area shape="rect" id="Node000007" href="$classGatillo.html#afa22ac0516d376593a7a64e25cc57e49" title="Lee dos bytes de un registro del AS5600." alt="" coords="1060,649,1203,675"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="699,34,768,15,852,3,895,4,937,11,978,25,1014,48,1031,66,1046,91,1071,157,1091,240,1106,330,1125,509,1132,635,1127,635,1119,509,1101,331,1086,241,1066,159,1041,94,1026,69,1010,52,975,30,936,16,895,9,852,9,769,20,700,39"/>
+<area shape="rect" id="Node000009" href="$classMandoController.html#a509301106693bb840064281bcf6439a2" title="Muestra el menu completo por serie." alt="" coords="529,593,761,619"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="458,585,516,591,515,596,457,590"/>
+<area shape="rect" id="Node000010" href="$classMandoController.html#a350c98a68ba772949f1c2b1675b1b33a" title="Muestra el menu reducido cuando RS&#45;485 esta detenido." alt="" coords="547,643,743,683"/>
+<area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="422,595,526,627,559,637,557,642,525,632,420,600"/>
+<area shape="rect" id="Node000011" href="$classWebInterface.html#aadc1271f6e4446e4aba1466b0b345632" title="Inicia AP y servidor web con dependencias de negocio." alt="" coords="569,708,721,733"/>
+<area shape="poly" id="edge10_Node000008_Node000011" title=" " alt="" coords="382,596,445,645,484,671,526,693,557,703,555,709,524,698,482,676,442,650,379,600"/>
+<area shape="rect" id="Node000063" href="$classGatillo.html#adb877ce2af4a49074044f410428685ee" title="Ejecuta calibracion interactiva por puerto serie." alt="" coords="813,909,1012,935"/>
+<area shape="poly" id="edge11_Node000008_Node000063" title=" " alt="" coords="364,597,379,658,409,741,431,784,457,825,489,862,527,893,563,913,603,927,644,936,686,941,767,941,837,934,838,939,767,947,685,946,643,941,601,932,561,917,524,897,485,866,453,828,426,786,404,743,374,660,359,599"/>
+<area shape="rect" id="Node000029" href="$classGatillo.html#a47cc05acacba6328655c7064102652cf" title=" " alt="" coords="817,215,1008,240"/>
+<area shape="poly" id="edge13_Node000008_Node000029" title=" " alt="" coords="359,557,374,495,403,410,425,365,452,322,485,284,524,252,561,231,601,217,643,208,686,203,768,202,838,210,838,215,767,207,686,208,644,213,603,222,563,236,527,256,489,287,456,326,430,368,408,412,379,497,364,558"/>
+<area shape="rect" id="Node000064" href="$classDiagnostico.html#a9a82e8440a5b4af6385b6593756eab94" title="Muestra lecturas detalladas del gatillo." alt="" coords="558,266,733,306"/>
+<area shape="poly" id="edge14_Node000008_Node000064" title=" " alt="" coords="363,557,383,507,417,442,464,374,492,343,524,316,544,304,546,309,527,320,496,347,468,377,421,445,388,510,368,559"/>
+<area shape="rect" id="Node000068" href="$classDiagnostico.html#aa853845f92b66d20a27016903f74e58d" title="Muestra estado actual de calibracion." alt="" coords="544,151,747,191"/>
+<area shape="poly" id="edge19_Node000008_Node000068" title=" " alt="" coords="359,557,373,491,403,397,425,346,452,296,485,249,524,208,541,196,544,200,527,212,489,252,457,299,430,348,408,399,379,492,364,558"/>
+<area shape="rect" id="Node000040" href="$classGatillo.html#ad89d0641a041dedf921c4da8e182037b" title="Borra la calibracion almacenada y vuelve al estado no calibrado." alt="" coords="545,331,745,356"/>
+<area shape="poly" id="edge26_Node000008_Node000040" title=" " alt="" coords="365,556,388,515,423,463,469,410,495,385,524,365,535,359,538,364,527,369,498,390,472,413,427,466,393,518,370,559"/>
+<area shape="rect" id="Node000058" href="$classGatillo.html#aadfa3a9894a5dc4e3e86c2d0e9d97e9c" title="Cambia el sentido de lectura del gatillo." alt="" coords="568,380,723,405"/>
+<area shape="poly" id="edge27_Node000008_Node000058" title=" " alt="" coords="370,556,432,486,475,447,524,414,554,402,556,407,527,419,478,451,435,489,375,560"/>
+<area shape="rect" id="Node000069" href="$classWebInterface.html#a715e328108b18ee721bbb33a3ec2ff14" title=" " alt="" coords="544,429,747,455"/>
+<area shape="poly" id="edge28_Node000008_Node000069" title=" " alt="" coords="380,555,443,509,482,484,524,463,546,456,547,461,526,468,485,489,446,513,383,560"/>
+<area shape="rect" id="Node000070" href="$classWebInterface.html#ab939a6d19db0ff218c59ae5b486cc3f7" title=" " alt="" coords="525,479,765,504"/>
+<area shape="poly" id="edge29_Node000008_Node000070" title=" " alt="" coords="406,555,525,514,563,504,564,509,526,519,408,560"/>
+<area shape="rect" id="Node000071" href="$classWebInterface.html#a00389d4612ada459cb19d2f0a5916d02" title=" " alt="" coords="554,529,737,569"/>
+<area shape="poly" id="edge30_Node000008_Node000071" title=" " alt="" coords="457,565,540,557,541,562,458,570"/>
+<area shape="poly" id="edge31_Node000008_Node000072" title=" " alt="" coords="364,597,378,663,408,756,429,805,456,854,489,899,527,938,562,958,559,962,524,943,484,903,452,857,424,808,403,758,373,665,359,599"/>
+<area shape="rect" id="Node000073" href="$classDiagnostico.html#a170c0ab27d53f6ef899c1becf5e1900b" title="Ejecuta test de conectividad y estado I2C." alt="" coords="530,809,761,835"/>
+<area shape="poly" id="edge32_Node000008_Node000073" title=" " alt="" coords="378,596,441,664,527,742,570,774,611,800,609,805,567,778,524,747,438,668,374,600"/>
+<area shape="rect" id="Node000074" href="$classDiagnostico.html#a227f2aceb6fdca08e16870134f2f9d6f" title="Ejecuta test temporal de estabilidad de lectura." alt="" coords="543,859,747,884"/>
+<area shape="poly" id="edge35_Node000008_Node000074" title=" " alt="" coords="367,597,386,648,419,716,466,786,495,817,527,844,538,850,535,855,524,848,491,821,462,789,415,718,381,650,362,599"/>
+<area shape="poly" id="edge12_Node000063_Node000007" title=" " alt="" coords="976,907,1010,888,1033,866,1053,840,1085,785,1107,731,1121,687,1126,689,1112,733,1089,787,1057,843,1037,869,1014,892,979,912"/>
+<area shape="poly" id="edge15_Node000064_Node000005" title=" " alt="" coords="680,264,741,231,812,199,846,188,848,193,814,204,743,236,683,268"/>
+<area shape="poly" id="edge16_Node000064_Node000007" title=" " alt="" coords="734,301,767,316,825,352,881,394,981,486,1062,572,1114,637,1110,640,1057,576,977,490,877,398,822,356,764,320,732,306"/>
+<area shape="poly" id="edge17_Node000064_Node000066" title=" " alt="" coords="734,298,767,316,793,352,831,419,901,556,897,558,826,421,789,355,764,320,732,303"/>
+<area shape="poly" id="edge18_Node000066_Node000007" title=" " alt="" coords="949,592,1084,642,1082,647,947,597"/>
+<area shape="poly" id="edge20_Node000068_Node000003" title=" " alt="" coords="746,151,825,137,826,142,747,156"/>
+<area shape="poly" id="edge21_Node000068_Node000004" title=" " alt="" coords="687,149,745,122,812,97,838,89,840,94,814,102,748,127,689,154"/>
+<area shape="poly" id="edge22_Node000068_Node000005" title=" " alt="" coords="747,170,836,170,835,176,747,175"/>
+<area shape="poly" id="edge24_Node000068_Node000029" title=" " alt="" coords="742,189,839,209,837,214,741,194"/>
+<area shape="poly" id="edge25_Node000068_Node000066" title=" " alt="" coords="688,189,729,216,767,252,796,291,821,332,861,417,890,496,907,555,902,556,885,498,857,420,816,334,791,293,763,256,725,220,685,194"/>
+<area shape="poly" id="edge23_Node000068_Node000028" title=" " alt="" coords="695,189,734,215,753,232,768,253,777,273,783,298,789,359,786,504,784,578,786,646,796,703,804,725,815,743,828,754,825,758,811,746,799,728,791,704,781,646,779,578,781,503,784,359,778,299,772,275,763,255,749,236,731,219,692,194"/>
+<area shape="poly" id="edge33_Node000073_Node000006" title=" " alt="" coords="716,807,764,788,778,777,787,765,797,754,812,742,826,736,828,740,815,747,800,757,791,769,782,781,767,792,718,812"/>
+<area shape="poly" id="edge34_Node000073_Node000007" title=" " alt="" coords="761,832,821,832,885,827,950,814,1011,792,1044,769,1073,741,1114,685,1118,688,1077,745,1048,774,1013,796,951,819,886,832,821,838,761,837"/>
+<area shape="poly" id="edge36_Node000074_Node000006" title=" " alt="" coords="743,856,764,844,775,832,781,820,787,795,793,768,800,755,812,743,822,735,825,740,815,747,804,758,798,770,792,796,786,822,779,836,767,848,745,861"/>
+<area shape="poly" id="edge37_Node000074_Node000007" title=" " alt="" coords="730,881,795,885,868,882,942,867,977,855,1011,838,1031,823,1050,806,1081,764,1104,722,1119,686,1124,688,1109,724,1086,767,1054,809,1035,828,1013,843,980,860,943,872,869,887,795,890,730,887"/>
+<area shape="rect" id="Node000076" href="$classCurvaAceleracion.html#a0406a813b267c9b29775528899fe8072" title="Aplica interpolacion sobre un banco custom." alt="" coords="573,1317,717,1357"/>
+<area shape="poly" id="edge39_Node000075_Node000076" title=" " alt="" coords="452,1079,479,1096,499,1122,507,1148,508,1174,505,1201,502,1227,502,1252,510,1278,527,1303,543,1315,561,1324,559,1328,540,1319,523,1306,505,1280,497,1253,497,1227,499,1200,502,1174,502,1149,494,1124,476,1100,449,1083"/>
+<area shape="rect" id="Node000078" href="$classCurvaAceleracion.html#afebc2dff10c717f507a13f328da95bbc" title="Aplica mapeo exponencial." alt="" coords="569,1061,721,1101"/>
+<area shape="poly" id="edge40_Node000075_Node000078" title=" " alt="" coords="451,1073,556,1076,556,1081,451,1079"/>
+<area shape="rect" id="Node000079" href="$classCurvaAceleracion.html#aa82850b8bcd368e7f7958e5ef71ef6c5" title="Aplica mapeo lineal." alt="" coords="573,1125,717,1165"/>
+<area shape="poly" id="edge41_Node000075_Node000079" title=" " alt="" coords="428,1084,478,1095,526,1110,561,1120,559,1125,525,1115,477,1100,426,1089"/>
+<area shape="rect" id="Node000080" href="$classCurvaAceleracion.html#a32d7c8828d7b4bb88b25ee7a252f1b92" title="Aplica mapeo logaritmico." alt="" coords="570,1189,721,1229"/>
+<area shape="poly" id="edge42_Node000075_Node000080" title=" " alt="" coords="452,1082,479,1096,497,1115,504,1136,511,1156,527,1174,558,1191,556,1196,524,1179,506,1159,499,1138,492,1118,476,1100,450,1087"/>
+<area shape="rect" id="Node000081" href="$classCurvaAceleracion.html#acf3c774c4b4ba6eccf29ef8e083a8b21" title="Aplica mapeo sigmoide tipo S." alt="" coords="573,1253,717,1293"/>
+<area shape="poly" id="edge43_Node000075_Node000081" title=" " alt="" coords="453,1080,479,1096,494,1113,502,1132,505,1168,507,1205,514,1222,527,1239,543,1250,561,1259,559,1264,540,1255,523,1242,509,1224,502,1206,499,1169,497,1133,490,1116,476,1100,450,1085"/>
+</map>

@@ -1,0 +1,479 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>MandoSlot: Wiki Tecnica - MandoSlot (Mando)</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">MandoSlot<span id="projectnumber">&#160;0.1.0</span>
+   </div>
+   <div id="projectbrief">Firmware mando y caja de potencia para slot</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Buscar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('md_WIKI__MANDO.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">Wiki Tecnica - MandoSlot (Mando)</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p><a class="anchor" id="autotoc_md56"></a> Documento de referencia del firmware del mando: modulos, dependencias, flujo de datos y protocolo RS-485 de salida.</p>
+<p>Para la caja de potencia, ver <code><a class="el" href="WIKI__POWER_8md.html">WIKI_POWER.md</a></code>.</p>
+<h1><a class="anchor" id="autotoc_md57"></a>
+1. Vista general de arquitectura</h1>
+<p>Entrada principal:</p><ul>
+<li><code><a class="el" href="MandoSlot_8ino.html">MandoSlot.ino</a></code>: crea <code><a class="el" href="classMandoController.html" title="Coordina lectura de gatillo, curva, web, persistencia y RS-485.">MandoController</a> mando;</code> y delega <code>setup()</code>/<code>loop()</code>.</li>
+</ul>
+<p>Orquestador:</p><ul>
+<li><code><a class="el" href="classMandoController.html" title="Coordina lectura de gatillo, curva, web, persistencia y RS-485.">MandoController</a></code>: unico punto de coordinacion entre sensores, curva, web, persistencia y bus RS-485.</li>
+</ul>
+<p>Mapa de alto nivel:</p>
+<div class="fragment"><div class="line">AS5600 (I2C)</div>
+<div class="line">   |</div>
+<div class="line">   v</div>
+<div class="line"> Gatillo -----&gt; CurvaAceleracion -----&gt; RS485Comm -----&gt; Caja de potencia</div>
+<div class="line">   ^                  ^                      ^</div>
+<div class="line">   |                  |                      |</div>
+<div class="line">   +----- Storage &lt;---+------ WebInterface --+</div>
+<div class="line">          ^                         |</div>
+<div class="line">          +---------- MandoController --------+</div>
+<div class="line">                          |</div>
+<div class="line">                          +------ Diagnostico (solo serie)</div>
+</div><!-- fragment --><h1><a class="anchor" id="autotoc_md58"></a>
+2. Modulos del mando y responsabilidad</h1>
+<h2><a class="anchor" id="autotoc_md59"></a>
+2.1 &lt;tt&gt;MandoSlot.ino&lt;/tt&gt; (entrypoint)</h2>
+<ul>
+<li>Responsabilidad: arranque minimo de aplicacion.</li>
+<li>Relacion:<ul>
+<li>llama <code>mando.begin()</code> una vez.</li>
+<li>llama <code>mando.update()</code> en bucle.</li>
+</ul>
+</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md60"></a>
+2.2 &lt;tt&gt;MandoController&lt;/tt&gt; (orquestador)</h2>
+<ul>
+<li>Responsabilidad:<ul>
+<li>ordenar el arranque.</li>
+<li>ejecutar el ciclo de control en tiempo real.</li>
+<li>sincronizar estado runtime entre web, gatillo y RS-485.</li>
+<li>gestionar comandos serie (menu, test, modos).</li>
+</ul>
+</li>
+<li>Dependencias directas:<ul>
+<li><code><a class="el" href="classStorage.html" title="Encapsula operaciones de lectura/escritura en Preferences.">Storage</a></code>, <code><a class="el" href="classGatillo.html" title="Encapsula lectura, calibracion y procesamiento del gatillo.">Gatillo</a></code>, <code><a class="el" href="classRS485Comm.html" title="Gestiona UART y construccion de frames A1/A2/A4.">RS485Comm</a></code>, <code><a class="el" href="classDiagnostico.html" title="Agrupa pruebas de estabilidad, I2C y estado de calibracion.">Diagnostico</a></code>, <code><a class="el" href="classCurvaAceleracion.html" title="Gestiona y aplica curvas lineales, analiticas y custom.">CurvaAceleracion</a></code>, <code><a class="el" href="classWebInterface.html" title="Gestiona AP WiFi, servidor HTTP y endpoints REST.">WebInterface</a></code>.</li>
+</ul>
+</li>
+<li>Estado que centraliza:<ul>
+<li><code>_modoRS485</code>, <code>_modoTest</code>, <code>_wifiActivo</code>.</li>
+<li><code>_valorCurva</code>, <code>_frenoIntensidad</code>, <code>_frenoAuto</code>, <code>_startupProfile</code>.</li>
+<li>valores "anteriores" para enviar <code>A2/A4</code> solo cuando hay cambios.</li>
+</ul>
+</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md61"></a>
+2.3 &lt;tt&gt;Gatillo&lt;/tt&gt;</h2>
+<ul>
+<li>Responsabilidad:<ul>
+<li>inicializar I2C y validar presencia de AS5600.</li>
+<li>leer angulo (<code>ANGLE_H/L</code>) y estado magnetico (<code>MAGNITUDE</code>).</li>
+<li>mapear raw -&gt; <code>0..255</code> usando calibracion y deadzone.</li>
+<li>gestionar calibracion por serie y por web.</li>
+<li>controlar direccion con pin <code>DIR_AS5600</code>.</li>
+</ul>
+</li>
+<li>Dependencias:<ul>
+<li>usa <code><a class="el" href="classStorage.html" title="Encapsula operaciones de lectura/escritura en Preferences.">Storage</a></code> para cargar/guardar calibracion (<code>min</code>, <code>max</code>, <code>dir</code>) y deadzone.</li>
+</ul>
+</li>
+<li>Expone datos a otros modulos:<ul>
+<li>valor lineal (<code>getValor</code>), raw (<code>getRaw</code>), estado de calibrado y direccion.</li>
+</ul>
+</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md62"></a>
+2.4 &lt;tt&gt;CurvaAceleracion&lt;/tt&gt;</h2>
+<ul>
+<li>Responsabilidad:<ul>
+<li>transformar input normalizado <code>0..1</code> a output <code>0..1</code>.</li>
+<li>soportar <code>LINEAL</code>, <code>EXPONENCIAL</code>, <code>LOGARITMICA</code>, <code>S_CURVE</code>, <code>CUSTOM_1..4</code>.</li>
+<li>gestionar 4 bancos custom de 16 puntos (interpolacion lineal).</li>
+</ul>
+</li>
+<li>Dependencias:<ul>
+<li>no depende de hardware ni de NVS.</li>
+</ul>
+</li>
+<li>Relacion:<ul>
+<li><code><a class="el" href="classMandoController.html" title="Coordina lectura de gatillo, curva, web, persistencia y RS-485.">MandoController</a></code> y <code><a class="el" href="classWebInterface.html" title="Gestiona AP WiFi, servidor HTTP y endpoints REST.">WebInterface</a></code> leen/escriben su configuracion.</li>
+</ul>
+</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md63"></a>
+2.5 &lt;tt&gt;RS485Comm&lt;/tt&gt;</h2>
+<ul>
+<li>Responsabilidad:<ul>
+<li>configurar UART1 del ESP32-C3.</li>
+<li>construir y enviar frames <code>A1</code>, <code>A2</code>, <code>A4</code> con checksum XOR.</li>
+</ul>
+</li>
+<li>Dependencias:<ul>
+<li><code>HardwareSerial</code> + pines definidos en <code><a class="el" href="Configuracion_8h.html" title="Constantes globales de hardware, protocolo y defaults del mando.">Configuracion.h</a></code>.</li>
+</ul>
+</li>
+<li>Relacion:<ul>
+<li>solo salida (TX). No hay recepcion ni ACK en el protocolo actual.</li>
+</ul>
+</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md64"></a>
+2.6 &lt;tt&gt;Storage&lt;/tt&gt;</h2>
+<ul>
+<li>Responsabilidad:<ul>
+<li>wrapper de <code>Preferences</code> (NVS) para el namespace <code>mando-slot</code>.</li>
+<li>cargar/guardar calibracion, curva, freno, autobrake, deadzone y startup profile.</li>
+<li>reset parcial de curva/freno (<code>resetCurvaYFreno</code>).</li>
+</ul>
+</li>
+<li>Relacion:<ul>
+<li><code><a class="el" href="classMandoController.html" title="Coordina lectura de gatillo, curva, web, persistencia y RS-485.">MandoController</a></code> carga config al arranque.</li>
+<li><code><a class="el" href="classWebInterface.html" title="Gestiona AP WiFi, servidor HTTP y endpoints REST.">WebInterface</a></code> guarda cambios bajo demanda (<code>/api/save</code>) y hace reset (<code>/api/reset</code>).</li>
+<li><code><a class="el" href="classGatillo.html" title="Encapsula lectura, calibracion y procesamiento del gatillo.">Gatillo</a></code> guarda calibracion/direccion.</li>
+</ul>
+</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md65"></a>
+2.7 &lt;tt&gt;WebInterface&lt;/tt&gt;</h2>
+<ul>
+<li>Responsabilidad:<ul>
+<li>levantar AP WiFi (<code>WIFI_AP</code>) + <code>WebServer</code> en puerto 80.</li>
+<li>exponer UI y API REST para curva/freno/arranque/calibracion.</li>
+<li>marcar solicitud de apagado WiFi (<code>_requestStop</code>) para que la ejecute el controlador.</li>
+</ul>
+</li>
+<li>Dependencias:<ul>
+<li>requiere punteros a <code><a class="el" href="classCurvaAceleracion.html" title="Gestiona y aplica curvas lineales, analiticas y custom.">CurvaAceleracion</a></code>, <code><a class="el" href="classGatillo.html" title="Encapsula lectura, calibracion y procesamiento del gatillo.">Gatillo</a></code> y <code><a class="el" href="classStorage.html" title="Encapsula operaciones de lectura/escritura en Preferences.">Storage</a></code>.</li>
+</ul>
+</li>
+<li>Relacion clave:<ul>
+<li>no envia RS-485 directamente; publica cambios en variables internas.</li>
+<li><code><a class="el" href="classMandoController.html" title="Coordina lectura de gatillo, curva, web, persistencia y RS-485.">MandoController</a></code> copia esos cambios al runtime y decide cuando enviar <code>A2/A4</code>.</li>
+</ul>
+</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md66"></a>
+2.8 &lt;tt&gt;Diagnostico&lt;/tt&gt;</h2>
+<ul>
+<li>Responsabilidad:<ul>
+<li>herramientas de test por consola serie (estabilidad, I2C, lectura detallada, estado calibracion).</li>
+</ul>
+</li>
+<li>Dependencias:<ul>
+<li>usa <code><a class="el" href="classGatillo.html" title="Encapsula lectura, calibracion y procesamiento del gatillo.">Gatillo</a></code> (lecturas bajo nivel y estado).</li>
+</ul>
+</li>
+<li>Relacion:<ul>
+<li>no modifica RS-485 ni WiFi de forma directa; se invoca por comandos serie en <code><a class="el" href="classMandoController.html" title="Coordina lectura de gatillo, curva, web, persistencia y RS-485.">MandoController</a></code>.</li>
+</ul>
+</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md67"></a>
+2.9 &lt;tt&gt;Configuracion&lt;/tt&gt; y &lt;tt&gt;Debug&lt;/tt&gt;</h2>
+<ul>
+<li><code><a class="el" href="Configuracion_8h.html" title="Constantes globales de hardware, protocolo y defaults del mando.">Configuracion.h</a></code>:<ul>
+<li>pines, headers de protocolo, defaults de curva/freno, perfiles de arranque y credenciales AP.</li>
+</ul>
+</li>
+<li><code>Debug.h</code>:<ul>
+<li>macros de trazas por modulo.</li>
+</ul>
+</li>
+</ul>
+<h1><a class="anchor" id="autotoc_md68"></a>
+3. Relaciones entre modulos (flujos reales)</h1>
+<h2><a class="anchor" id="autotoc_md69"></a>
+3.1 Flujo de arranque (&lt;tt&gt;MandoController::begin&lt;/tt&gt;)</h2>
+<ol type="1">
+<li><code><a class="el" href="classStorage.html#a1c2c2530575558619208190fcf72ac0d" title="Abre el namespace de NVS del mando.">Storage::begin()</a></code>.</li>
+<li><code>Gatillo::begin(storage)</code>:<ul>
+<li>valida AS5600 por I2C.</li>
+<li>carga calibracion/direccion/deadzone desde NVS.</li>
+</ul>
+</li>
+<li><code><a class="el" href="classRS485Comm.html#abac085062a5ff9ede002ea2632d8ff5a" title="Inicializa UART y pin de control DE/RE.">RS485Comm::begin()</a></code>.</li>
+<li><code>Diagnostico::init(gatillo)</code>.</li>
+<li><code><a class="el" href="classMandoController.html#a89afa3e9cf4e72644cae89f632b76766" title="Carga curva, freno y perfil de arranque desde NVS.">MandoController::_cargarConfigCurva()</a></code>:<ul>
+<li>carga curva, freno, autobrake y startup profile desde <code><a class="el" href="classStorage.html" title="Encapsula operaciones de lectura/escritura en Preferences.">Storage</a></code>.</li>
+</ul>
+</li>
+<li><code><a class="el" href="classWebInterface.html#aadc1271f6e4446e4aba1466b0b345632" title="Inicia AP y servidor web con dependencias de negocio.">WebInterface::begin</a>(&amp;curva, &amp;gatillo, &amp;storage)</code>.</li>
+<li>Sincronizacion inicial web:<ul>
+<li><code>setFrenoIntensidad</code>, <code>setFrenoAuto</code>, <code>setStartupProfile</code>.</li>
+</ul>
+</li>
+<li>Envio inicial a potencia:<ul>
+<li><code><a class="el" href="classRS485Comm.html#ad1d148c19043260861a42a50c5ffc13e" title="Envia trama de configuracion de freno (A2).">RS485Comm::enviarConfig</a></code> (<code>A2</code>)</li>
+<li><code><a class="el" href="classRS485Comm.html#ad9c9c8c99c5b3dfad066264ca5dcedc3" title="Envia trama de perfil de arranque (A4).">RS485Comm::enviarStartup</a></code> (<code>A4</code>)</li>
+</ul>
+</li>
+<li>Decision de modo:<ul>
+<li>si el gatillo esta calibrado: <code>_modoRS485=true</code></li>
+<li>si no: <code>_modoRS485=false</code> y menu inicial.</li>
+</ul>
+</li>
+</ol>
+<h2><a class="anchor" id="autotoc_md70"></a>
+3.2 Flujo ciclico (&lt;tt&gt;MandoController::update&lt;/tt&gt;)</h2>
+<p>Cuando <code>_modoRS485</code> esta activo:</p><ol type="1">
+<li><code><a class="el" href="classGatillo.html#aaa1348d3b730e94f370ca6c11184fd0f" title="Actualiza lectura y valor de gatillo normalizado.">Gatillo::update()</a></code> produce valor lineal <code>0..255</code>.</li>
+<li>Se normaliza a <code>0..1</code>.</li>
+<li><code><a class="el" href="classCurvaAceleracion.html#a3033ac0e1058481d9557df0ecb2c2b49" title="Aplica la curva activa a una entrada normalizada.">CurvaAceleracion::aplicar()</a></code> transforma la respuesta.</li>
+<li>Se reescala a byte <code>_valorCurva</code>.</li>
+<li><code>RS485Comm::enviarGatillo(_valorCurva)</code> envia <code>A1</code>.</li>
+<li>Si cambia freno/autobrake respecto a ultimo enviado:<ul>
+<li><code>RS485Comm::enviarConfig(...)</code> (<code>A2</code>).</li>
+</ul>
+</li>
+<li>Si cambia perfil de arranque:<ul>
+<li><code>RS485Comm::enviarStartup(...)</code> (<code>A4</code>).</li>
+</ul>
+</li>
+</ol>
+<p>En paralelo (si WiFi activo):</p><ol type="1">
+<li>Cada 20 ms: <code><a class="el" href="classWebInterface.html#a71b67c503fc7cc1e286414323b713812" title="Atiende peticiones HTTP pendientes.">WebInterface::handle()</a></code>.</li>
+<li><code><a class="el" href="classMandoController.html" title="Coordina lectura de gatillo, curva, web, persistencia y RS-485.">MandoController</a></code> actualiza en web el valor curvado (<code>setValorCurva</code>).</li>
+<li><code><a class="el" href="classMandoController.html" title="Coordina lectura de gatillo, curva, web, persistencia y RS-485.">MandoController</a></code> lee de web:<ul>
+<li><code>getFrenoIntensidad</code>, <code>getFrenoAuto</code>, <code>getStartupProfile</code>.</li>
+</ul>
+</li>
+<li>Si estaba sin RS-485 y ahora el gatillo quedo calibrado (via web):<ul>
+<li>activa <code>_modoRS485</code>.</li>
+</ul>
+</li>
+<li>Si web solicita apagado (<code>/api/wifi/off</code>):<ul>
+<li><code><a class="el" href="classWebInterface.html#a69dec244b7de918a1e67d9638219d20d" title="Detiene servidor y apaga el AP WiFi.">WebInterface::stop()</a></code> y <code>_wifiActivo=false</code>.</li>
+</ul>
+</li>
+</ol>
+<p>Siempre:</p><ul>
+<li>se procesa menu serie (<code>_procesarComandosSerie</code>).</li>
+</ul>
+<h1><a class="anchor" id="autotoc_md71"></a>
+4. API web y su impacto en el sistema</h1>
+<p>Endpoints relevantes:</p><ul>
+<li><code>GET /api/status</code>: valor gatillo, valor curvado, freno, rawAngle, uptime.</li>
+<li><code>GET /api/config</code>: curva, freno, startup, calibracion, direccion, deadzone, bancos custom, perfiles startup.</li>
+<li><code>POST /api/curve</code>: modifica tipo/exponente/pendiente en <code><a class="el" href="classCurvaAceleracion.html" title="Gestiona y aplica curvas lineales, analiticas y custom.">CurvaAceleracion</a></code>.</li>
+<li><code>POST /api/custom</code>: modifica banco custom activo o un slot explicito.</li>
+<li><code>POST /api/brake</code>: actualiza <code>_frenoIntensidad</code> y <code>_frenoAuto</code> (estado runtime web).</li>
+<li><code>POST /api/startup</code>: actualiza <code>_startupProfile</code> (estado runtime web).</li>
+<li><code>POST /api/trigger/*</code>: captura min/max, guarda/reset calibracion, direccion, deadzone.</li>
+<li><code>POST /api/save</code>: persiste en NVS (curva + freno + deadzone + startup).</li>
+<li><code>POST /api/reset</code>: reset de curva/freno + deadzone a defaults.</li>
+</ul>
+<p>Regla importante:</p><ul>
+<li>cambios web en freno/startup no tocan RS-485 al instante dentro de <code><a class="el" href="classWebInterface.html" title="Gestiona AP WiFi, servidor HTTP y endpoints REST.">WebInterface</a></code>;</li>
+<li>se propagan via <code><a class="el" href="classMandoController.html" title="Coordina lectura de gatillo, curva, web, persistencia y RS-485.">MandoController</a></code> en el siguiente ciclo y ahi se decide envio <code>A2/A4</code>.</li>
+</ul>
+<h1><a class="anchor" id="autotoc_md72"></a>
+5. Protocolo RS-485 emitido por el mando</h1>
+<p>Parametros:</p><ul>
+<li>UART1, <code>115200</code>, <code>8N1</code>.</li>
+<li>checksum XOR de todos los bytes excepto el ultimo.</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md73"></a>
+5.1 Trama &lt;tt&gt;A1&lt;/tt&gt; (control continuo)</h2>
+<ul>
+<li>Byte0: <code>0xA1</code></li>
+<li>Byte1: <code>gatillo_curvado</code> (<code>0..255</code>)</li>
+<li>Byte2: <code>Byte0 ^ Byte1</code></li>
+<li>Tamano: 3 bytes.</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md74"></a>
+5.2 Trama &lt;tt&gt;A2&lt;/tt&gt; (configuracion freno)</h2>
+<ul>
+<li>Byte0: <code>0xA2</code></li>
+<li>Byte1: <code>freno</code> (<code>0..255</code>)</li>
+<li>Byte2: <code>frenoAuto</code> (<code>0/1</code>)</li>
+<li>Byte3: <code>Byte0 ^ Byte1 ^ Byte2</code></li>
+<li>Tamano: 4 bytes.</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md75"></a>
+5.3 Trama &lt;tt&gt;A4&lt;/tt&gt; (perfil de arranque)</h2>
+<ul>
+<li>Byte0: <code>0xA4</code></li>
+<li>Byte1: <code>profileId</code></li>
+<li>Byte2: <code>kickDutyPct</code></li>
+<li>Byte3: <code>kickMs</code></li>
+<li>Byte4: <code>holdDutyPct</code></li>
+<li>Byte5: <code>holdMs</code></li>
+<li>Byte6: <code>rampStepPct</code></li>
+<li>Byte7: <code>rampStepMs</code></li>
+<li>Byte8: XOR de <code>Byte0..Byte7</code></li>
+<li>Tamano: 9 bytes.</li>
+</ul>
+<h1><a class="anchor" id="autotoc_md76"></a>
+6. Persistencia NVS (quien escribe que)</h1>
+<p>Namespace:</p><ul>
+<li><code>mando-slot</code></li>
+</ul>
+<p>Claves:</p><ul>
+<li>Calibracion (<code><a class="el" href="classGatillo.html" title="Encapsula lectura, calibracion y procesamiento del gatillo.">Gatillo</a></code>):<ul>
+<li><code>min</code>, <code>max</code>, <code>dir</code></li>
+</ul>
+</li>
+<li>Curva (<code><a class="el" href="classWebInterface.html" title="Gestiona AP WiFi, servidor HTTP y endpoints REST.">WebInterface</a></code> -&gt; <code><a class="el" href="classStorage.html#a986eeda8abe05f8bd1b78b7e6e3dca94" title="Guarda configuracion completa de curva.">Storage::guardarCurva</a></code>):<ul>
+<li><code>crv_type</code>, <code>crv_exp</code>, <code>crv_steep</code>, <code>crv_pts_v2</code></li>
+</ul>
+</li>
+<li>Freno (<code><a class="el" href="classWebInterface.html" title="Gestiona AP WiFi, servidor HTTP y endpoints REST.">WebInterface</a></code> -&gt; <code><a class="el" href="classStorage.html" title="Encapsula operaciones de lectura/escritura en Preferences.">Storage</a></code>):<ul>
+<li><code>brk_int</code>, <code>brk_auto</code></li>
+</ul>
+</li>
+<li>Arranque (<code><a class="el" href="classWebInterface.html" title="Gestiona AP WiFi, servidor HTTP y endpoints REST.">WebInterface</a></code> -&gt; <code><a class="el" href="classStorage.html" title="Encapsula operaciones de lectura/escritura en Preferences.">Storage</a></code>):<ul>
+<li><code>stp_id</code></li>
+</ul>
+</li>
+<li>Deadzone (<code><a class="el" href="classWebInterface.html" title="Gestiona AP WiFi, servidor HTTP y endpoints REST.">WebInterface</a></code> y carga en <code><a class="el" href="classGatillo.html#a516c09fa6bfeea718e4e6f9dd3fc0cf8" title="Inicializa I2C, sensor y carga calibracion desde almacenamiento.">Gatillo::begin</a></code>):<ul>
+<li><code>dz</code></li>
+</ul>
+</li>
+</ul>
+<p>Defaults:</p><ul>
+<li>se toman de <code><a class="el" href="Configuracion_8h.html" title="Constantes globales de hardware, protocolo y defaults del mando.">Configuracion.h</a></code> cuando no hay valor valido en NVS.</li>
+</ul>
+<h1><a class="anchor" id="autotoc_md77"></a>
+7. Estados operativos del mando</h1>
+<ul>
+<li><code>RS-485 activo</code>:<ul>
+<li>hay envio continuo <code>A1</code> y envio condicional <code>A2/A4</code>.</li>
+</ul>
+</li>
+<li><code>RS-485 detenido</code>:<ul>
+<li>no hay envio de control; sigue menu serie y, si esta activo, web.</li>
+</ul>
+</li>
+<li><code>WiFi activo</code>:<ul>
+<li>AP + servidor web levantados.</li>
+</ul>
+</li>
+<li><code>WiFi inactivo</code>:<ul>
+<li>se detiene AP y la API deja de estar disponible.</li>
+</ul>
+</li>
+<li><code>Modo test</code>:<ul>
+<li>telemetria serie de menor frecuencia con senales extra (raw, magnitude, AGC).</li>
+</ul>
+</li>
+</ul>
+<h1><a class="anchor" id="autotoc_md78"></a>
+8. Relacion con la caja de potencia (&lt;tt&gt;Power/Power.ino&lt;/tt&gt;)</h1>
+<p>La integracion mando -&gt; potencia se basa en:</p><ul>
+<li><code>A1</code> para control continuo de gatillo.</li>
+<li><code>A2</code> para freno/autobrake.</li>
+<li><code>A4</code> para parametros de arranque.</li>
+</ul>
+<p>La caja valida XOR y actualiza su runtime local. Actualmente no hay canal de retorno ni ACK.</p>
+<h1><a class="anchor" id="autotoc_md79"></a>
+9. Diagnostico rapido si no hay respuesta en pista</h1>
+<ol type="1">
+<li>Verificar que <code>_modoRS485</code> este activo.</li>
+<li>Verificar GND comun y cableado A/B en RS-485.</li>
+<li>Verificar pines del mando (<code>RX=20</code>, <code>TX=21</code>, <code>DE/RE=3</code>) y que <code>DE/RE</code> quede en TX.</li>
+<li>Revisar en la caja contadores <code>OK/ERR</code> de frames.</li>
+<li>Desde el mando, usar <code>i</code> (diagnostico I2C) y <code>e</code> (estabilidad) para descartar origen en sensor.</li>
+</ol>
+<h1><a class="anchor" id="autotoc_md80"></a>
+10. Mejora pendiente recomendada</h1>
+<p>Para robustecer arranque/configuracion:</p><ul>
+<li>retransmitir <code>A2</code> y <code>A4</code> durante una ventana corta tras boot, o</li>
+<li>implementar ACK desde la caja y reintento hasta confirmacion. </li>
+</ul>
+</div></div><!-- contents -->
+</div><!-- PageDoc -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

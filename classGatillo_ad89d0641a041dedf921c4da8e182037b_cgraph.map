@@ -1,0 +1,5 @@
+<map id="Gatillo::resetearCalibracion" name="Gatillo::resetearCalibracion">
+<area shape="rect" id="Node000001" title="Borra la calibracion almacenada y vuelve al estado no calibrado." alt="" coords="5,5,205,31"/>
+<area shape="rect" id="Node000002" href="$classStorage.html#a2ea11a478970020e11899308694a15a5" title="Elimina claves de calibracion de NVS." alt="" coords="253,5,445,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="206,15,239,15,239,21,206,21"/>
+</map>

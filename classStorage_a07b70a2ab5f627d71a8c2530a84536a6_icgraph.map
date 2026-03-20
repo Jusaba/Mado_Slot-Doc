@@ -1,0 +1,7 @@
+<map id="Storage::cargarStartupProfile" name="Storage::cargarStartupProfile">
+<area shape="rect" id="Node000001" title="Carga perfil de arranque seleccionado." alt="" coords="463,13,672,38"/>
+<area shape="rect" id="Node000002" href="$classMandoController.html#a89afa3e9cf4e72644cae89f632b76766" title="Carga curva, freno y perfil de arranque desde NVS." alt="" coords="228,5,415,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="449,28,415,28,415,23,449,23"/>
+<area shape="rect" id="Node000003" href="$classMandoController.html#aa041f5accb6f5de8eb190976b1cff43c" title="Inicializa todos los modulos y deja el sistema listo para operar." alt="" coords="5,13,180,38"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="214,28,180,28,180,23,214,23"/>
+</map>

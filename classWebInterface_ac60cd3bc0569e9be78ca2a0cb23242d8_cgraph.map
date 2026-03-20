@@ -1,0 +1,7 @@
+<map id="WebInterface::_handleWifiOff" name="WebInterface::_handleWifiOff">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,216,31"/>
+<area shape="rect" id="Node000002" href="$classWebInterface.html#a306e76035a3301b4d0d77a16786b1d6f" title="Envia respuesta de exito estandar." alt="" coords="264,5,471,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="216,15,250,15,250,21,216,21"/>
+<area shape="rect" id="Node000003" href="$classWebInterface.html#a8e95fc54acad78fb662047e3d58dd465" title="Envia una respuesta JSON generica." alt="" coords="519,5,700,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="471,15,505,15,505,21,471,21"/>
+</map>

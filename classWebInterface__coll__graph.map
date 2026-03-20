@@ -1,0 +1,28 @@
+<map id="WebInterface" name="WebInterface">
+<area shape="rect" id="Node000001" title="Gestiona AP WiFi, servidor HTTP y endpoints REST." alt="" coords="467,244,575,269"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="59,147,162,172"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,177,184,199,231,217,294,232,357,242,467,252,467,257,356,248,293,238,230,223,181,204,140,182"/>
+<area shape="rect" id="Node000003" href="$classCurvaAceleracion.html" title="Gestiona y aplica curvas lineales, analiticas y custom." alt="" coords="187,147,323,172"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="272,182,288,201,309,218,348,234,390,245,468,253,467,259,389,250,347,239,307,222,285,205,267,185"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,5,93,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="57,43,69,79,79,96,92,111,212,144,210,149,89,116,75,100,64,81,51,45"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="117,5,168,31"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="139,44,136,79,139,96,146,112,156,120,172,129,214,144,212,149,170,134,153,125,142,115,134,98,131,79,133,44"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="341,5,408,31"/>
+<area shape="poly" id="edge15_Node000001_Node000006" title=" " alt="" coords="380,44,393,109,407,146,426,180,463,216,501,242,498,246,460,220,422,183,402,148,388,111,374,45"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="328,23,289,33,272,43,258,56,248,78,246,103,253,146,248,147,241,103,243,77,254,53,269,38,287,28,327,18"/>
+<area shape="rect" id="Node000007" href="$classGatillo.html" title="Encapsula lectura, calibracion y procesamiento del gatillo." alt="" coords="618,147,683,172"/>
+<area shape="poly" id="edge11_Node000007_Node000006" title=" " alt="" coords="393,40,428,77,449,96,473,111,503,123,529,127,555,129,589,135,619,144,618,149,587,140,555,134,528,132,502,128,471,116,446,100,424,81,389,43"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="625,183,538,246,535,242,622,178"/>
+<area shape="rect" id="Node000008" href="$classStorage.html" title="Encapsula operaciones de lectura/escritura en Preferences." alt="" coords="505,5,577,31"/>
+<area shape="poly" id="edge12_Node000001_Node000008" title=" " alt="" coords="542,44,525,244,520,243,537,44"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="552,43,566,77,589,112,609,130,630,144,627,149,606,134,585,115,562,80,547,45"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="637,5,675,31"/>
+<area shape="poly" id="edge8_Node000007_Node000010" title=" " alt="" coords="658,44,654,147,648,146,652,44"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="781,5,832,31"/>
+<area shape="poly" id="edge14_Node000001_Node000011" title=" " alt="" coords="831,40,838,54,847,85,845,99,838,115,814,147,785,174,751,196,715,214,641,239,576,252,575,247,639,234,712,209,748,192,781,170,810,143,834,112,840,97,842,85,834,56,826,43"/>
+<area shape="poly" id="edge9_Node000007_Node000011" title=" " alt="" coords="798,44,762,115,724,140,685,154,683,149,722,135,758,112,794,42"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="940,5,991,31"/>
+<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="1003,37,1016,53,1024,84,1016,114,1002,140,985,157,939,184,892,204,843,220,743,242,650,254,576,258,575,252,650,248,742,237,841,215,890,199,936,179,982,153,997,137,1011,112,1019,84,1011,56,998,41"/>
+<area shape="poly" id="edge10_Node000007_Node000012" title=" " alt="" coords="929,40,902,57,885,72,874,87,862,102,843,116,802,134,759,146,684,158,683,153,758,141,800,129,840,111,858,98,870,84,881,69,898,53,926,35"/>
+</map>

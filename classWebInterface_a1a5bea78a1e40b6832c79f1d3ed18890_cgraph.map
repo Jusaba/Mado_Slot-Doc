@@ -1,0 +1,29 @@
+<map id="WebInterface::_handleGetConfig" name="WebInterface::_handleGetConfig">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,275,196,315"/>
+<area shape="rect" id="Node000002" href="$classWebInterface.html#a8e95fc54acad78fb662047e3d58dd465" title="Envia una respuesta JSON generica." alt="" coords="271,5,452,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,274,120,226,148,163,188,97,213,67,242,41,257,33,259,37,246,45,217,71,192,100,152,165,125,228,110,276"/>
+<area shape="rect" id="Node000003" href="$classCurvaAceleracion.html#aa59b9d28169acfb4e03a7f7d57d1930d" title="Obtiene los puntos del banco custom actualmente activo." alt="" coords="254,55,469,95"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="109,274,129,237,158,192,197,145,242,105,252,99,255,104,246,109,200,149,163,195,134,240,114,276"/>
+<area shape="rect" id="Node000006" href="$classCurvaAceleracion.html#a3d737bcb6ddee7078c94826b4d38babd" title="Obtiene todos los bancos custom concatenados." alt="" coords="254,119,469,159"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="118,273,171,222,205,194,243,170,260,162,263,167,245,175,208,198,174,226,122,277"/>
+<area shape="rect" id="Node000007" href="$classGatillo.html#a5c29504e9bee9f11d73f0fff10e395fa" title=" " alt="" coords="281,184,442,209"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="133,273,184,245,243,219,274,210,275,215,245,225,186,250,136,278"/>
+<area shape="rect" id="Node000008" href="$classCurvaAceleracion.html#a25349c2be4c23a8e19a5d8860bd26cfe" title=" " alt="" coords="244,233,479,259"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="196,275,280,259,281,264,197,280"/>
+<area shape="rect" id="Node000009" href="$classGatillo.html#a982d672aa6a4c1a807904b6e8c36c8c6" title=" " alt="" coords="282,283,441,308"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="196,293,268,293,268,298,196,298"/>
+<area shape="rect" id="Node000010" href="$classGatillo.html#aaf4ccaf28c6abb99a12c9b3747d9f69e" title=" " alt="" coords="284,332,439,357"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="197,311,281,327,280,332,196,316"/>
+<area shape="rect" id="Node000011" href="$classCurvaAceleracion.html#adb7481a2946e0533de7cfb1d452f083d" title=" " alt="" coords="246,381,477,407"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="135,313,186,341,245,368,271,375,269,381,243,372,184,346,133,318"/>
+<area shape="rect" id="Node000012" href="$classCurvaAceleracion.html#a8af4966afca781109c2d519bfe99fc31" title=" " alt="" coords="265,431,458,456"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="121,314,173,366,207,394,245,417,262,424,260,429,243,422,204,398,169,370,117,318"/>
+<area shape="rect" id="Node000013" href="$classGatillo.html#a4aea8f861ef25a978276e5f72d52bcfa" title=" " alt="" coords="288,480,435,505"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="115,314,135,348,164,390,201,432,245,466,276,480,274,484,243,471,198,436,160,393,130,351,110,317"/>
+<area shape="rect" id="Node000014" href="$classGatillo.html#a47cc05acacba6328655c7064102652cf" title=" " alt="" coords="266,529,457,555"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="111,315,128,357,156,413,195,469,219,494,246,516,255,521,252,526,242,520,215,498,191,472,152,415,123,360,106,316"/>
+<area shape="rect" id="Node000004" href="$classCurvaAceleracion.html#ac63da34f18b1c9b7b4cc5d7af07e78c8" title="Obtiene los puntos de un banco custom." alt="" coords="527,23,741,63"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="469,60,513,55,513,60,469,65"/>
+<area shape="rect" id="Node000005" href="$classCurvaAceleracion.html#ad740f8a810a388e10d6973b1882e2512" title="Devuelve el slot custom asociado al tipo de curva activo." alt="" coords="527,87,741,127"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="469,85,513,91,513,96,469,91"/>
+</map>

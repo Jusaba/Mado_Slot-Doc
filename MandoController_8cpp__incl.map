@@ -1,0 +1,46 @@
+<map id="MandoController.cpp" name="MandoController.cpp">
+<area shape="rect" id="Node000001" title="Implementacion del orquestador principal del mando." alt="" coords="490,5,646,31"/>
+<area shape="rect" id="Node000002" href="$MandoController_8h.html" title="Orquestador principal del firmware del mando." alt="" coords="497,79,639,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="571,31,571,65,565,65,565,31"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="349,372,433,397"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="639,97,758,117,811,132,847,150,869,173,882,197,884,223,874,252,854,282,830,301,767,327,682,354,595,371,513,381,447,385,446,380,513,375,594,366,681,348,766,321,828,296,850,279,869,249,879,222,877,198,865,176,844,154,809,136,757,122,639,103"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="750,225,813,251"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="586,102,754,215,751,219,583,106"/>
+<area shape="rect" id="Node000005" href="$Configuracion_8h.html" title="Constantes globales de hardware, protocolo y defaults del mando." alt="" coords="203,299,325,324"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="497,101,372,114,225,139,155,156,94,176,46,200,29,213,17,227,8,248,13,265,28,278,53,289,118,302,189,307,188,313,117,307,51,294,26,282,9,267,3,248,12,224,25,209,43,195,92,171,154,150,224,134,371,109,497,95"/>
+<area shape="rect" id="Node000007" href="$Debug_8h.html" title=" " alt="" coords="502,299,578,324"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="627,101,706,122,747,137,785,154,816,174,836,197,841,210,841,224,837,238,827,253,794,267,733,282,592,305,591,300,732,277,793,262,823,249,832,236,836,223,835,211,831,200,812,178,783,159,745,142,704,128,625,107"/>
+<area shape="rect" id="Node000008" href="$Storage_8h.html" title="Acceso a NVS para configuracion y calibracion del mando." alt="" coords="670,299,754,324"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="639,91,682,96,729,107,775,124,816,150,841,173,857,197,862,223,851,252,835,271,814,286,768,304,766,299,811,281,831,267,847,249,857,223,852,199,837,176,813,154,772,129,727,112,681,102,638,96"/>
+<area shape="rect" id="Node000010" href="$Gatillo_8h.html" title="Gestion del sensor AS5600 y conversion a valor de gatillo 0..255." alt="" coords="352,225,429,251"/>
+<area shape="poly" id="edge8_Node000002_Node000010" title=" " alt="" coords="530,107,486,125,443,154,419,183,403,213,398,211,415,180,439,150,483,121,528,102"/>
+<area shape="rect" id="Node000012" href="$RS485Comm_8h.html" title="Emision de tramas RS&#45;485 desde el mando hacia la caja de potencia." alt="" coords="555,225,674,251"/>
+<area shape="poly" id="edge13_Node000002_Node000012" title=" " alt="" coords="574,104,609,211,604,213,569,105"/>
+<area shape="rect" id="Node000014" href="$Diagnostico_8h.html" title="Herramientas de diagnostico por consola para el mando." alt="" coords="259,152,370,177"/>
+<area shape="poly" id="edge17_Node000002_Node000014" title=" " alt="" coords="528,107,370,151,368,146,526,101"/>
+<area shape="rect" id="Node000015" href="$CurvaAceleracion_8h.html" title="Definicion de curvas de aceleracion para mapear entrada de gatillo." alt="" coords="27,225,175,251"/>
+<area shape="poly" id="edge22_Node000002_Node000015" title=" " alt="" coords="497,101,379,119,313,134,249,154,183,186,129,220,127,215,181,181,247,150,312,129,378,114,496,96"/>
+<area shape="rect" id="Node000016" href="$WebInterface_8h.html" title="Interfaz web embebida para configuracion del mando." alt="" coords="453,152,573,177"/>
+<area shape="poly" id="edge25_Node000002_Node000016" title=" " alt="" coords="561,106,532,143,528,140,557,103"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="285,322,359,363,356,367,283,326"/>
+<area shape="poly" id="edge9_Node000010_Node000003" title=" " alt="" coords="393,251,393,358,388,358,388,251"/>
+<area shape="poly" id="edge10_Node000010_Node000005" title=" " alt="" coords="371,253,298,294,295,289,369,248"/>
+<area shape="poly" id="edge11_Node000010_Node000007" title=" " alt="" coords="416,248,504,290,502,295,413,253"/>
+<area shape="poly" id="edge12_Node000010_Node000008" title=" " alt="" coords="430,245,657,295,656,300,429,250"/>
+<area shape="poly" id="edge14_Node000012_Node000003" title=" " alt="" coords="617,251,612,287,605,308,592,326,560,351,522,368,483,378,447,384,446,378,482,373,520,363,557,346,589,322,600,305,607,286,612,251"/>
+<area shape="poly" id="edge15_Node000012_Node000005" title=" " alt="" coords="559,253,334,299,333,293,558,248"/>
+<area shape="poly" id="edge16_Node000012_Node000007" title=" " alt="" coords="604,253,564,291,560,287,601,249"/>
+<area shape="poly" id="edge18_Node000014_Node000003" title=" " alt="" coords="259,171,192,177,119,188,55,204,32,215,17,227,12,238,17,249,46,286,82,315,123,338,167,355,213,367,257,374,335,381,334,386,257,380,212,372,166,360,121,343,79,319,42,290,12,252,7,238,12,224,29,210,54,199,118,183,192,172,259,166"/>
+<area shape="poly" id="edge19_Node000014_Node000005" title=" " alt="" coords="295,180,269,199,248,227,244,241,244,256,253,285,248,287,239,257,239,240,243,224,265,195,292,175"/>
+<area shape="poly" id="edge20_Node000014_Node000007" title=" " alt="" coords="317,177,323,213,330,232,342,249,375,273,413,290,452,300,489,305,488,311,451,305,411,295,372,278,338,253,325,235,317,214,312,178"/>
+<area shape="poly" id="edge21_Node000014_Node000010" title=" " alt="" coords="329,175,370,214,366,218,325,179"/>
+<area shape="poly" id="edge23_Node000015_Node000003" title=" " alt="" coords="112,249,145,285,167,305,192,322,227,339,265,353,336,372,334,377,263,358,225,344,189,326,164,309,141,289,108,253"/>
+<area shape="poly" id="edge24_Node000015_Node000005" title=" " alt="" coords="128,248,226,291,224,295,126,253"/>
+<area shape="poly" id="edge26_Node000016_Node000003" title=" " alt="" coords="509,179,406,361,402,358,504,176"/>
+<area shape="poly" id="edge27_Node000016_Node000004" title=" " alt="" coords="557,175,737,222,736,227,556,180"/>
+<area shape="poly" id="edge28_Node000016_Node000005" title=" " alt="" coords="458,180,400,198,341,228,307,257,281,289,277,286,303,253,338,223,398,193,457,175"/>
+<area shape="poly" id="edge29_Node000016_Node000007" title=" " alt="" coords="518,177,538,284,533,285,513,178"/>
+<area shape="poly" id="edge32_Node000016_Node000008" title=" " alt="" coords="574,170,634,188,663,203,689,224,706,253,713,285,708,286,701,255,684,227,660,207,632,193,572,175"/>
+<area shape="poly" id="edge31_Node000016_Node000010" title=" " alt="" coords="495,180,424,221,421,216,492,175"/>
+<area shape="poly" id="edge30_Node000016_Node000015" title=" " alt="" coords="453,179,181,226,180,220,452,174"/>
+</map>

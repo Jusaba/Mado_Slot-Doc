@@ -1,0 +1,16 @@
+<map id="WebInterface::_handleSetCustom" name="WebInterface::_handleSetCustom">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,105,193,145"/>
+<area shape="rect" id="Node000002" href="$classWebInterface.html#a88c0f8a8eafb7412a927044dcb233316" title="Envia respuesta de error estandar." alt="" coords="256,5,441,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="128,102,179,70,240,40,263,32,265,37,242,44,181,75,130,107"/>
+<area shape="rect" id="Node000004" href="$classWebInterface.html#a306e76035a3301b4d0d77a16786b1d6f" title="Envia respuesta de exito estandar." alt="" coords="245,55,452,80"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="186,102,279,80,280,86,188,107"/>
+<area shape="rect" id="Node000005" href="$classCurvaAceleracion.html#ad740f8a810a388e10d6973b1882e2512" title="Devuelve el slot custom asociado al tipo de curva activo." alt="" coords="241,105,456,145"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="194,122,228,122,228,127,194,127"/>
+<area shape="rect" id="Node000006" href="$classCurvaAceleracion.html#a209dce236467c5600d9ff65e27d74df0" title="Reemplaza un banco custom." alt="" coords="241,169,456,209"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="179,142,258,163,257,168,177,147"/>
+<area shape="rect" id="Node000007" href="$classCurvaAceleracion.html#a4f6761aedfd7adbd1cf731ba79e2b3e7" title="Selecciona el tipo de curva activa." alt="" coords="253,233,445,259"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="126,143,178,181,242,218,265,227,263,232,240,223,175,186,123,147"/>
+<area shape="rect" id="Node000003" href="$classWebInterface.html#a8e95fc54acad78fb662047e3d58dd465" title="Envia una respuesta JSON generica." alt="" coords="504,31,685,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="442,25,491,30,490,35,441,30"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="452,55,490,51,491,56,452,60"/>
+</map>

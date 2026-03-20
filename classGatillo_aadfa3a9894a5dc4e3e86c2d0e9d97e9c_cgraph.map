@@ -1,0 +1,5 @@
+<map id="Gatillo::setDireccion" name="Gatillo::setDireccion">
+<area shape="rect" id="Node000001" title="Cambia el sentido de lectura del gatillo." alt="" coords="5,5,160,31"/>
+<area shape="rect" id="Node000002" href="$classStorage.html#a6e8fa96a4d4e75881a3e10d81cfd3383" title="Guarda solo la direccion de lectura del gatillo." alt="" coords="208,5,399,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="160,15,194,15,194,21,160,21"/>
+</map>

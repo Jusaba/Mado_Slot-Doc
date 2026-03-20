@@ -1,0 +1,10 @@
+<map id="CurvaAceleracion.h" name="CurvaAceleracion.h">
+<area shape="rect" id="Node000001" title="Definicion de curvas de aceleracion para mapear entrada de gatillo." alt="" coords="23,5,171,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,152,89,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,32,75,80,57,139,52,138,70,78,89,30"/>
+<area shape="rect" id="Node000003" href="$Configuracion_8h.html" title="Constantes globales de hardware, protocolo y defaults del mando." alt="" coords="85,79,207,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="107,29,132,66,128,69,103,33"/>
+<area shape="poly" id="edge4_Node000003_Node000002" title=" " alt="" coords="132,106,76,146,73,142,129,102"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="113,152,184,177"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="149,104,150,138,145,139,144,104"/>
+</map>

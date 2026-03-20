@@ -1,0 +1,38 @@
+<map id="Gatillo::leerSensor" name="Gatillo::leerSensor">
+<area shape="rect" id="Node000001" title="Lee dos bytes de un registro del AS5600." alt="" coords="1037,280,1180,305"/>
+<area shape="rect" id="Node000002" href="$classMandoController.html#a122969971fef162f8335d24d4658254e" title="Emite telemetria de depuracion por serie." alt="" coords="243,18,430,58"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1096,268,1081,231,1058,186,1027,142,988,104,922,66,850,38,774,21,698,11,623,8,552,10,430,23,430,18,551,5,623,3,698,6,775,15,852,33,924,61,991,100,1031,138,1062,183,1086,228,1101,266"/>
+<area shape="rect" id="Node000004" href="$classGatillo.html#aeae700ca6861c9cb7206114f695cf93e" title="Captura el maximo actual para calibracion web." alt="" coords="807,381,962,407"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="1079,315,1038,340,990,365,936,384,934,379,988,360,1035,336,1076,311"/>
+<area shape="rect" id="Node000009" href="$classGatillo.html#acad8b91d0e6850e724def3ac5ad165e6" title="Captura el minimo actual para calibracion web." alt="" coords="809,431,960,456"/>
+<area shape="poly" id="edge5_Node000001_Node000009" title=" " alt="" coords="1094,318,1052,371,1023,399,991,422,961,434,959,429,988,417,1020,395,1048,367,1090,315"/>
+<area shape="rect" id="Node000011" href="$classGatillo.html#adb877ce2af4a49074044f410428685ee" title="Ejecuta calibracion interactiva por puerto serie." alt="" coords="509,53,708,79"/>
+<area shape="poly" id="edge7_Node000001_Node000011" title=" " alt="" coords="1091,270,1049,213,1021,184,988,159,919,125,846,101,773,85,708,76,709,70,774,80,847,96,921,120,991,155,1024,180,1053,210,1095,267"/>
+<area shape="rect" id="Node000012" href="$classDiagnostico.html#a9a82e8440a5b4af6385b6593756eab94" title="Muestra lecturas detalladas del gatillo." alt="" coords="521,218,696,258"/>
+<area shape="poly" id="edge10_Node000001_Node000012" title=" " alt="" coords="1042,280,989,270,834,253,696,244,696,239,834,248,990,265,1042,275"/>
+<area shape="rect" id="Node000013" href="$classDiagnostico.html#a170c0ab27d53f6ef899c1becf5e1900b" title="Ejecuta test de conectividad y estado I2C." alt="" coords="493,333,724,359"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="1039,311,990,319,852,335,724,344,724,338,852,329,989,314,1038,306"/>
+<area shape="rect" id="Node000014" href="$classDiagnostico.html#ad2384ff2784b16d24b831c32b01d0289" title="Muestra diagnostico inicial del sistema." alt="" coords="780,481,989,521"/>
+<area shape="poly" id="edge14_Node000001_Node000014" title=" " alt="" coords="1099,319,1083,353,1059,394,1029,435,991,471,971,483,968,478,988,467,1025,432,1055,391,1078,351,1095,317"/>
+<area shape="rect" id="Node000015" href="$classDiagnostico.html#a227f2aceb6fdca08e16870134f2f9d6f" title="Ejecuta test temporal de estabilidad de lectura." alt="" coords="783,280,987,305"/>
+<area shape="poly" id="edge15_Node000001_Node000015" title=" " alt="" coords="1024,295,987,295,987,290,1024,290"/>
+<area shape="rect" id="Node000016" href="$classGatillo.html#aaa1348d3b730e94f370ca6c11184fd0f" title="Actualiza lectura y valor de gatillo normalizado." alt="" coords="825,169,944,195"/>
+<area shape="poly" id="edge17_Node000001_Node000016" title=" " alt="" coords="1076,275,988,225,922,197,924,192,991,220,1078,270"/>
+<area shape="rect" id="Node000003" href="$classMandoController.html#a1e51330a10f8f6bb7767149da13b98f0" title="Ejecuta un ciclo de control del sistema." alt="" coords="5,104,188,129"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="263,65,137,107,136,102,261,60"/>
+<area shape="rect" id="Node000005" href="$classWebInterface.html#ae3aa735fca0007670b7352ce82b9fcb3" title=" " alt="" coords="485,383,732,408"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="794,397,732,398,732,392,794,392"/>
+<area shape="rect" id="Node000010" href="$classWebInterface.html#a95565e0ed8efeffd6f62004fa5d1cc41" title=" " alt="" coords="487,432,730,457"/>
+<area shape="poly" id="edge6_Node000009_Node000010" title=" " alt="" coords="796,447,730,447,730,442,796,441"/>
+<area shape="rect" id="Node000007" href="$classMandoController.html#a725c609e24bb96d04806fc6bb23f56c9" title="Procesa comandos de consola serie." alt="" coords="236,186,437,226"/>
+<area shape="poly" id="edge8_Node000011_Node000007" title=" " alt="" coords="572,87,378,188,375,184,570,83"/>
+<area shape="poly" id="edge9_Node000007_Node000003" title=" " alt="" coords="268,184,131,132,133,127,270,179"/>
+<area shape="poly" id="edge11_Node000012_Node000007" title=" " alt="" coords="507,229,437,221,438,215,508,224"/>
+<area shape="poly" id="edge13_Node000013_Node000007" title=" " alt="" coords="527,332,484,317,448,296,413,273,358,228,361,224,416,268,450,292,486,312,528,327"/>
+<area shape="poly" id="edge16_Node000015_Node000007" title=" " alt="" coords="769,300,632,295,557,286,485,273,425,253,373,229,375,224,427,248,486,268,558,281,632,289,769,294"/>
+<area shape="poly" id="edge21_Node000016_Node000003" title=" " alt="" coords="811,173,779,165,755,154,731,145,659,131,584,121,436,111,299,109,189,113,188,108,299,104,436,106,585,116,660,126,733,140,757,149,781,160,812,168"/>
+<area shape="poly" id="edge18_Node000016_Node000012" title=" " alt="" coords="812,199,697,223,696,218,811,194"/>
+<area shape="rect" id="Node000017" href="$classDiagnostico.html#aa853845f92b66d20a27016903f74e58d" title="Muestra estado actual de calibracion." alt="" coords="507,154,710,194"/>
+<area shape="poly" id="edge19_Node000016_Node000017" title=" " alt="" coords="812,183,710,180,710,174,812,177"/>
+<area shape="poly" id="edge20_Node000017_Node000007" title=" " alt="" coords="494,190,438,197,437,192,493,185"/>
+</map>

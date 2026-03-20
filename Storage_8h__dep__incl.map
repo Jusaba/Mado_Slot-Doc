@@ -1,0 +1,19 @@
+<map id="Storage.h" name="Storage.h">
+<area shape="rect" id="Node000001" title="Acceso a NVS para configuracion y calibracion del mando." alt="" coords="397,5,481,31"/>
+<area shape="rect" id="Node000002" href="$Gatillo_8h.html" title="Gestion del sensor AS5600 y conversion a valor de gatillo 0..255." alt="" coords="199,79,277,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="395,38,272,81,270,76,393,33"/>
+<area shape="rect" id="Node000005" href="$MandoController_8h.html" title="Orquestador principal del firmware del mando." alt="" coords="190,225,331,251"/>
+<area shape="poly" id="edge8_Node000001_Node000005" title=" " alt="" coords="450,43,457,73,461,109,458,145,443,179,420,202,393,218,362,229,332,235,331,230,361,224,390,213,417,197,438,176,453,144,456,109,452,74,445,45"/>
+<area shape="rect" id="Node000008" href="$WebInterface_8h.html" title="Interfaz web embebida para configuracion del mando." alt="" coords="309,152,429,177"/>
+<area shape="poly" id="edge10_Node000001_Node000008" title=" " alt="" coords="430,45,377,153,372,151,425,42"/>
+<area shape="rect" id="Node000010" href="$Storage_8cpp.html" title="Implementacion de persistencia NVS del mando." alt="" coords="503,79,602,104"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="471,36,536,76,533,81,468,40"/>
+<area shape="rect" id="Node000003" href="$Diagnostico_8h.html" title="Herramientas de diagnostico por consola para el mando." alt="" coords="5,152,116,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="198,112,91,154,89,149,196,107"/>
+<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="211,114,196,128,185,143,179,160,182,176,192,191,205,204,235,223,232,227,202,208,188,195,177,178,173,159,180,141,192,124,207,110"/>
+<area shape="rect" id="Node000007" href="$Gatillo_8cpp.html" title="Implementacion del manejo de AS5600, calibracion y normalizacion." alt="" coords="192,152,284,177"/>
+<area shape="poly" id="edge4_Node000002_Node000007" title=" " alt="" coords="241,118,241,152,235,152,235,118"/>
+<area shape="poly" id="edge6_Node000002_Node000008" title=" " alt="" coords="273,108,349,149,346,154,270,113"/>
+<area shape="poly" id="edge3_Node000003_Node000005" title=" " alt="" coords="107,179,229,223,227,228,105,184"/>
+<area shape="poly" id="edge7_Node000008_Node000005" title=" " alt="" coords="341,187,280,227,277,223,339,183"/>
+</map>

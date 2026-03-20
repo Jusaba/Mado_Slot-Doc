@@ -1,0 +1,13 @@
+<map id="PowerRS485.h" name="PowerRS485.h">
+<area shape="rect" id="Node000001" title="Recepcion y parseo de tramas RS&#45;485 en la caja de potencia." alt="" coords="110,5,225,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="200,152,284,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="111,31,68,43,31,58,18,68,10,78,9,89,15,102,26,112,42,120,86,135,188,154,187,159,85,140,40,125,23,116,11,106,4,90,5,76,14,64,28,54,66,38,110,26"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="26,79,160,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="158,33,117,71,113,67,154,29"/>
+<area shape="rect" id="Node000004" href="$PowerConfig_8h.html" title="Constantes de pines, protocolo y control para la caja de potencia." alt="" coords="185,79,300,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="182,29,222,67,219,71,178,33"/>
+<area shape="rect" id="Node000005" href="$PowerTypes_8h.html" title="Tipos y utilidades compartidas del firmware de potencia." alt="" coords="324,79,435,104"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="203,28,334,72,332,77,201,33"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="245,104,245,138,240,138,240,104"/>
+<area shape="poly" id="edge6_Node000005_Node000002" title=" " alt="" coords="359,106,278,148,276,143,357,102"/>
+</map>

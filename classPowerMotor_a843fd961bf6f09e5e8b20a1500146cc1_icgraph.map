@@ -1,0 +1,8 @@
+<map id="PowerMotor::_stopStartup" name="PowerMotor::_stopStartup">
+<area shape="rect" id="Node000001" title="Cancela secuencia de arranque activa." alt="" coords="473,42,664,67"/>
+<area shape="rect" id="Node000002" href="$classPowerMotor.html#ab60f04df9aa181fc0900d46396347301" title="Calcula duty de aceleracion durante startup." alt="" coords="207,5,425,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="459,45,425,41,426,35,460,39"/>
+<area shape="rect" id="Node000003" href="$classPowerMotor.html#a0a24e193aeba017ec9ed5e3fd7abcaf5" title="Actualiza salidas de potencia segun gatillo, config y enlace." alt="" coords="5,42,159,67"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="460,60,425,60,207,60,159,59,159,54,207,55,425,55,459,54"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="193,43,159,48,159,42,193,38"/>
+</map>

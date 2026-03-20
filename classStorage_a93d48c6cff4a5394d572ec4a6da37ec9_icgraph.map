@@ -1,0 +1,9 @@
+<map id="Storage::guardarCalibracion" name="Storage::guardarCalibracion">
+<area shape="rect" id="Node000001" title="Guarda calibracion completa." alt="" coords="503,35,705,60"/>
+<area shape="rect" id="Node000002" href="$classGatillo.html#a898e0c5ebbec477ff268686c4d0d8b25" title="Guarda en NVS la calibracion actual." alt="" coords="252,35,455,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="489,50,455,50,455,45,489,45"/>
+<area shape="rect" id="Node000003" href="$classGatillo.html#adb877ce2af4a49074044f410428685ee" title="Ejecuta calibracion interactiva por puerto serie." alt="" coords="5,5,204,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="238,36,204,32,205,27,239,31"/>
+<area shape="rect" id="Node000006" href="$classGatillo.html#a8c9cc1679bf952b251abca40971875be" title="Valida y guarda la calibracion capturada." alt="" coords="15,55,194,95"/>
+<area shape="poly" id="edge3_Node000002_Node000006" title=" " alt="" coords="239,63,194,68,194,63,238,58"/>
+</map>

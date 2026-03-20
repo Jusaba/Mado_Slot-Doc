@@ -1,0 +1,5 @@
+<map id="PowerLedcCompat.h" name="PowerLedcCompat.h">
+<area shape="rect" id="Node000001" title="Capa de compatibilidad LEDC para cores ESP32 2.x y 3.x." alt="" coords="5,5,160,31"/>
+<area shape="rect" id="Node000002" href="$PowerMotor_8cpp.html" title="Implementacion de control de PWM, freno, startup y rele." alt="" coords="19,79,146,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,44,85,79,80,79,80,44"/>
+</map>

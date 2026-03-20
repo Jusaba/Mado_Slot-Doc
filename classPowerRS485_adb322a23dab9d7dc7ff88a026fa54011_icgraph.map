@@ -1,0 +1,7 @@
+<map id="PowerRS485::_processValidFrame" name="PowerRS485::_processValidFrame">
+<area shape="rect" id="Node000001" title="Procesa un frame ya validado y actualiza runtime." alt="" coords="436,5,636,45"/>
+<area shape="rect" id="Node000002" href="$classPowerRS485.html#abce412b827e215107d9692a6322853ba" title="Consume bytes del puerto serie y aplica cambios de runtime." alt="" coords="232,13,388,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="422,28,388,28,388,23,422,23"/>
+<area shape="rect" id="Node000003" href="$classPowerController.html#a5a6f64cd7f309e8ed9fa4bce6e44bc06" title="Ejecuta un ciclo de control de la caja de potencia." alt="" coords="5,13,184,38"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="218,28,184,28,184,23,218,23"/>
+</map>
